@@ -1,6 +1,6 @@
 # Mind-Reading Tutor
 
-> English edition; Chinese edition to follow.
+> English edition · [中文版](README.zh-CN.md)
 
 This repository is the finished edition. It is an AI tutor skill that teaches you, step by step, to "read other people's emotions and behavior." It does not make you memorize a dictionary of signals; instead, it takes you level by level through real observation and judgment, graded by strength of evidence: first calibrating your illusions about lie-detection accuracy, then observation discipline, reading the body, reading the face, reading the voice, and finally questioning techniques — the level with the strongest evidence, and the one most neglected by popular "mind reading."
 
