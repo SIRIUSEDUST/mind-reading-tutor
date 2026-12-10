@@ -1,231 +1,231 @@
-# 附录 · 心理学扩展（犯罪心理学 + 其他心理学领域）
+# Appendix · Psychology Expansion (Criminal Psychology + Other Areas of Psychology)
 
-> 来源：犯罪心理学与其他心理学领域的公开论文、元分析与权威机构材料；共 19 条，2026-12-10 补入。关键数字均回原文或权威摘要核对；仅 Wilson 2011 r=.06–.12 一处为转引，并带方法批评标注。
-> 编号为本附录内部条目编号。讲授纪律与全课一致：每条带证据等级（定义以 SKILL.md「证据分级规则」为唯一口径）与实证状态（含「有现场/档案数据」档）；数字必带范式与样本；结论封顶「值得追问」。临床两条（其他 P2-07、P2-08）的强制边界随条原文保留，不许删改。
-
----
-
-## 簇一 · 画像实证（犯罪 P2-01～P2-05）
-
-犯罪心理画像（profiling）是「从行为痕迹反推这个人」的极端形态，正好用来检验本课的心智模型 2（个体内比较优于人群模板）：画像恰恰是把人群模板推到极致。五条合起来讲一个完整故事：准确性检验不过（P2-01）、信念为何不散（P2-02）、地基假设不成立（P2-03、P2-04）、招牌分类没有数据结构（P2-05）。
-
-### 犯罪 P2-01 · 画像准确性的元分析：自称侧写师的人并不更准
-
-- **核心**：对已发表的画像准确性实验做两部分元分析。第一部分（自称侧写师＋资深侦查员 vs 学生、心理学家等对照组）：在预测罪犯的认知过程、身体特征、作案行为、社会习惯与经历四个领域**均未胜出**，仅「总体特征」勉强略优，点估计接近零或为负、置信区间宽（30 个效应量、981 名参与者）。第二部分（只拿自称侧写师比所有人）：在总体特征等数个领域胜出，但作者明确指出底层研究方法缺陷严重（「侧写师」定义混乱、样本小、任务不像真实侦查）。叙事综述：画像文献的论证基础主要是常识与轶事，不是检验。
-- **出处**：Snook, Eastwood, Gendreau, Goggin & Cullen (2007), *Criminal Justice and Behavior*, 34(4), 437–453, DOI 10.1177/0093854806296925（摘要与正文数字经核对）。
-- **证据等级**：A。**实证状态**：已被反证/被批评——被检验的「侧写师更准」基本不成立；第二部分的有限阳性须原样保留，不许只引第一部分。
-- **讲法**：与 C10（SPOT）、C37（Stagg 画像案）互引——一个读行为、一个读现场，制度化误判同构；专家光环在司法场景的定价方式与第 0 级自信—准确 r=.04 同源。
-
-### 犯罪 P2-02 · 画像幻觉：为什么无效的技术看起来有效
-
-- **核心**：同一团队的理论批评：公众与警界对画像的信念是「幻觉」，由信息侧扭曲（轶事传播、重复断言、「专家侧写师」标签、只报道命中案例）与认知侧机制（推理错误、从模糊陈述读出意义的巴纳姆式解读、模仿、以虚构作品当事实）共同维持。结论：获得科学支持之前，画像不应被用作侦查工具。
-- **出处**：Snook, Cullen, Bennell, Taylor & Gendreau (2008), *Criminal Justice and Behavior*, 35(10), 1257–1276, DOI 10.1177/0093854808321528（出版方著录页核对；理论综述，无自有数据）。
-- **证据等级**：C（理论综述/学术论证，无自有实证数据；所引信念形成机制另有独立心理学支持）。**实证状态**：有争议（解释框架本身未被直接实验检验）。
-- **讲法**：紧随 P2-01；与心智模型 4（偏向决定成绩）互引——这是「专家光环＋巴纳姆效应」的完整标本，日常版就是任何「识人专家」的命中故事集。
-
-### 犯罪 P2-03 · 同源性假设检验：作案方式像的人，背景并不像
-
-- **核心**：画像的隐含地基是「同源性假设」——作案行为越相似的罪犯，背景特征越相似。用 100 名英国男性陌生人强奸犯样本直接检验：作案行为相似度与年龄、社会人口特征（就业、族裔）、前科记录相似度之间，**任何一组比较都没有正的线性关系**。同源性假设过于简化，不足以支撑画像推理。
-- **出处**：Mokros & Alison (2002), *Legal and Criminological Psychology*, 7(1), 25–43, DOI 10.1348/135532502168360（期刊摘要核对）。
-- **证据等级**：B。**实证状态**：有现场/档案数据（档案相关研究，非实验操纵；单一罪类、单一样本，后续研究结论不一，讲授保留此边界）。
-- **讲法**：画像单元的地基条。日常迁移：「他做事的方式像 X，所以他多半也是那种人」是同一种推理，同样缺地基。
-
-### 犯罪 P2-04 · 人格悖论：从现场行为推人格，前提就错了
-
-- **核心**：多数画像方法依赖「朴素特质论」——假定行为跨情境一致、且行为构型与背景特征有稳定对应。人格心理学只支持前一半（同一罪犯跨案件有行为一致性），不支持后一半（人与情境的交互决定行为）。基于朴素特质论的画像报告在侦查中应谨慎使用，预测效度被证明之前**不应作为法庭证据**，且达不到专家证言的基本门槛。
-- **出处**：Alison, Bennell, Mokros & Ormerod (2002), *Psychology, Public Policy, and Law*, 8(1), 115–135, DOI 10.1037/1076-8971.8.1.115（原文摘要核对）。
-- **证据等级**：C（理论论证，无自有实证数据；经验前提由 P2-03 一类实证部分支撑）。**实证状态**：有争议。
-- **讲法**：与 P2-03 配对（一破一立地基）；也可前置第 0 级作「行为→特质」推理的通用警告——从一次行为读出稳定人格，正是本课要戒的跳跃。
-
-### 犯罪 P2-05 · 「有组织 / 无组织」二分法检验：FBI 招牌分类没有数据结构
-
-- **核心**：FBI 行为科学部的连环杀手二分法（有组织型 / 无组织型，并由现场特征反推人格与生活状态）此前只有一个小规模且方法受质疑的检验。Canter 等对 100 名美国连环杀手所犯 100 起谋杀的 39 个现场特征做多维尺度分析：**不存在**对应二分法的离散特征子集；「有组织」特征是大多数连环杀人共有的常态，「无组织」特征罕见且不构成独立类型。附带指出这类分类的知识传播主要靠通俗书籍而非同行评议期刊——「好莱坞效应」。
-- **出处**：Canter, Alison, Alison & Wentink (2004), *Psychology, Public Policy, and Law*, 10(3), 293–320, DOI 10.1037/1076-8971.10.3.293（原文摘要核对）。
-- **证据等级**：B。**实证状态**：已被反证/被批评——被否的是二分法本身；这是 D 级流行说法（「有组织型杀手一定高智商、生活体面」式反推）的原始反证出处。
-- **讲法**：与第 2 级部位信号表对照——同样是「分类表看起来很专业」，一个是 C 级经验来源，一个连分类结构都通不过数据检验；专业感不是证据。
+> Source: published papers, meta-analyses, and authoritative institutional materials from criminal psychology and other areas of psychology; 19 entries in total, added 2026-12-10. Key numbers were all checked against the original texts or authoritative abstracts; only one figure, Wilson 2011 r=.06–.12, is a secondary citation, and it carries a methodological-criticism label.
+> The numbering is this appendix's internal entry numbering. Teaching discipline is the same as throughout the course: every entry carries an evidence level (whose definitions follow SKILL.md, "Evidence Grading Rules," as the sole standard) and an empirical status (including the "field/archival data" tier); numbers must be accompanied by paradigm and sample; conclusions are capped at "worth asking about". The mandatory boundaries of the two clinical entries (Other P2-07, P2-08) are retained verbatim with the entries and must not be deleted or altered.
 
 ---
 
-## 簇二 · 薄片与文化（其他 P2-01、P2-02）
+## Cluster 1 · Profiling Evidence (Criminal P2-01 to P2-05)
 
-### 其他 P2-01 · 「薄片」判断：几十秒的行为样本能预测什么、不能预测什么
+Criminal psychological profiling is an extreme form of "inferring the person from behavioral traces," and it is exactly the right test case for this course's Mental Model 2 (within-individual comparison beats population templates): profiling is precisely the population template pushed to its extreme. The five entries together tell a complete story: the accuracy test fails (P2-01), why the belief does not dissipate (P2-02), the foundational assumptions do not hold (P2-03, P2-04), and the flagship classification has no data structure (P2-05).
 
-- **核心**：看一个人不到 5 分钟（甚至不到 30 秒）的表达性行为片段，对其人际/临床结果的预测平均达中等相关；延长观察时间**不**带来更高准确率；用哪个通道（脸、言语、身体、语调）预测，准确率无显著差异。后续经典单项研究：陌生人看教师无声短片（≤30 秒）后的评分可预测学期末学生评价（Ambady & Rosenthal 1993，只讲设计与方向，不引二手流传的具体 r 值）。
-- **关键数字与出处**：元分析总效应 **r = .39**，汇总 38 个结果，样本为 5 分钟以内的行为观察；「<30 秒」与「4–5 分钟」两组预测准确率无显著差异；通道类型与准确率无关（Ambady & Rosenthal 1992, *Psychological Bulletin*, 111(2), 256–274，DOI 10.1037/0033-2909.111.2.256；原文核对）。
-- **证据等级**：A（元分析锚点）+ B（1993 单项研究）。**实证状态**：有元分析重叠。
-- **边界**：① r=.39 是**中等**相关，不是「看穿」；② 预测的多是**评价类结果**（学生评价、临床评级），评价本身可能与判断者共享同一种偏见（如外貌光环），预测到评价 ≠ 预测到客观能力；③ 效度按特质分化：外向等可见性高的特质较准，智力等可见性低的特质差得多；④ 与识谎账本不矛盾——预测「给人的印象与后续评价」和判断「这句话真假」是两个任务，效度天差地别，这正是要教的区分。流行版「几秒看穿本质」（《Blink》式）按 D 级处理。
-- **讲法**：第 0 级与识谎账本并列——一个管「判谎言有多差」，一个管「判印象/结果有多准」，构成校准的双面；第 6 级整合时回引。
+### Criminal P2-01 · Meta-Analysis of Profiling Accuracy: Self-Described Profilers Are No More Accurate
 
-### 其他 P2-02 · 情绪识别的群体内优势：同文化的人好读约 9 个百分点
+- **Core**: A two-part meta-analysis of published profiling-accuracy experiments. Part 1 (self-described profilers plus experienced investigators vs. control groups such as students and psychologists): they **did not outperform** controls in any of the four domains of predicting offenders' cognitive processes, physical characteristics, offense behavior, or social habits and history; only on "overall characteristics" were they marginally slightly better, with point estimates near zero or negative and wide confidence intervals (30 effect sizes, 981 participants). Part 2 (self-described profilers alone compared against everyone): they outperformed in several domains including overall characteristics, but the authors explicitly point out that the underlying studies have serious methodological flaws (confused definitions of "profiler," small samples, tasks unlike real investigations). Narrative review: the argumentative basis of the profiling literature is mainly common sense and anecdote, not testing.
+- **Source**: Snook, Eastwood, Gendreau, Goggin & Cullen (2007), *Criminal Justice and Behavior*, 34(4), 437–453, DOI 10.1177/0093854806296925 (abstract and in-text numbers checked).
+- **Evidence level**: A. **Empirical status**: refuted/criticized — the tested claim that "profilers are more accurate" essentially does not hold; the limited positive result in Part 2 must be retained as is, and Part 1 must not be cited alone.
+- **How to teach**: Cross-reference with C10 (SPOT) and C37 (the Stagg profiling case) — one reads behavior, the other reads a crime scene; institutionalized misjudgment has the same structure in both; the way the expert halo is priced in judicial settings shares its origin with the Level 0 confidence–accuracy r=.04.
 
-- **核心**：情绪识别在所有文化间都高于机会水平（普遍性成分成立），但表达者与判断者属于同一国家/民族/地区群体时，准确率系统性更高（in-group advantage，「文化口音」）；两群体相互接触越多（同国居住、地理邻近、通讯往来），优势越小；多数群体成员判断少数群体成员时比反过来更差。
-- **关键数字与出处**：元分析汇总 97 项研究：同文化判断的准确率比跨文化高 **9.3 个百分点**（Elfenbein & Ambady 2002, *Psychological Bulletin*, 128(2), 203–235，DOI 10.1037/0033-2909.128.2.203；原文摘要核对，9.3 为后续同行评议论文的标准转引，原文方向与量级一致）。配套短文同刊 243–249 页（DOI 10.1037/0033-2909.128.2.243）。
-- **证据等级**：A。**实证状态**：有元分析重叠。
-- **边界**：① 9.3 个百分点是**群体平均差**，不许换算成对某个具体外国人/外地人的判断折扣；② 优势随接触量缩小——它测的是熟悉度，不是「文化隔绝定律」；③ 纳入研究以摆拍表情、强迫选择范式为主，自然情境下差距形态可能不同，引用时带范式。
-- **讲法**：给第 0 级「文化校准」补数字锚点，与 C17（Knox 案）双向引用；第 3 级讲普遍性主张时作对照面。
+### Criminal P2-02 · The Profiling Illusion: Why an Ineffective Technique Looks Effective
 
----
+- **Core**: A theoretical critique from the same team: public and police belief in profiling is an "illusion," maintained jointly by information-side distortions (anecdote transmission, repeated assertion, the "expert profiler" label, reporting only the hits) and cognition-side mechanisms (reasoning errors, Barnum-style reading of meaning into vague statements, imitation, treating fiction as fact). Conclusion: until it gains scientific support, profiling should not be used as an investigative tool.
+- **Source**: Snook, Cullen, Bennell, Taylor & Gendreau (2008), *Criminal Justice and Behavior*, 35(10), 1257–1276, DOI 10.1177/0093854808321528 (checked against the publisher's bibliographic page; theoretical review, no data of its own).
+- **Evidence level**: C (theoretical review / scholarly argument, no empirical data of its own; the belief-formation mechanisms it cites have separate independent support in psychology). **Empirical status**: contested (the explanatory framework itself has not been directly experimentally tested).
+- **How to teach**: Immediately after P2-01; cross-reference with Mental Model 4 (bias determines the score) — this is a complete specimen of "expert halo + Barnum effect," and its everyday version is any "people-reading expert's" collection of hit stories.
 
-## 簇三 · 声音（其他 P2-03、P2-04）
+### Criminal P2-03 · Testing the Homology Assumption: People Who Offend Alike Do Not Have Alike Backgrounds
 
-### 其他 P2-03 · 声音能读出情绪：等值约七成（五选一），且有自己的声学线索谱
+- **Core**: Profiling's implicit foundation is the "homology assumption" — the more similar offenders' offense behavior, the more similar their background characteristics. Tested directly on a sample of 100 British male stranger rapists: between similarity of offense behavior and similarity of age, sociodemographic characteristics (employment, ethnicity), and prior record, **not one set of comparisons showed a positive linear relationship**. The homology assumption is oversimplified and insufficient to support profiling inference.
+- **Source**: Mokros & Alison (2002), *Legal and Criminological Psychology*, 7(1), 25–43, DOI 10.1348/135532502168360 (journal abstract checked).
+- **Evidence level**: B. **Empirical status**: field/archival data (archival correlational study, no experimental manipulation; single offense type, single sample, later studies reach inconsistent conclusions, and teaching must retain this boundary).
+- **How to teach**: The foundation entry of the profiling unit. Everyday transfer: "He does things the way X does, so he is probably that kind of person too" is the same kind of inference, and it likewise lacks a foundation.
 
-- **核心**：只听声音（不见脸），听者对基本情绪的识别显著高于机会水平；不同情绪有相对稳定的声学轮廓（音高均值与变化幅度、强度、语速的组合）：悲伤＝低音高、慢语速、低强度；愤怒/恐惧/快乐＝较高音高、快语速，其中愤怒与快乐的音高变化幅度更大。愤怒与悲伤在声音通道中相对最好认；声音情绪识别同样存在群体内优势。
-- **关键数字与出处**：Juslin & Laukka (2003), *Psychological Bulletin*, 129(5), 770–814，DOI 10.1037/0033-2909.129.5.770。解码元分析含 39 项研究、60 个听辨实验：同文化声音情绪识别**等值于**五选一强迫选择下 **70% 正确**（机会水平 20%；「等值」为机会校正后的换算口径，不是原始命中率）；同文化比跨文化高约 **7%**（原文口径，未区分百分点）。已回作者本人撰写的 Scholarpedia「Speech emotion analysis」条目（Juslin & Scherer）核对；研究数按原文口径为 39 项 / 60 个实验。
-- **证据等级**：A。**实证状态**：有元分析重叠。
-- **边界**：① 70% 是**演员式/实验室表达 + 强迫选择**范式的等值数字，自然对话中未经训练的听者远达不到，不许脱离范式引用；② 声学轮廓是**组合概率**，任何单一参数（如「音调高＝生气」）都不成立，与第 4.5 级既有纪律（音高反映唤醒而非具体意图）一致；③ 情绪识别 ≠ 撒谎判断，本条不得被挪用去支持「听声音识谎」；声音压力分析仪按 D 级处理（NIJ 实地评估：检出 15% 谎言、误报 8.5%、总体约 50%）。
-- **讲法**：第 4.5 级先讲本条（声音读情绪：中等可用），再讲既有欺骗线索（≈零），让学生亲眼看到同一通道在两个任务上的效度落差。
+### Criminal P2-04 · The Personality Paradox: Inferring Personality from Crime-Scene Behavior Starts from a Wrong Premise
 
-### 其他 P2-04 · 音高与支配感：低音嗓门赢的是「知觉」，不是能力
+- **Core**: Most profiling methods rely on "naive trait theory" — assuming behavior is consistent across situations and that behavioral configurations correspond stably to background characteristics. Personality psychology supports only the first half (the same offender shows behavioral consistency across cases), not the second half (the interaction of person and situation determines behavior). Profiling reports based on naive trait theory should be used cautiously in investigations, **should not be admitted as courtroom evidence** before predictive validity is demonstrated, and do not meet the basic threshold for expert testimony.
+- **Source**: Alison, Bennell, Mokros & Ormerod (2002), *Psychology, Public Policy, and Law*, 8(1), 115–135, DOI 10.1037/1076-8971.8.1.115 (original abstract checked).
+- **Evidence level**: C (theoretical argument, no empirical data of its own; its empirical premises are partly supported by studies of the P2-03 kind). **Empirical status**: contested.
+- **How to teach**: Pair with P2-03 (one breaks the foundation, one lays it); it can also be front-loaded at Level 0 as a general warning about "behavior → trait" inference — reading a stable personality off a single behavior is exactly the leap this course trains students to quit.
 
-- **核心**：同一句话用数字手段升高/降低音高后，听者系统性地更愿意把低音版本选为领导者（男女说话者、男女听者皆然）；低音同时被知觉为更强壮、更有能力、更可信——这些都是**听者的知觉偏向**，研究测的是投票选择与印象评分，不是说话者的真实能力。
-- **关键数字与出处**：Klofstad, Anderson & Peters (2012), *Proceedings of the Royal Society B*, 279(1738), 2698–2704（DOI 10.1098/rspb.2012.0311；PMC 全文摘要核对，未逐表核具体百分比，讲授只讲设计与方向）；后续同组研究 Klofstad, Anderson & Nowicki (2015, *PLoS ONE*) 方向一致，偏好由「更强壮/更有能力/更年长」的知觉中介。
-- **证据等级**：B（单项实验，同组多次复现方向一致，无元分析汇总）。**实证状态**：有实验数据。
-- **边界**：① 只许讲「听者**觉得**低音者更像领导」，不许讲「低音者更有领导力/更诚实」；② 效应来自实验室投票范式，真实选举/面试中被大量其他信息稀释；③ 教学用途是**防御性**的——提醒学生自己的判断正被音高这类无关变量牵引，与心智模型 4 呼应。
-- **讲法**：第 4.5 级「声音还会骗听者：特质知觉」；或第 0 级校准材料（第一印象的偏向来源之一）。
+### Criminal P2-05 · Testing the "Organized / Disorganized" Dichotomy: The FBI's Flagship Classification Has No Data Structure
 
----
-
-## 簇四 · 互动同步（其他 P2-05）
-
-### 其他 P2-05 · 互动同步：一起动，真的会更亲近——但「看到同步」不能反推关系
-
-- **核心**：实验**操纵**两人动作同步（同节拍走路、敲击、摇摆）后，亲社会行为、感知到的社会联结与积极情绪都有小到中等的提升；自然互动中的行为模仿与好感/亲和评分也有小幅正相关。但证据链的方向是「同步 → 好感」的因果操纵，**不是**「观察到同步 → 诊断关系好」的效度研究。
-- **关键数字与出处**：元分析 42 项独立研究、N=4,327（健康非临床样本，同步操纵 vs 对照）：亲社会行为平均效应 **0.28**（95% CI [0.22, 0.34]，k=24，中等），感知社会联结 **0.17**（95% CI [0.12, 0.23]，k=53，异质性 I²=54.73%），社会认知 **0.17**，积极情绪 **0.11**（Mogan, Fischer & Bulbulia 2017, *Journal of Experimental Social Psychology*, 72, 13–20，DOI 10.1016/j.jesp.2017.03.009）。已回原文结果段与讨论段核对（四值与 CI 均见原文）。细化口径：积极情绪效应在「同步 vs 一般社会协调」对比下不显著（0.08，95% CI [−0.02, 0.17]）——起作用的可能只是「一起动」，不是「精确同拍」；群体越大，亲社会行为与积极情绪效应越强，联结与社会认知不受群体大小调节。
-  - 反向警示（**转引**，未回原文）：另一份元分析指出，当实验者对实验假设不知情（控制实验者偏倚）时，同步对亲社会**行为**的效应消失，仅亲社会**态度**的效应保留（Rennung & Göritz 2016，结论经 MIT Press *Open Mind* 2023 年论战文章转述）。引用 0.28 时必须连此警示一起讲，并标明转引。
-  - 模仿—亲和方向：Vicaria & Dickens (2016), *Journal of Nonverbal Behavior*, 40(4), 335–361（DOI 10.1007/s10919-016-0238-8）确认协调与好感类结果的小幅正相关（具体效应量未核，只作定性引用）。
-- **证据等级**：A（元分析锚点，含一份得出更弱结论的元分析，两说并列）。**实证状态**：有元分析重叠（效应量大小与实验者偏倚的影响有争议）。
-- **边界**：① **方向铁律**：同步操纵研究支持的是「想增进亲近感可以一起做节律性活动」，不支持「他俩动作很同步所以关系一定好」——后者是把因果实验当诊断工具，与 SPOT 式误用同构，必须明说；② 效应量小到中等且可能被实验者偏倚灌水；③ 刻意模仿被对方察觉时会反噬好感（销售话术版「镜像操控术」按 D 级处理）。
-- **讲法**：第 2 级末尾或第 6 级「读互动，不只读个人」；本课其余内容全是「一个人读另一个人」，本条补互动层面。
+- **Core**: The FBI Behavioral Science Unit's serial-killer dichotomy (organized / disorganized, with personality and lifestyle inferred back from crime-scene features) had previously received only one small-scale, methodologically questioned test. Canter et al. ran a multidimensional scaling analysis on 39 crime-scene features from 100 murders committed by 100 American serial killers: **there is no** discrete subset of features corresponding to the dichotomy; "organized" features are the norm shared by most serial murders, and "disorganized" features are rare and do not form an independent type. The paper also notes that knowledge of such classifications spreads mainly through popular books rather than peer-reviewed journals — the "Hollywood effect."
+- **Source**: Canter, Alison, Alison & Wentink (2004), *Psychology, Public Policy, and Law*, 10(3), 293–320, DOI 10.1037/1076-8971.10.3.293 (original abstract checked).
+- **Evidence level**: B. **Empirical status**: refuted/criticized — what is refuted is the dichotomy itself; this is the original refutation source for the D-level popular claim (reverse inferences of the "an organized killer must be highly intelligent and live respectably" kind).
+- **How to teach**: Contrast with the Level 2 body-part signal table — both are "classification tables that look professional," but one is a C-level experience-based source and the other cannot even pass a data test of its classification structure; professional appearance is not evidence.
 
 ---
 
-## 簇五 · 发展（其他 P2-06）
+## Cluster 2 · Thin Slices and Culture (Other P2-01, P2-02)
 
-### 其他 P2-06 · 表情识别的发展轨迹：不是一生下来就会读脸，青少年还在发育中
+### Other P2-01 · "Thin Slice" Judgments: What a Few Dozen Seconds of Behavioral Sample Can and Cannot Predict
 
-- **核心**：表情识别能力从儿童期到青春期持续发展，且**按情绪分化**：快乐最早达到成人水平；悲伤、愤怒在儿童中期已接近成人；惊讶、恐惧、厌恶的准确率随年龄持续上升至青春期；青春期本身（不只是年龄）对厌恶、愤怒的识别有额外影响；女孩有小幅优势。心理物理学阈值研究给出同一图景的另一测法：识别快乐所需信号最少、恐惧最多。
-- **关键数字与出处**：
-  - Lawrence, Campbell & Skuse (2015), *Frontiers in Psychology*, 6:761（DOI 10.3389/fpsyg.2015.00761）：N=478、6–16 岁横断样本，Ekman-Friesen 标准脸谱——快乐、惊讶、恐惧、厌恶随年龄线性改善；悲伤、愤怒儿童中期已近成人、无显著年龄趋势；中—晚青春期对厌恶与愤怒有独立于年龄的提升；女性小幅优势（PMC 全文摘要核对）。
-  - Rodger, Vizioli, Ouyang & Caldara (2015), *Developmental Science*, 18(6), 926–939（DOI 10.1111/desc.12281）：阈值法测得快乐平均只需约 **35%** 信号量即可辨认，恐惧需约 **97%**；厌恶/中性/愤怒随年龄陡峭改善，悲伤/惊讶渐进改善，快乐与恐惧在阈值口径下自幼近成人水平（原文摘要核对）。
-- **证据等级**：B + B（两项独立研究分别标级；本方向未检索到元分析，不合并升 A）。**实证状态**：有实验数据。
-- **边界**：① 两项研究在**恐惧**轨迹上口径不同（准确率口径：恐惧晚熟；阈值口径：恐惧自幼稳定但所需信号量最高）——两说并列，正好教「测法不同、结论形状不同」；② 全部为群体平均轨迹，不许用来给某个具体孩子贴「发育慢」标签；③ 研究用标准摆拍脸谱，自然表情的识别发展更慢、更依赖情境，引用时带范式。
-- **讲法**：第 3 级开头「读脸之前先看年龄」校准段；练习可加一题「用同一标准要求 8 岁孩子和成人『把情绪说清楚』错在哪」。
+- **Core**: Watching less than 5 minutes (even less than 30 seconds) of a person's expressive-behavior clip predicts their interpersonal/clinical outcomes at a moderate average correlation; extending observation time does **not** yield higher accuracy; which channel is used for prediction (face, speech, body, tone of voice) makes no significant difference to accuracy. A later classic single study: strangers' ratings after watching silent clips of teachers (≤30 seconds) predict end-of-semester student evaluations (Ambady & Rosenthal 1993; teach only the design and direction, do not cite the specific r value circulating secondhand).
+- **Key numbers and source**: Meta-analytic total effect **r = .39**, aggregating 38 outcomes, with samples of behavioral observation under 5 minutes; the "<30 seconds" and "4–5 minutes" groups show no significant difference in predictive accuracy; channel type is unrelated to accuracy (Ambady & Rosenthal 1992, *Psychological Bulletin*, 111(2), 256–274, DOI 10.1037/0033-2909.111.2.256; original checked).
+- **Evidence level**: A (meta-analytic anchor) + B (the 1993 single study). **Empirical status**: meta-analysis overlap.
+- **Boundaries**: (1) r=.39 is a **moderate** correlation, not "seeing through" someone; (2) what is predicted is mostly **evaluative outcomes** (student evaluations, clinical ratings), and the evaluations themselves may share the same bias as the judges (e.g., the appearance halo) — predicting an evaluation ≠ predicting objective ability; (3) validity differentiates by trait: highly visible traits such as extraversion are judged more accurately, low-visibility traits such as intelligence much worse; (4) this does not contradict the lie-detection ledger — predicting "the impression someone makes and their later evaluations" and judging "whether this sentence is true" are two different tasks whose validities differ enormously, and that distinction is exactly what is to be taught. The popular version, "seeing through someone's essence in seconds" (*Blink*-style), is handled as D-level.
+- **How to teach**: At Level 0, alongside the lie-detection ledger — one governs "how bad lie judgments are," the other "how accurate impression/outcome judgments are," together forming the two faces of calibration; cite back at Level 6 integration.
 
----
+### Other P2-02 · The In-Group Advantage in Emotion Recognition: People of the Same Culture Are About 9 Percentage Points Easier to Read
 
-## 簇六 · 临床边界（其他 P2-07、P2-08）
-
-两条合组，教学价值不在「识别病人」，而在校准双向预期：当互动对象的通道或状态与你不同时，「他没读懂我」与「我读不懂他」都可能是通道差异而非态度问题。**两条的强制边界随条保留，讲授时必须连同边界一起讲。**
-
-### 其他 P2-07 · 自闭谱系的情绪识别差异：真实存在、远小于流行说法，且机制可能另有主角
-
-- **核心**：谱系群体在面部情绪识别任务上平均确有困难，但原始效应被发表偏倚灌水，校正后只剩中等偏小；快乐识别基本完好；个体差异极大（异质性显著）。后续研究提出：真正预测识别困难的可能是共病的**述情障碍**（难以识别与描述自身情绪），而非自闭特质本身——控制述情障碍后，自闭与识别困难的关联消失。
-- **关键数字与出处**：
-  - 元分析 48 篇论文、980+ 名谱系参与者：识别困难原始平均效应 **−0.80**（95% CI −0.57 至 −0.99），发表偏倚校正后降为 **0.41**；快乐识别仅边缘受损；年龄与 IQ 均非显著调节变量；研究间异质性显著（Uljarevic & Hamilton 2013, *Journal of Autism and Developmental Disorders*, 43(7), 1517–1526，DOI 10.1007/s10803-012-1695-5；原文摘要与结果段核对）。
-  - 述情障碍假说：Bird & Cook (2013), *Translational Psychiatry*, 3, e285（DOI 10.1038/tp.2013.61）；配套实验 Cook et al. (2013), *Psychological Science*, 24(5), 723–732——述情障碍（而非自闭严重程度）预测表情识别精度（PMC 全文摘要核对）。
-- **证据等级**：A（元分析锚点）+ B（机制假说的实验支持，假说本身仍在检验中）。**实证状态**：有元分析重叠（效应大小受发表偏倚影响、机制解释有争议）。
-- **边界注记（强制，随卡入课）**：① **严禁把临床标签当读人结论**——本条只许用于调整自己的沟通预期（如把情绪说得更明确、给对方留更长的反应时间），不许用于判断某个具体的人「是不是自闭症」，更不许反过来用「他读不懂表情」给人贴诊断；② 群体平均差 + 大异质性意味着大量谱系个体的识别能力在正常范围内，个体层面不可推断；③ 快乐识别基本完好、校正后效应 0.41——流行说法「自闭症者完全读不懂情绪、没有共情」与数据不符，按 D 级处理。
-- **讲法**：第 6 级「当对方的通道和你不一样」，与 P2-08 合并成临床校准组；或第 3 级边界材料。
-
-### 其他 P2-08 · 抑郁与社交焦虑如何改变「读」与「被读」：效应真实但小，且方向和直觉相反
-
-- **核心**：
-  - 抑郁：重性抑郁群体的表情识别有**普遍性小幅**下降，但**悲伤识别被保留**——流行的「抑郁者把一切都读成负面」在识别准确率数据上不成立；更接近数据的说法是对积极表情的识别受损相对明显、对模糊/中性面孔的负面**解释**偏向（后者未被该元分析系统量化，只作方向提示）。
-  - 社交焦虑：核心特征是**注视回避**——对情绪面孔（负性与正性皆然）的眼接触显著减少，同时对愤怒面孔有早期注意偏向。即：一个社交焦虑的人躲开你的眼神，数据支持的解释是焦虑本身，而不是「心虚/撒谎」——这是给第 0 级头号误读（眼神躲闪＝撒谎）补的临床级反例。
-- **关键数字与出处**：
-  - Dalili, Penton-Voak, Harmer & Munafò (2015), *Psychological Medicine*, 45(6), 1135–1144（DOI 10.1017/S0033291714002591）：k=22 个独立样本，总识别损伤 **g = −0.16**（95% CI −0.25 至 −0.07）；分情绪 g 在 −0.42 至 −0.17 之间（愤怒、厌恶、恐惧、快乐、惊讶），唯**悲伤不显著**（g = −0.09，p = .23）；作者明确指出效应小、既往研究普遍功效不足，且检出小样本偏倚（原文摘要与结果段核对）。
-  - Günther et al. (2021), *Progress in Neuro-Psychopharmacology & Biological Psychiatry*, 111, 110353：眼动研究系统综述与元分析（30 篇）——社交焦虑障碍患者对负性面孔的眼接触减少 **g = −0.67**、对正性面孔 **g = −0.49**；对愤怒（vs 中性）面孔的早期注意偏向 g = 0.21（出版方摘要核对）。
-  - 补充：Lacombe et al. (2023), *Cognitive Therapy and Research*, 47(5), 732–751 元分析（16 篇，N=788）方向一致——社交焦虑组总体识别较差、快乐识别尤甚（部分结果功效不足，作者自注；摘要核对）。
-- **证据等级**：A（两份元分析锚点）。**实证状态**：有元分析重叠。
-- **边界注记（强制，随卡入课）**：① **严禁把临床标签当读人结论**——不许用本条判断某个具体的人「是不是抑郁/焦虑」，也不许用「他回避眼神」反推任何诊断；本条的唯一正当用途是：当已知对方处于这类状态时，校准自己的预期（对方的平淡反应、回避注视可能来自状态而非对你的态度），并把沟通改得更明确、更低压；② 抑郁的效应 g=−0.16 是**小效应**，且有小样本偏倚——讲授时必须连同「小」字一起讲，不许讲成「抑郁者读不懂人」；③ 涉及具体同学的求助/倾诉场景时，处置走课程既有的转介口径（辅导员、学校心理中心），本条不提供任何筛查或诊断功能。
-- **讲法**：与 P2-07 合并为第 6 级「状态与通道差异」校准组；社交焦虑的眼神回避一条同时回链第 0 级辟谣清单（眼神躲闪条）。
+- **Core**: Emotion recognition is above chance across all cultures (the universality component holds), but when expresser and judge belong to the same national/ethnic/regional group, accuracy is systematically higher (in-group advantage, a "cultural accent"); the more contact the two groups have (living in the same country, geographic proximity, communication), the smaller the advantage; members of a majority group judging members of a minority group do worse than the reverse.
+- **Key numbers and source**: Meta-analysis aggregating 97 studies: same-culture judgment accuracy is **9.3 percentage points** higher than cross-cultural (Elfenbein & Ambady 2002, *Psychological Bulletin*, 128(2), 203–235, DOI 10.1037/0033-2909.128.2.203; original abstract checked; 9.3 is the standard secondary citation in later peer-reviewed papers, and the original's direction and magnitude agree). Companion short article in the same journal, pp. 243–249 (DOI 10.1037/0033-2909.128.2.243).
+- **Evidence level**: A. **Empirical status**: meta-analysis overlap.
+- **Boundaries**: (1) 9.3 percentage points is a **group-average difference** and must not be converted into a judgment discount for any specific foreigner or person from elsewhere; (2) the advantage shrinks with amount of contact — it measures familiarity, not a "law of cultural isolation"; (3) the included studies are dominated by posed-expression, forced-choice paradigms; the shape of the gap in natural settings may differ, so cite with the paradigm attached.
+- **How to teach**: Supplies a numerical anchor for Level 0 "cultural calibration," with two-way cross-reference to C17 (the Knox case); serves as the contrast face when Level 3 teaches universality claims.
 
 ---
 
----
+## Cluster 3 · Voice (Other P2-03, P2-04)
 
-## 簇七 · 精神病态与表情识别（犯罪 P2-06～P2-08）
+### Other P2-03 · The Voice Can Be Read for Emotion: Equivalent to About 70% (Five-Choice), with Its Own Acoustic Cue Profile
 
-三条合组讲「读人者的读人能力本身有系统性盲区」：前两条是两项元分析的一立一修（特异性主张被后来的证据修正，本身就是元分析自我修正的教学标本），第三条把镜头转回观察者——连结构化工具加受训专家都挡不住立场漂移。**组间效应不许反推个体**：读不出恐惧表情不能用来给任何具体个人贴精神病态标签。
+- **Core**: Listening to voice alone (without seeing the face), listeners recognize basic emotions significantly above chance; different emotions have relatively stable acoustic profiles (combinations of mean pitch and pitch variability, intensity, and speech rate): sadness = low pitch, slow rate, low intensity; anger/fear/happiness = higher pitch, fast rate, with anger and happiness showing greater pitch variability. Anger and sadness are relatively the easiest to recognize in the voice channel; voice emotion recognition also shows an in-group advantage.
+- **Key numbers and source**: Juslin & Laukka (2003), *Psychological Bulletin*, 129(5), 770–814, DOI 10.1037/0033-2909.129.5.770. The decoding meta-analysis includes 39 studies and 60 listening experiments: same-culture voice emotion recognition is **equivalent to** **70% correct** under five-choice forced choice (chance level 20%; "equivalent" is the chance-corrected conversion, not the raw hit rate); same-culture is about **7%** higher than cross-cultural (the original's wording, not distinguishing percentage points). Checked against the Scholarpedia entry "Speech emotion analysis" written by the author himself (Juslin & Scherer); the study counts follow the original: 39 studies / 60 experiments.
+- **Evidence level**: A. **Empirical status**: meta-analysis overlap.
+- **Boundaries**: (1) 70% is an equivalent figure for the **actor-style/laboratory expression + forced-choice** paradigm; untrained listeners in natural conversation fall far short, and it must not be cited stripped of its paradigm; (2) acoustic profiles are **combinatorial probabilities**, and no single parameter (e.g., "high pitch = angry") holds, consistent with the existing Level 4.5 discipline (pitch reflects arousal, not specific intent); (3) emotion recognition ≠ lie judgment, and this entry must not be repurposed to support "detecting lies by voice"; voice stress analyzers are handled as D-level (NIJ field evaluation: detected 15% of lies, false alarms 8.5%, overall about 50%).
+- **How to teach**: At Level 4.5, teach this entry first (reading emotion from voice: moderately usable), then the existing deception cues (≈zero), letting students see with their own eyes the validity gap between two tasks in the same channel.
 
-### 犯罪 P2-06 · 反社会人群的恐惧表情识别缺陷
+### Other P2-04 · Pitch and Perceived Dominance: A Low Voice Wins "Perception," Not Ability
 
-- **核心**：20 项研究、38 个独立样本、1,244 名参与者的元分析（样本含精神病态、品行障碍、攻击性、犯罪、外化行为等以反社会性为主要定义的人群）。三种分析口径一致：反社会人群识别**恐惧**与**悲伤**表情显著更差，惊讶在三种口径中的两种显著；愤怒、厌恶、快乐无一致缺陷。恐惧缺陷显著大于其余五种表情，且做任务难度校正后依然成立——不是「恐惧本来就难认」能解释的。调节变量（是否精神病态分类、平均年龄、女性比例）均无一致调节效应。作者推论与杏仁核功能异常相关，但原文自陈：行为数据不能确证神经解剖基质。
-- **关键数字与出处**：Marsh & Blair (2008), *Neuroscience and Biobehavioral Reviews*, 32(3), 454–465, DOI 10.1016/j.neubiorev.2007.08.003（PMC2255599 全文逐表核对）。恐惧：非参数 Z=4.25, P<0.0000001；正确率口径 t(15)=5.65, P<0.001；效应量口径 t(16)=7.15, P<0.001。悲伤 Z=2.46, P<0.006。任务难度校正：反社会组恐惧 Z=−0.94 vs 对照组 −0.54, t(16)=2.19, P<0.05。文件抽屉数：恐惧需 241 个、悲伤需 106 个零效应未发表研究才能使结果不显著。
-- **证据等级**：A（元分析）。**实证状态**：有元分析重叠——恐惧/悲伤缺陷方向稳健；「特异于恐惧」的强主张在后续元分析中被修正（见犯罪 P2-07），两条须并列讲授，不许只引本条。
-- **边界**：① 样本绝大多数为临床诊断、服刑或封闭机构人群，仅 3 项研究取自社区样本——向日常人群推广保留此边界；② 对方读不出你的恐惧/悲伤，不等于对方在演或在撒谎；③ 严禁反推个体诊断。
-- **讲法**：精神病态单元首条，与犯罪 P2-07 配对（一立一修）；第 4 级「情绪≠谎言」的镜像面——被读者的情绪可能根本没被对方接收到。
-
-### 犯罪 P2-07 · 精神病态情绪识别缺陷是弥漫性的，不止恐惧与悲伤
-
-- **核心**：26 项研究、29 个实验、N=1,376，覆盖六种情绪 × 三种通道（面孔 22 个实验、声音 6 个、姿态 1 个）。结论修正犯罪 P2-06 的「特异性」图景：缺陷跨面孔与声音两种通道弥漫存在，多种情绪（不止恐惧与悲伤）显著受损，成人与儿童/青少年样本中均如此。作者自陈：现有数据不足以干净分离年龄效应与精神病态情感因子的独立贡献。姿态通道只有 1 个实验，不足以立论——不许把「身体姿态也读不出」写成结论。
-- **关键数字与出处**：Dawel, O'Kearney, McKone & Palermo (2012), *Neuroscience and Biobehavioral Reviews*, 36(10), 2288–2304, DOI 10.1016/j.neubiorev.2012.08.006（PubMed 原文摘要核对：26 研究 / 29 实验 / N=1,376 / 通道构成）。分情绪效应量原稿表格未取得，**留空**，不许凭摘要补数字。**转引标注**：Wilson et al. (2011) 元分析（23 个独立效应量）报告各情绪缺陷 N 加权 r=.06–.12、恐惧与悲伤数值上最大——此数字转引自 Dawel 2012 引言，且 Dawel 等同时批评 Wilson 使用固定效应模型与 α=.10 有抬高 I 类错误之嫌；引用 Wilson 数字必须连同这条方法批评一起引。
-- **证据等级**：A（元分析）。**实证状态**：有元分析重叠（与犯罪 P2-06 方向一致、范围更宽；两篇对「特异 vs 弥漫」的分歧原样保留）。
-- **讲法**：紧随犯罪 P2-06；与第 4.5 级声音通道互引——声音情绪识别同样受损，说明缺陷不在某一张脸的读法上，而在情绪线索加工本身。
-
-### 犯罪 P2-08 · PCL-R 法庭评分者漂移：同一人、同一档案，分数随「为谁工作」漂移
-
-- **核心**：两项研究拼出完整链条。①现场研究：321 名性犯罪者、20 名州签约评估者的 PCL-R 总分中，**30% 以上的变异来自评估者之间的差异**而非被评估者本身；两名最高产评估者的平均分相差近 10 分（PCL-R 总分 40 分制）；22 名被评估两次者的评分者一致性 ICC=.47。对照 PCL-R 手册报告的研究情境一致性 .86–.94，现场信度大幅缩水。②受控实验：108 名法医心理学家/精神科医生审同一批罪犯档案，仅被误导以为自己为辩方或控方工作——以为为控方工作的给更高风险分、以为为辩方工作的给更低分，效应量 d 最大达 0.85。实验排除了「律师挑本来就合意的专家」的选择效应解释，证明漂移可由立场预期本身造成（对抗性忠诚效应，adversarial allegiance）。
-- **关键数字与出处**：①Boccaccini, Turner & Murrie (2008), *Psychology, Public Policy, and Law*, 14(4), 262–283, DOI 10.1037/a0014523（期刊原文 PDF 摘要核对：321 人 / 20 名评估者 / >30% 变异 / 均分差近 10 分 / 22 人子样本 ICC=.47；手册 .86–.94 见原文正文；原报告标为二手汇总，第二轮已回原文证实，转引标签摘除）。②Murrie, Boccaccini, Guarnera & Rufino (2013), *Psychological Science*, 24(10), 1889–1897, DOI 10.1177/0956797613481812（PubMed 原文摘要核对：108 名专家 / 同档案 / d 最大 0.85）。
-- **证据等级**：B + B（现场档案研究与受控实验各一，分别标级、互相补强，不合并升格）。**实证状态**：有实验数据 + 有现场/档案数据（实验部分为真操纵；现场部分为档案相关，立场与分数的因果方向由实验补足）。
-- **边界**：实验中两件工具（PCL-R 与 Static-99R）都出现漂移，摘要只报告 d 上限 0.85，未在摘要层区分两工具各自数值——**不许把 0.85 直接安到 PCL-R 一件上**。
-- **讲法**：精神病态单元收尾条，也是全课「观察者即变量」的司法版标本：连结构化工具 + 受训专家都挡不住立场漂移，日常「我看人很准」更无豁免。与第 0 级自信—准确 r=.04、心智模型 4（偏向决定成绩）互引；与犯罪 P2-02 画像幻觉对照——一个是工具无效却被信，一个是工具有效但使用者漂移。
+- **Core**: After the same sentence is digitally raised/lowered in pitch, listeners systematically prefer to choose the low-pitched version as a leader (true of male and female speakers and male and female listeners alike); low pitch is simultaneously perceived as stronger, more competent, and more trustworthy — all of these are **listeners' perceptual biases**; the study measures voting choices and impression ratings, not speakers' real ability.
+- **Key numbers and source**: Klofstad, Anderson & Peters (2012), *Proceedings of the Royal Society B*, 279(1738), 2698–2704 (DOI 10.1098/rspb.2012.0311; PMC full-text abstract checked, specific percentages not checked table by table, so teach only the design and direction); a later study by the same group, Klofstad, Anderson & Nowicki (2015, *PLoS ONE*), agrees in direction, with the preference mediated by perceptions of "stronger / more competent / older."
+- **Evidence level**: B (single experiment, repeatedly replicated in the same direction by the same group, no meta-analytic aggregation). **Empirical status**: experimental data.
+- **Boundaries**: (1) Only teach "listeners **feel** low-pitched people seem more leader-like"; never teach "low-pitched people have more leadership / are more honest"; (2) the effect comes from a laboratory voting paradigm and is diluted by large amounts of other information in real elections/interviews; (3) the teaching use is **defensive** — reminding students that their own judgments are being pulled by irrelevant variables like pitch, echoing Mental Model 4.
+- **How to teach**: Level 4.5, "The voice also deceives the listener: trait perception"; or Level 0 calibration material (one source of first-impression bias).
 
 ---
 
-## 簇八 · 司法陈述的法庭地位（犯罪 P2-09）
+## Cluster 4 · Interactional Synchrony (Other P2-05)
 
-只补地位面；CBCA / 现实监控的效应量本体在公开研究综述（见本附录所引论文），不在此重复。
+### Other P2-05 · Interactional Synchrony: Moving Together Really Does Bring People Closer — but "Seeing Synchrony" Cannot Be Reverse-Inferred into a Relationship
 
-### 犯罪 P2-09 · SVA/CBCA 的法庭地位：德国联邦法院 1999 年背书与 2024–25 根基之争
-
-- **核心**：陈述效度分析（SVA，含 CBCA 内容标准）在德国刑事司法中不是民间技巧，而是被最高法院确立过科学标准的专家方法：德国联邦法院（BGH）1999 年 7 月 30 日判决（1 StR 618/98，BGHSt 45, 164）基于两份已发表的科学专家意见，为可信度评估确立了具体科学要求，核心是所谓「零假设」进路——先假设陈述不实、系统检验替代假设，无法维持时才接受陈述源于亲历。2024 年 3 月，受联邦儿童性虐待问题独立专员（UBSKM）资助的 Fegert 等跨学科专家报告公开挑战这套根基：批评「零假设」术语误导性地暗示定量统计程序、给法院虚假确定性、让受害者感到根本性不信任，主张刑事程序放弃该进路、家事与社会补偿程序整体放弃 SVA。2025 年 Volbert 等九位陈述心理学代表人物在同行评议期刊回击：称报告前提错误、脱离文献，SVA 本就是质性的个案程序，系统检验替代假设有国际共识，合规实施的 SVA 仍是评估陈述可信度的最佳方法；Fegert 等同年再答辩，坚持 BGH 1999 年对准确性的评估基于错误前提、主张弃用「零假设」一词。双方共识仅一处：可信度评估是质性、个案化的程序。**本条只记录法庭地位与论争状态，不裁决谁对。**
-- **关键数字与出处**：BGH 判决 1999-07-30, 1 StR 618/98, BGHSt 45, 164（判决著录经多篇同行评议文引用核对）。论争三文：Fegert et al. (2024) UBSKM 资助专家报告（2024 年 3 月发表）；Volbert et al. (2025), *Forensische Psychiatrie, Psychologie, Kriminologie*, 19(3), 204–215, DOI 10.1007/s11757-025-00886-3；Fegert et al. (2025), 同刊 19(3), 216–227, DOI 10.1007/s11757-025-00887-2（两文均为 PsycNET 原文摘要核对）。本条无自有数字。
-- **证据等级**：判例/机构事实 + 同行评议论争（非 A–D 科学等级；地位事实本身可核，方法优劣之争未决）。**实证状态**：有争议（法庭地位是既成事实，科学根基正在公开论争中；「被法院采用 ≠ 被科学定案」的活标本）。
-- **边界**：「2024–25 根基之争」指上述公开论争，不等于 BGH 已改判——截至核查时未见 BGH 推翻 1999 年标准的著录，**讲授时不许写成「德国已废弃 SVA」**。
-- **讲法**：第 5 级提问技术 / 言语内容分析的制度注脚；与犯罪 P2-08 对照讲——专家方法的法庭地位与实际信度是两本账。与 SPOT 案例（C10）互引：制度背书的产生与撤销都慢于证据积累。
-
----
-
-## 簇九 · 审讯关系动力学（犯罪 P2-10）
-
-补 SUE 不管的那一半：SUE 管证据何时出示、陈述如何变得可检验，ORBIT 管关系条件如何影响对方是否参与、怎样抵抗、愿意说多少。
-
-### 犯罪 P2-10 · ORBIT：418 段真实反恐讯问录像中的关系动力学
-
-- **核心**：对英国反恐讯问的现场观察研究：58 名警察讯问者、418 段讯问录像（288 小时），嫌疑人事后全部被判恐怖主义相关罪名。用 ORBIT 编码框架（动机式访谈五策略：自主、接纳、调适、共情、唤起；人际行为圈；信息产出 yield——涉及能力、机会、动机及人物/行动/地点/时间的可核查信息量）做结构方程模型：讯问者的动机式访谈一致行为与嫌疑人的适应性人际行为正相关，后者又与更高信息产出相连；反之，讯问者哪怕轻微的不适应行为（施压、敌意、支配式互动）也与嫌疑人不适应行为增加、信息产出直接降低相连。
-- **关键数字与出处**：Alison, Alison, Noone, Elntib & Christiansen (2013), *Psychology, Public Policy, and Law*, 19(4), 411–431, DOI 10.1037/a0034564（PsycNET 原文摘要核对：58 名讯问者 / 418 段录像 / 288 小时 / 全员事后定罪 / SEM 方向）。嵌套结构为 29 名嫌疑人各 10–43 段。ORBIT 本体未核到独立随机验证或专属元分析；HEAR/动物圈等日常迁移框架为作者综合、按 C 级处理，不在本条内升格。
-- **证据等级**：B（单项同行评议现场观察研究）。**实证状态**：有现场/档案数据（现场观察数据，非实验操纵；广义信息收集式访谈另有元分析方向支持，但那份支持不能挪给 ORBIT 本体）。
-- **边界注记（讲授时必须原样保留）**：① 这是现场观察数据、非随机实验，**关联不等于因果**；② 418 是录像段数而非独立人数（嫌疑人高度嵌套）；③ 样本全为事后定罪者，无无辜者对照，不能估计假供述或误判风险；④ **信息产出高不等于信息为真**——愿意说、说得多、说得真必须分开记账，ORBIT 只处理前两件。
-- **讲法**：第 5 级提问技术与 SUE 并列成双轨：证据轨（SUE/VA）+ 关系轨（ORBIT）；日常迁移只许讲到「施压制造抵抗、尊重维持信息通道」，不许讲成测谎术或「融洽导致真话」。
+- **Core**: After experiments **manipulate** two people's movement synchrony (walking, tapping, rocking in the same rhythm), prosocial behavior, perceived social connectedness, and positive emotion all show small-to-moderate increases; behavioral mimicry in natural interaction also shows a small positive correlation with liking/affiliation ratings. But the direction of the evidence chain is the causal manipulation "synchrony → liking," **not** a validity study of "observing synchrony → diagnosing a good relationship."
+- **Key numbers and source**: Meta-analysis of 42 independent studies, N=4,327 (healthy non-clinical samples, synchrony manipulation vs. control): mean effect for prosocial behavior **0.28** (95% CI [0.22, 0.34], k=24, moderate), perceived social connectedness **0.17** (95% CI [0.12, 0.23], k=53, heterogeneity I²=54.73%), social cognition **0.17**, positive emotion **0.11** (Mogan, Fischer & Bulbulia 2017, *Journal of Experimental Social Psychology*, 72, 13–20, DOI 10.1016/j.jesp.2017.03.009). Checked against the original's results and discussion sections (all four values and CIs appear in the original). Refined wording: the positive-emotion effect is non-significant under the "synchrony vs. general social coordination" contrast (0.08, 95% CI [−0.02, 0.17]) — what does the work may be merely "moving together," not "precise same-beat synchrony"; the larger the group, the stronger the prosocial-behavior and positive-emotion effects, while connectedness and social cognition are not moderated by group size.
+  - Reverse warning (**secondary citation**, original not consulted): another meta-analysis points out that when experimenters are blind to the experimental hypothesis (controlling experimenter bias), synchrony's effect on prosocial **behavior** disappears and only the effect on prosocial **attitudes** remains (Rennung & Göritz 2016, conclusion as relayed by a 2023 debate article in MIT Press *Open Mind*). When citing 0.28, this warning must be taught along with it and labeled as a secondary citation.
+  - Mimicry–affiliation direction: Vicaria & Dickens (2016), *Journal of Nonverbal Behavior*, 40(4), 335–361 (DOI 10.1007/s10919-016-0238-8) confirms a small positive correlation between coordination and liking-type outcomes (specific effect sizes not checked; qualitative citation only).
+- **Evidence level**: A (meta-analytic anchor, including one meta-analysis reaching a weaker conclusion; both accounts presented side by side). **Empirical status**: meta-analysis overlap (effect-size magnitude and the influence of experimenter bias are contested).
+- **Boundaries**: (1) **Direction iron rule**: synchrony-manipulation studies support "if you want to increase closeness, you can do rhythmic activities together"; they do not support "those two move very synchronously, so their relationship must be good" — the latter treats a causal experiment as a diagnostic tool, structurally the same misuse as SPOT, and this must be stated explicitly; (2) effect sizes are small to moderate and may be inflated by experimenter bias; (3) deliberate mimicry, once noticed by the other party, backfires on liking (the sales-script version, "mirroring manipulation," is handled as D-level).
+- **How to teach**: End of Level 2 or Level 6, "Read the interaction, not only the individual"; the rest of this course is all "one person reading another," and this entry supplies the interaction level.
 
 ---
 
-## 簇十 · 神经犯罪学（犯罪 P2-11）
+## Cluster 5 · Development (Other P2-06)
 
-机制层背景，不是读人技术；入课的真正理由是反向推断铁律。
+### Other P2-06 · The Developmental Trajectory of Expression Recognition: Nobody Is Born Reading Faces, and Adolescents Are Still Developing
 
-### 犯罪 P2-11 · 前额叶结构与功能减退的影像元分析（43 项研究）
-
-- **核心**：43 项结构与功能影像研究的元分析（789 名反社会个体、473 名对照；反社会样本男性占 83.9%）：反社会人群前额叶结构/功能总体显著减退，总体 d=−0.60；功能研究（31 项，d=−0.72）与结构研究（12 项，d=−0.37）均显著，两者差异不显著。分区定位只在三处显著：右眶额皮层 d=−0.48、左背外侧前额叶 d=−0.83、右前扣带回 d=−1.12；左眶额、右背外侧、腹外侧、内侧前额叶均不显著。调节分析：暴力/非暴力、机构/社区、精神病态/非精神病态、共病与否、对照类型均无显著调节。异质性警告：多数分区与亚组 Q 检验显著（效应量在研究间真实散布），总体 d 是平均数不是统一常数；影像方法间差异（fMRI d=−0.89 最强、SPECT d=−0.23 不显著）提示方法学变量参与塑造结果。
-- **关键数字与出处**：Yang & Raine (2009), *Psychiatry Research*, 174(2), 81–88, DOI 10.1016/j.pscychresns.2009.03.012（PMC2784035 全文逐表核对：43 研究 / 789+473 人 / 总体 d=−0.60, P<0.001；功能 −0.72 / 结构 −0.37, 差异 P=0.15；右 OFC −0.48 [−0.74, −0.22], Q=8.1, P=0.42；左 DLPFC −0.83 [−1.46, −0.21], Q=53.4, P<0.001；右 ACC −1.12 [−1.93, −0.32], Q=17.5, P=0.004）。发表偏倚评估原文报告三处显著分区均无显著偏倚信号，细节见原文表 2。
-- **证据等级**：A（元分析）。**实证状态**：有元分析重叠（方向可重复；异质性显著、分区结论依赖小样本子组，机制解释保持克制）。
-- **边界注记（反向推断铁律）**：组间平均差异 d=−0.60 **不允许对任何具体个人做反向推断**——不能由「某人前额叶活动低」推出「此人反社会/危险/在撒谎」，更不能由行为表现推出其大脑状态；分布高度重叠，个体层面无分类效度。这条铁律同样适用于犯罪 P2-06 的杏仁核推论与一切「看脑读人」说法。防误引：精神病态子组本身 d=−0.56 但**不显著**（n=9 项研究，95% CI [−1.32, 0.21], P=0.16，置信区间宽）——**不许写成「精神病态者前额叶确证减退」**。
-- **讲法**：犯罪心理学专题收尾条，定位是「机制层背景 + 反向推断铁律」；与下方拒绝清单「看大脑测谎/测罪犯」互引——同一份证据，正确用法是理解人群平均差异，错误用法是给个人定性。
+- **Core**: Expression-recognition ability develops continuously from childhood through adolescence, and it **differentiates by emotion**: happiness reaches adult level earliest; sadness and anger are already near adult level by middle childhood; accuracy for surprise, fear, and disgust keeps rising with age into adolescence; puberty itself (not just age) has an additional influence on recognition of disgust and anger; girls have a small advantage. Psychophysical threshold research gives another measurement of the same picture: happiness needs the least signal to recognize, fear the most.
+- **Key numbers and source**:
+  - Lawrence, Campbell & Skuse (2015), *Frontiers in Psychology*, 6:761 (DOI 10.3389/fpsyg.2015.00761): N=478, cross-sectional sample aged 6–16, Ekman-Friesen standard faces — happiness, surprise, fear, and disgust improve linearly with age; sadness and anger are already near adult level by middle childhood with no significant age trend; mid-to-late puberty brings an age-independent improvement for disgust and anger; small female advantage (PMC full-text abstract checked).
+  - Rodger, Vizioli, Ouyang & Caldara (2015), *Developmental Science*, 18(6), 926–939 (DOI 10.1111/desc.12281): threshold method finds happiness needs on average only about **35%** of the signal to be identified, fear about **97%**; disgust/neutral/anger improve steeply with age, sadness/surprise gradually, and happiness and fear are near adult level from early childhood under the threshold metric (original abstract checked).
+- **Evidence level**: B + B (two independent studies graded separately; no meta-analysis was found in this direction, so they are not merged up to A). **Empirical status**: experimental data.
+- **Boundaries**: (1) The two studies use different metrics for the **fear** trajectory (accuracy metric: fear matures late; threshold metric: fear is stable from early childhood but requires the highest signal amount) — present both side by side; this is a good occasion to teach "different measures, differently shaped conclusions"; (2) all of this is group-average trajectory and must not be used to label any specific child as "slow to develop"; (3) the studies use standard posed faces; recognition of natural expressions develops more slowly and depends more on context, so cite with the paradigm attached.
+- **How to teach**: Opening of Level 3, the "check age before reading faces" calibration segment; exercises can add a question: "What is wrong with requiring an 8-year-old and an adult, by the same standard, to 'make their emotions clear'?"
 
 ---
 
-## 本附录的 rejected / 留空登记（只许辟谣语境）
+## Cluster 6 · Clinical Boundaries (Other P2-07, P2-08)
 
-**其他心理学路（6 项）**：权力姿势（大样本预注册重复只剩自报力量感，激素与行为效应未复现，第一作者公开收回）、薄片神化版、镜像操控术、声音压力分析仪、自闭绝对论（「完全读不懂情绪、没有共情」）、抑郁全负面论（「把所有表情都读成负面」）——讲授时按 D 级处理。
+The two entries form a group; their teaching value lies not in "identifying patients" but in calibrating expectations in both directions: when an interaction partner's channel or state differs from yours, both "he didn't read me" and "I can't read him" may be channel differences rather than attitude problems. **The mandatory boundaries of both entries are retained with them, and teaching must present the boundaries together with the entries.**
 
-**犯罪心理学路（7 项，依据见 `P2-criminal-psych-part2.md` 第六节）**：
+### Other P2-07 · Emotion-Recognition Differences on the Autism Spectrum: Real, Far Smaller than Popular Claims, and the Mechanism May Have Another Protagonist
 
-1. **侧写师回忆录（拒绝）**：实践者自述、无独立验证，C 级；犯罪 P2-01 元分析已表明自称侧写师并不更准，回忆录的命中叙事正是犯罪 P2-02「画像幻觉」的传播机制本身。只可作批判单元的被解剖对象，不作知识来源。
-2. **MAOA「战士基因」（拒绝）**：基因—攻击关联有争议、效应依赖环境交互且复制不稳；且与「读表情/读行为」无关——既不能被观察，也不能指导互动判断，入课只会助长生物决定论误读。
-3. **地理画像（留空，出范围）**：属空间统计与侦查地理学，与课程主线无关；未调研，不评价其效度。
-4. **CBCA 现场效度数字（留空）**：未取得可回原文核对的现场（真实案件）效度研究，只取法庭地位一面（犯罪 P2-09）；实验室效应量见公开研究综述，现场数字维持留空，不许用实验室数字冒充现场表现。
-5. **Dawel 2012 分情绪效应量（留空）**：原稿分情绪表格未取得，只核到摘要层结论（犯罪 P2-07）；补检路径为取得期刊原文表格后按自我更新流程登记。
-6. **中国司法画像实务（留空）**：未检索到可核查的权威公开材料；不以媒体报道或从业者自述填充，注明是「未核到」而非「不存在」。
-7. **「看大脑测谎 / 测罪犯」（拒绝）**：属犯罪 P2-11 的误用方向——组间影像差异无个体分类效度，反向推断逻辑上不成立；任何以脑影像给个人定性（撒谎、危险、精神病态）的说法按 D 级处理，入课仅作反例。
+- **Core**: Spectrum groups do on average have difficulty on facial emotion-recognition tasks, but the raw effect is inflated by publication bias and only a moderate-to-small effect remains after correction; happiness recognition is basically intact; individual differences are very large (significant heterogeneity). Later research proposes that what truly predicts recognition difficulty may be comorbid **alexithymia** (difficulty identifying and describing one's own emotions) rather than autistic traits themselves — after controlling for alexithymia, the association between autism and recognition difficulty disappears.
+- **Key numbers and source**:
+  - Meta-analysis of 48 papers, 980+ spectrum participants: raw mean effect for recognition difficulty **−0.80** (95% CI −0.57 to −0.99), falling to **0.41** after publication-bias correction; happiness recognition only marginally impaired; neither age nor IQ is a significant moderator; significant between-study heterogeneity (Uljarevic & Hamilton 2013, *Journal of Autism and Developmental Disorders*, 43(7), 1517–1526, DOI 10.1007/s10803-012-1695-5; original abstract and results section checked).
+  - The alexithymia hypothesis: Bird & Cook (2013), *Translational Psychiatry*, 3, e285 (DOI 10.1038/tp.2013.61); companion experiment Cook et al. (2013), *Psychological Science*, 24(5), 723–732 — alexithymia (not autism severity) predicts expression-recognition precision (PMC full-text abstract checked).
+- **Evidence level**: A (meta-analytic anchor) + B (experimental support for the mechanism hypothesis, which is itself still being tested). **Empirical status**: meta-analysis overlap (effect size affected by publication bias; mechanism explanation contested).
+- **Boundary note (mandatory, enters the course with the card)**: (1) **Strictly forbidden to use a clinical label as a people-reading conclusion** — this entry may only be used to adjust one's own communication expectations (e.g., stating emotions more explicitly, leaving the other party longer reaction time); it must not be used to judge whether any specific person "is autistic," and still less to reverse-apply "he can't read expressions" into a diagnosis; (2) a group-average difference plus large heterogeneity means many spectrum individuals' recognition ability lies within the normal range, and nothing can be inferred at the individual level; (3) happiness recognition is basically intact and the corrected effect is 0.41 — the popular claim that "autistic people completely cannot read emotions and have no empathy" does not match the data and is handled as D-level.
+- **How to teach**: Level 6, "When the other party's channel differs from yours," merged with P2-08 into a clinical calibration group; or Level 3 boundary material.
+
+### Other P2-08 · How Depression and Social Anxiety Change "Reading" and "Being Read": Effects Are Real but Small, and Their Direction Runs Against Intuition
+
+- **Core**:
+  - Depression: expression recognition in major-depression groups shows a **general, small** decline, but **sadness recognition is preserved** — the popular "depressed people read everything as negative" does not hold in recognition-accuracy data; closer to the data is relatively marked impairment in recognizing positive expressions and a negative **interpretation** bias toward ambiguous/neutral faces (the latter was not systematically quantified by that meta-analysis and is offered only as a directional hint).
+  - Social anxiety: the core feature is **gaze avoidance** — eye contact with emotional faces (negative and positive alike) is significantly reduced, together with an early attentional bias toward angry faces. That is: when a socially anxious person avoids your gaze, the data-supported explanation is the anxiety itself, not "a guilty conscience / lying" — this supplies a clinical-grade counterexample to Level 0's number-one misreading (gaze aversion = lying).
+- **Key numbers and source**:
+  - Dalili, Penton-Voak, Harmer & Munafò (2015), *Psychological Medicine*, 45(6), 1135–1144 (DOI 10.1017/S0033291714002591): k=22 independent samples, total recognition impairment **g = −0.16** (95% CI −0.25 to −0.07); per-emotion g ranges from −0.42 to −0.17 (anger, disgust, fear, happiness, surprise), with only **sadness non-significant** (g = −0.09, p = .23); the authors explicitly note the effect is small, prior studies were generally underpowered, and small-study bias was detected (original abstract and results section checked).
+  - Günther et al. (2021), *Progress in Neuro-Psychopharmacology & Biological Psychiatry*, 111, 110353: systematic review and meta-analysis of eye-tracking studies (30 papers) — social anxiety disorder patients show reduced eye contact with negative faces **g = −0.67** and with positive faces **g = −0.49**; early attentional bias toward angry (vs. neutral) faces g = 0.21 (publisher's abstract checked).
+  - Supplement: Lacombe et al. (2023), *Cognitive Therapy and Research*, 47(5), 732–751, meta-analysis (16 papers, N=788), consistent in direction — the social-anxiety group shows poorer overall recognition, especially for happiness (some results underpowered, as the authors themselves note; abstract checked).
+- **Evidence level**: A (two meta-analytic anchors). **Empirical status**: meta-analysis overlap.
+- **Boundary note (mandatory, enters the course with the card)**: (1) **Strictly forbidden to use a clinical label as a people-reading conclusion** — this entry must not be used to judge whether any specific person "is depressed/anxious," nor to reverse-infer any diagnosis from "he avoids eye contact"; its sole legitimate use is: when it is already known that the other party is in such a state, calibrate one's own expectations (the other party's flat reactions and gaze avoidance may come from the state rather than from their attitude toward you) and make communication more explicit and lower-pressure; (2) depression's effect g=−0.16 is a **small effect** with small-study bias — teaching must include the word "small" with it and must not phrase it as "depressed people can't read people"; (3) in scenarios involving a specific classmate seeking help/confiding, handling follows the course's existing referral standard (counselor, school psychological center); this entry provides no screening or diagnostic function whatsoever.
+- **How to teach**: Merged with P2-07 into the Level 6 "state and channel differences" calibration group; the social-anxiety gaze-avoidance point simultaneously links back to the Level 0 debunking list (the gaze-aversion entry).
+
+---
+
+---
+
+## Cluster 7 · Psychopathy and Expression Recognition (Criminal P2-06 to P2-08)
+
+The three entries together teach "the people-reader's own people-reading ability has systematic blind spots": the first two are two meta-analyses, one establishing and one revising (a specificity claim corrected by later evidence is itself a teaching specimen of meta-analytic self-correction), and the third turns the lens back on the observer — even structured tools plus trained experts cannot block standpoint drift. **Group effects must not be reverse-inferred to individuals**: being unable to read a fear expression cannot be used to stick a psychopathy label on any specific person.
+
+### Criminal P2-06 · Fear-Expression Recognition Deficits in Antisocial Populations
+
+- **Core**: A meta-analysis of 20 studies, 38 independent samples, and 1,244 participants (samples include populations defined primarily by antisociality: psychopathy, conduct disorder, aggression, criminality, externalizing behavior, etc.). Three analytic metrics agree: antisocial populations recognize **fear** and **sadness** expressions significantly worse, with surprise significant in two of the three metrics; anger, disgust, and happiness show no consistent deficit. The fear deficit is significantly larger than for the other five expressions and survives task-difficulty correction — it cannot be explained by "fear is inherently hard to recognize." Moderator variables (whether classified as psychopathic, mean age, proportion female) show no consistent moderating effects. The authors infer a relation to amygdala dysfunction, but the original itself states: behavioral data cannot confirm a neuroanatomical substrate.
+- **Key numbers and source**: Marsh & Blair (2008), *Neuroscience and Biobehavioral Reviews*, 32(3), 454–465, DOI 10.1016/j.neubiorev.2007.08.003 (PMC2255599 full text checked table by table). Fear: nonparametric Z=4.25, P<0.0000001; accuracy metric t(15)=5.65, P<0.001; effect-size metric t(16)=7.15, P<0.001. Sadness Z=2.46, P<0.006. Task-difficulty correction: antisocial group fear Z=−0.94 vs. control group −0.54, t(16)=2.19, P<0.05. File-drawer numbers: fear would require 241 and sadness 106 unpublished zero-effect studies to render the results non-significant.
+- **Evidence level**: A (meta-analysis). **Empirical status**: meta-analysis overlap — the direction of the fear/sadness deficit is robust; the strong claim of "specific to fear" was revised in a later meta-analysis (see Criminal P2-07), and the two entries must be taught side by side; this entry must not be cited alone.
+- **Boundaries**: (1) The samples are overwhelmingly clinically diagnosed, incarcerated, or closed-institution populations, with only 3 studies drawn from community samples — retain this boundary when generalizing to everyday populations; (2) the other party's failure to read your fear/sadness does not mean they are acting or lying; (3) reverse-inferring an individual diagnosis is strictly forbidden.
+- **How to teach**: First entry of the psychopathy unit, paired with Criminal P2-07 (one establishes, one revises); the mirror face of Level 4's "emotion ≠ lying" — the emotions of the person being read may never have been received by the other party at all.
+
+### Criminal P2-07 · Psychopathy's Emotion-Recognition Deficit Is Diffuse, Not Limited to Fear and Sadness
+
+- **Core**: 26 studies, 29 experiments, N=1,376, covering six emotions × three channels (22 face experiments, 6 voice, 1 posture). The conclusion revises Criminal P2-06's "specificity" picture: the deficit exists diffusely across the face and voice channels, multiple emotions (not only fear and sadness) are significantly impaired, and this holds in both adult and child/adolescent samples. The authors themselves state: the existing data are insufficient to cleanly separate the independent contributions of age effects and psychopathy's affective factor. The posture channel has only 1 experiment, insufficient to ground a claim — "body posture also cannot be read" must not be written as a conclusion.
+- **Key numbers and source**: Dawel, O'Kearney, McKone & Palermo (2012), *Neuroscience and Biobehavioral Reviews*, 36(10), 2288–2304, DOI 10.1016/j.neubiorev.2012.08.006 (PubMed original abstract checked: 26 studies / 29 experiments / N=1,376 / channel composition). The manuscript's per-emotion effect-size table was not obtained and is **left blank**; numbers must not be filled in from the abstract. **Secondary-citation label**: the Wilson et al. (2011) meta-analysis (23 independent effect sizes) reports per-emotion deficits of N-weighted r=.06–.12, with fear and sadness numerically largest — this figure is cited secondhand from the introduction of Dawel 2012, and Dawel et al. simultaneously criticize Wilson's use of a fixed-effects model and α=.10 as liable to inflate Type I error; citing Wilson's numbers requires citing this methodological criticism along with them.
+- **Evidence level**: A (meta-analysis). **Empirical status**: meta-analysis overlap (consistent in direction with Criminal P2-06, broader in scope; the two papers' disagreement over "specific vs. diffuse" is retained as is).
+- **How to teach**: Immediately after Criminal P2-06; cross-reference with the Level 4.5 voice channel — voice emotion recognition is likewise impaired, showing the deficit lies not in how one particular face is read but in emotional-cue processing itself.
+
+### Criminal P2-08 · PCL-R Courtroom Rater Drift: Same Person, Same File, Scores Drift with "Who You Work For"
+
+- **Core**: Two studies assemble the complete chain. (1) Field study: among PCL-R total scores for 321 sex offenders by 20 state-contracted evaluators, **more than 30% of the variance came from differences between evaluators** rather than from the people evaluated themselves; the two highest-volume evaluators' mean scores differed by nearly 10 points (PCL-R total is out of 40); inter-rater consistency for the 22 people evaluated twice was ICC=.47. Against the research-setting consistency of .86–.94 reported in the PCL-R manual, field reliability shrinks drastically. (2) Controlled experiment: 108 forensic psychologists/psychiatrists reviewed the same set of offender files, merely misled to believe they were working for the defense or the prosecution — those who believed they worked for the prosecution gave higher risk scores, those who believed they worked for the defense gave lower scores, with effect sizes d reaching up to 0.85. The experiment rules out the selection-effect explanation that "lawyers pick experts who already agree," proving that drift can be caused by standpoint expectation itself (the adversarial allegiance effect).
+- **Key numbers and source**: (1) Boccaccini, Turner & Murrie (2008), *Psychology, Public Policy, and Law*, 14(4), 262–283, DOI 10.1037/a0014523 (journal original PDF abstract checked: 321 people / 20 evaluators / >30% of variance / mean-score difference of nearly 10 points / 22-person subsample ICC=.47; the manual's .86–.94 appears in the original's main text; the original report was labeled a secondhand summary, and a second round returned to the original and confirmed it, so the secondary-citation label was removed). (2) Murrie, Boccaccini, Guarnera & Rufino (2013), *Psychological Science*, 24(10), 1889–1897, DOI 10.1177/0956797613481812 (PubMed original abstract checked: 108 experts / same files / d up to 0.85).
+- **Evidence level**: B + B (one field archival study and one controlled experiment, graded separately and mutually reinforcing, not merged into a higher grade). **Empirical status**: experimental data + field/archival data (the experimental part is a true manipulation; the field part is archival-correlational, with the causal direction between standpoint and score supplied by the experiment).
+- **Boundaries**: In the experiment, both instruments (PCL-R and Static-99R) showed drift, and the abstract reports only the d ceiling of 0.85 without distinguishing the two instruments' individual values at the abstract level — **0.85 must not be pinned directly onto the PCL-R alone**.
+- **How to teach**: The closing entry of the psychopathy unit and the judicial specimen of the whole course's "the observer is a variable": if even structured tools + trained experts cannot block standpoint drift, everyday "I'm good at reading people" has even less exemption. Cross-reference with the Level 0 confidence–accuracy r=.04 and Mental Model 4 (bias determines the score); contrast with Criminal P2-02, the profiling illusion — in one, an ineffective tool is believed; in the other, an effective tool's user drifts.
+
+---
+
+## Cluster 8 · The Courtroom Status of Judicial Statements (Criminal P2-09)
+
+Only the status side is added here; the effect-size substance of CBCA / reality monitoring is in the public research review (see the papers cited in this appendix) and is not repeated here.
+
+### Criminal P2-09 · The Courtroom Status of SVA/CBCA: The German Federal Court of Justice's 1999 Endorsement and the 2024–25 Dispute over Foundations
+
+- **Core**: Statement Validity Analysis (SVA, including the CBCA content criteria) is not a folk technique in German criminal justice but an expert method for which the supreme court established scientific standards: the German Federal Court of Justice (BGH), in its judgment of 30 July 1999 (1 StR 618/98, BGHSt 45, 164), based on two published scientific expert opinions, set concrete scientific requirements for credibility assessment, whose core is the so-called "null hypothesis" approach — first assume the statement is untrue, systematically test alternative hypotheses, and accept that the statement derives from lived experience only when that assumption cannot be maintained. In March 2024, an interdisciplinary expert report by Fegert et al., funded by the Independent Commissioner for Child Sexual Abuse Issues (UBSKM), publicly challenged these foundations: criticizing the term "null hypothesis" as misleadingly implying a quantitative statistical procedure, giving courts false certainty, and making victims feel fundamentally distrusted, it argued for abandoning this approach in criminal proceedings and abandoning SVA altogether in family and social-compensation proceedings. In 2025, Volbert et al., nine leading figures in statement psychology, struck back in a peer-reviewed journal: calling the report's premises wrong and detached from the literature, holding that SVA is inherently a qualitative, case-by-case procedure, that systematic testing of alternative hypotheses enjoys international consensus, and that compliantly conducted SVA remains the best method for assessing statement credibility; Fegert et al. replied the same year, insisting that the BGH's 1999 assessment of accuracy rested on erroneous premises and arguing for abandoning the term "null hypothesis." The two sides agree on only one point: credibility assessment is a qualitative, case-individualized procedure. **This entry records only the courtroom status and the state of the dispute; it does not adjudicate who is right.**
+- **Key numbers and source**: BGH judgment 1999-07-30, 1 StR 618/98, BGHSt 45, 164 (judgment citation checked through citations in multiple peer-reviewed papers). The three dispute papers: Fegert et al. (2024), UBSKM-funded expert report (published March 2024); Volbert et al. (2025), *Forensische Psychiatrie, Psychologie, Kriminologie*, 19(3), 204–215, DOI 10.1007/s11757-025-00886-3; Fegert et al. (2025), same journal 19(3), 216–227, DOI 10.1007/s11757-025-00887-2 (both papers checked against their PsycNET original abstracts). This entry has no numbers of its own.
+- **Evidence level**: case law / institutional fact + peer-reviewed dispute (not an A–D scientific grade; the status facts themselves are checkable, while the dispute over methodological merit is unresolved). **Empirical status**: contested (the courtroom status is an established fact while the scientific foundations are in open dispute; a living specimen of "adopted by courts ≠ settled by science").
+- **Boundaries**: The "2024–25 dispute over foundations" refers to the public dispute above and does not mean the BGH has reversed itself — as of checking, no record was seen of the BGH overturning the 1999 standard, and **teaching must not phrase this as "Germany has abandoned SVA."**
+- **How to teach**: An institutional footnote to Level 5 questioning technique / verbal-content analysis; teach in contrast with Criminal P2-08 — an expert method's courtroom status and its actual reliability are two separate ledgers. Cross-reference with the SPOT case (C10): institutional endorsement is both granted and withdrawn more slowly than evidence accumulates.
+
+---
+
+## Cluster 9 · Interrogation Relationship Dynamics (Criminal P2-10)
+
+This supplies the half that SUE does not govern: SUE governs when evidence is presented and how statements become testable; ORBIT governs how relationship conditions affect whether the other party participates, how they resist, and how much they are willing to say.
+
+### Criminal P2-10 · ORBIT: Relationship Dynamics in 418 Real Counter-Terrorism Interrogation Videos
+
+- **Core**: A field observational study of British counter-terrorism interrogations: 58 police interrogators, 418 interrogation videos (288 hours), with the suspects all subsequently convicted of terrorism-related offenses. Using the ORBIT coding framework (the five motivational-interviewing strategies: autonomy, acceptance, adaptation, empathy, evocation; the interpersonal behavior circle; information yield — the amount of verifiable information concerning capability, opportunity, motivation, and persons/actions/places/times) in a structural equation model: interrogators' motivational-interviewing-consistent behavior correlated positively with suspects' adaptive interpersonal behavior, which in turn was linked to higher information yield; conversely, even slight maladaptive behavior by interrogators (pressure, hostility, dominating interaction) was linked to increased suspect maladaptive behavior and directly reduced information yield.
+- **Key numbers and source**: Alison, Alison, Noone, Elntib & Christiansen (2013), *Psychology, Public Policy, and Law*, 19(4), 411–431, DOI 10.1037/a0034564 (PsycNET original abstract checked: 58 interrogators / 418 videos / 288 hours / all subsequently convicted / SEM directions). The nesting structure is 29 suspects with 10–43 videos each. No independent randomized validation or dedicated meta-analysis of ORBIT itself was found; everyday-transfer frameworks such as HEAR / the animal circle are the authors' syntheses, handled as C-level, and are not upgraded within this entry.
+- **Evidence level**: B (single peer-reviewed field observational study). **Empirical status**: field/archival data (field observational data, no experimental manipulation; information-gathering interviewing in the broad sense has separate meta-analytic directional support, but that support cannot be transferred to ORBIT itself).
+- **Boundary note (must be retained verbatim when teaching)**: (1) This is field observational data, not a randomized experiment; **association does not equal causation**; (2) 418 is the number of video segments, not the number of independent people (suspects are highly nested); (3) the sample consists entirely of people subsequently convicted, with no innocent control group, so false-confession or misjudgment risk cannot be estimated; (4) **high information yield does not mean the information is true** — willing to talk, talking a lot, and talking truthfully must be kept in separate ledgers, and ORBIT handles only the first two.
+- **How to teach**: At Level 5 questioning technique, paired with SUE as a double track: the evidence track (SUE/VA) + the relationship track (ORBIT); everyday transfer may go only as far as "pressure creates resistance; respect keeps the information channel open," and must not be taught as lie detection or "rapport leads to truth."
+
+---
+
+## Cluster 10 · Neurocriminology (Criminal P2-11)
+
+Mechanism-level background, not a people-reading technique; the real reason for including it in the course is the reverse-inference iron rule.
+
+### Criminal P2-11 · Imaging Meta-Analysis of Prefrontal Structural and Functional Reduction (43 Studies)
+
+- **Core**: A meta-analysis of 43 structural and functional imaging studies (789 antisocial individuals, 473 controls; the antisocial sample was 83.9% male): antisocial populations show significant overall prefrontal structural/functional reduction, overall d=−0.60; functional studies (31 studies, d=−0.72) and structural studies (12 studies, d=−0.37) are both significant, with no significant difference between them. Regional localization is significant in only three places: right orbitofrontal cortex d=−0.48, left dorsolateral prefrontal cortex d=−0.83, right anterior cingulate cortex d=−1.12; left orbitofrontal, right dorsolateral, ventrolateral, and medial prefrontal regions are all non-significant. Moderator analyses: violent/non-violent, institutional/community, psychopathic/non-psychopathic, comorbidity or not, and control type all show no significant moderation. Heterogeneity warning: Q tests are significant for most regions and subgroups (effect sizes genuinely scatter across studies), so the overall d is an average, not a uniform constant; differences between imaging methods (fMRI d=−0.89 strongest, SPECT d=−0.23 non-significant) suggest methodological variables help shape the results.
+- **Key numbers and source**: Yang & Raine (2009), *Psychiatry Research*, 174(2), 81–88, DOI 10.1016/j.pscychresns.2009.03.012 (PMC2784035 full text checked table by table: 43 studies / 789+473 people / overall d=−0.60, P<0.001; functional −0.72 / structural −0.37, difference P=0.15; right OFC −0.48 [−0.74, −0.22], Q=8.1, P=0.42; left DLPFC −0.83 [−1.46, −0.21], Q=53.4, P<0.001; right ACC −1.12 [−1.93, −0.32], Q=17.5, P=0.004). For publication-bias assessment, the original reports no significant bias signal in any of the three significant regions; details are in the original's Table 2.
+- **Evidence level**: A (meta-analysis). **Empirical status**: meta-analysis overlap (direction replicable; heterogeneity significant and regional conclusions depend on small-sample subgroups, so mechanism explanations stay restrained).
+- **Boundary note (reverse-inference iron rule)**: A group-average difference of d=−0.60 **does not permit reverse inference about any specific individual** — one cannot infer from "this person's prefrontal activity is low" that "this person is antisocial/dangerous/lying," and still less infer their brain state from behavioral performance; the distributions overlap heavily, with no classification validity at the individual level. This iron rule applies equally to Criminal P2-06's amygdala inference and to all "reading people by looking at the brain" claims. Guard against miscitation: the psychopathy subgroup itself has d=−0.56 but is **non-significant** (n=9 studies, 95% CI [−1.32, 0.21], P=0.16, wide confidence interval) — **it must not be written as "confirmed prefrontal reduction in psychopaths."**
+- **How to teach**: The closing entry of the criminal-psychology special topic, positioned as "mechanism-level background + reverse-inference iron rule"; cross-reference with the rejection list below, "detecting lies / detecting criminals by looking at the brain" — the same evidence, whose correct use is understanding population-average differences and whose incorrect use is characterizing an individual.
+
+---
+
+## This Appendix's Rejected / Left-Blank Register (Debunking Context Only)
+
+**Other-psychology route (6 items)**: power posing (large-sample preregistered replications leave only self-reported feelings of power; hormonal and behavioral effects did not replicate, and the first author publicly retracted), the deified thin-slice version, mirroring manipulation, voice stress analyzers, autism absolutism ("completely cannot read emotions, no empathy"), and the depression all-negative theory ("reads all expressions as negative") — handled as D-level when teaching.
+
+**Criminal-psychology route (7 items; basis in `P2-criminal-psych-part2.md`, Section 6)**:
+
+1. **Profiler memoirs (rejected)**: practitioner self-accounts with no independent verification, C-level; the Criminal P2-01 meta-analysis already shows self-described profilers are no more accurate, and memoir hit narratives are precisely the transmission mechanism of Criminal P2-02's "profiling illusion" itself. Usable only as objects of dissection in the critique unit, not as knowledge sources.
+2. **The MAOA "warrior gene" (rejected)**: the gene–aggression association is contested, its effect depends on environmental interaction, and replication is unstable; moreover it is unrelated to "reading expressions / reading behavior" — it can neither be observed nor guide interaction judgments, and including it in the course would only encourage biological-determinist misreading.
+3. **Geographic profiling (left blank, out of scope)**: belongs to spatial statistics and investigative geography, unrelated to the course's main line; not researched, and its validity is not evaluated.
+4. **CBCA field-validity numbers (left blank)**: no field (real-case) validity study checkable against its original was obtained; only the courtroom-status side is taken (Criminal P2-09); laboratory effect sizes are in the public research review, while field numbers remain blank, and laboratory numbers must not be passed off as field performance.
+5. **Dawel 2012 per-emotion effect sizes (left blank)**: the manuscript's per-emotion table was not obtained; only abstract-level conclusions were checked (Criminal P2-07); the re-check path is to register them through the self-update process after obtaining the journal's original tables.
+6. **Chinese judicial profiling practice (left blank)**: no checkable authoritative public material was found; it is not filled in with media reports or practitioner self-accounts, and is noted as "not found in checking" rather than "does not exist."
+7. **"Detecting lies / detecting criminals by looking at the brain" (rejected)**: belongs to the misuse direction of Criminal P2-11 — group imaging differences have no individual classification validity, and reverse inference is logically invalid; any claim characterizing an individual (lying, dangerous, psychopathic) by brain imaging is handled as D-level and enters the course only as a counterexample.

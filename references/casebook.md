@@ -1,770 +1,771 @@
-# 读心术导师 · 案例库
+# Mind-Reading Tutor · Casebook
 
-每张卡都标「成色」：事件本身有无独立记录、「行为观察起了决定作用」这一环有无独立印证，两者分开评。纳瓦罗的案例全部是过去时叙述，出自他本人的书与访谈——**叙事是他的，结局各有成色**。
+Every card is labeled for its "quality": whether the event itself has an independent record, and whether the link claiming that "behavioral observation played the decisive role" has independent corroboration, with the two rated separately. All of Navarro's cases are narrated in the past tense and come from his own books and interviews — **the narrative is his; the outcomes vary in quality**.
 
-**卡片模板字段（2026-12-08 起）**：处境 / 发生了什么 / 读法与成色 / 教学用法 / 出处与可信度 / **对象限制**（本卡方法不得用于哪类对象，如受害者、报案人）/ **核查日期 / 状态**（本卡事实最后核查日期；涉未决程序或时效性强的卡片标注状态，讲授前复核）。构造案例卡在标题处明确标注「教学构造案例」，与真实案例分开成色，禁止当真实事件讲授。
+**Case card template fields (from 2026-12-08)**: Situation / What happened / Reading and quality / Teaching use / Source and credibility / **Subject restriction** (which kinds of subjects this card's method must not be used on, such as victims or people reporting a crime) / **Verification date / Status** (the date on which this card's facts were last verified; cards involving unresolved proceedings or strong time sensitivity are marked for status and must be rechecked before teaching). Constructed case cards are explicitly labeled "constructed teaching case" in the title, are rated separately from real cases, and must not be taught as real events.
 
-## C01 · 纳瓦罗 · 颈窝案（逃犯之母）
+## C01 · Navarro · The Suprasternal Notch Case (the Fugitive's Mother)
 
-- **处境**：询问一名逃犯的母亲其子下落。
-- **发生了什么**：谈话中母亲在话题触及儿子时反复触碰、遮盖颈窝（suprasternal notch）；他据此判断此处有议题，只标记、不当场下结论，后续调查在该方向上落地。
-- **读法与成色**：颈窝遮盖在他体系里属安抚行为（C 级主张）。**事件与细节仅本人自述、无独立印证**；他至少三次讲过此案，措辞有出入。本卡的教学价值不在细节，在结构。
-- **教学用法**：第 6 级的正面原型——观察的正当产出是「值得追问的议题」，定案靠核查，不靠读心。
-- **出处**：Navarro 书与访谈自述· 可信度：仅本人自述
-- **对象限制**：安抚行为只许用来标记「值得追问的议题」；不得用于受害者/报案人的举止审查。
-- **核查日期 / 状态**：2026-12-08（本轮补登）/ 状态稳定。
+- **Situation**: Questioning the mother of a fugitive about her son's whereabouts.
+- **What happened**: During the conversation, whenever the topic touched on her son, the mother repeatedly touched and covered her suprasternal notch; on that basis he judged that there was an issue there, marked it only, and drew no conclusion on the spot; the subsequent investigation landed in that direction.
+- **Reading and quality**: In his system, covering the suprasternal notch belongs to pacifying behavior (a Grade C claim). **The event and its details rest solely on his own account, with no independent corroboration**; he has told this case at least three times, with discrepancies in wording. This card's teaching value lies not in the details but in the structure.
+- **Teaching use**: The positive prototype for Level 6 — the legitimate output of observation is an "issue worth asking about"; settling a case relies on verification, not on mind reading.
+- **Source**: Navarro's own account in books and interviews · Credibility: his own account only
+- **Subject restriction**: Pacifying behavior may be used only to mark an "issue worth asking about"; it must not be used to scrutinize the demeanor of victims / people reporting a crime.
+- **Verification date / Status**: 2026-12-08 (added in this round) / Status stable.
 
-## C02 · 纳瓦罗 · Ramsay 手抖案（1988）
+## C02 · Navarro · The Ramsay Trembling-Hand Case (1988)
 
-- **处境**：冷战末期军事情报案件，面谈自称目击者的 Rod Ramsay，聊德国往事时气氛融洽。
-- **发生了什么**：话题触及关键处时，Ramsay 手中的香烟开始抖动；他没有戳破，只继续观察与提问。后证实 Ramsay 是 Conrad 间谍网成员。
-- **读法与成色**：他自述要点是「看对词语的反应」——特定知识引发的应激，而非某个姿势。结局有独立记录：Conrad 在 Koblenz 被判无期（1990），Ramsay 在 Tampa 被判 36 年，同案 Rondeau、Gregory 各 18 年、Warren 25 年。**「手抖起决定作用」一环仅本人自述。**
-- **教学用法**：第 1、2 级——应激的时间锁定（跟随特定话题出现）比信号本身更重要。
-- **出处**：Navarro《Three Minutes to Doomsday》(2017) 自述；判决结果见公开司法记录· 可信度：结局二手交叉印证 / 关键一环仅自述
-- **对象限制**：话题锁定的应激反应只许作热点标记，不得单独用于对任何具体个人下真伪结论。
-- **核查日期 / 状态**：2026-12-08（本轮补登）/ 状态稳定。
+- **Situation**: A military intelligence case at the end of the Cold War; interviewing Rod Ramsay, who claimed to be a witness, in a cordial atmosphere while talking about the past in Germany.
+- **What happened**: When the topic touched on a key point, the cigarette in Ramsay's hand began to tremble; he did not call it out, but simply continued observing and asking questions. It was later confirmed that Ramsay was a member of the Conrad spy ring.
+- **Reading and quality**: The point of his own account is "watch the reaction to words" — stress triggered by specific knowledge, rather than some posture. The outcome has an independent record: Conrad was sentenced to life imprisonment in Koblenz (1990), Ramsay was sentenced to 36 years in Tampa, and in the same case Rondeau and Gregory received 18 years each and Warren 25 years. **The link claiming that "the trembling hand played the decisive role" rests solely on his own account.**
+- **Teaching use**: Levels 1 and 2 — the time-locking of stress (appearing in step with a specific topic) matters more than the signal itself.
+- **Source**: Navarro's own account in *Three Minutes to Doomsday* (2017); sentencing outcomes in public judicial records · Credibility: outcome cross-corroborated by second-hand sources / the key link rests on his own account only
+- **Subject restriction**: Topic-locked stress reactions may be used only as hotspot markers and must not be used alone to draw a conclusion about the truthfulness of any specific individual.
+- **Verification date / Status**: 2026-12-08 (added in this round) / Status stable.
 
-## C03 · 纳瓦罗 · 名片案（1989）
+## C03 · Navarro · The Business Card Case (1989)
 
-- **处境**：间谍案调查中，向嫌疑人逐张出示 32 张名片，观察其反应以定位其真实联络人。
-- **发生了什么**：翻到某张时对方瞳孔收缩、眯眼；他据此锁定方向。结局与 Rondeau、Gregory 的定罪相符。
-- **读法与成色**：瞳孔在他体系里是「兴趣/厌恶」的生理读数。**版本漂移样本**：书版与官网版叙述不同——官网版多了挑眉与「两天后对质」的步骤。结局有独立记录，**瞳孔一环仅本人自述**。
-- **教学用法**：教学生识别「同一案例在不同载体里的漂移」，以及为什么自述案例不能当证据用。
-- **出处**：Navarro 书版与官网版对照· 可信度：结局二手交叉印证 / 关键一环仅自述 / 版本不一致已标注
-- **对象限制**：瞳孔等生理读数只许在教学中作版本漂移与成色讨论，不许教成对真人的实时判断工具。
-- **核查日期 / 状态**：2026-12-08（本轮补登）/ 状态稳定。
+- **Situation**: In an espionage investigation, showing a suspect 32 business cards one by one and observing his reactions in order to locate his real contact.
+- **What happened**: When a certain card was turned over, the other party's pupils contracted and he squinted; on that basis Navarro locked onto a direction. The outcome is consistent with the convictions of Rondeau and Gregory.
+- **Reading and quality**: In his system, the pupils are a physiological readout of "interest / aversion." **A specimen of version drift**: the book version and the official-website version tell it differently — the website version adds raised eyebrows and a step of "confrontation two days later." The outcome has an independent record; **the pupil link rests solely on his own account**.
+- **Teaching use**: Teach students to recognize "the drift of the same case across different media," and why self-reported cases cannot be used as evidence.
+- **Source**: Comparison of Navarro's book version and official-website version · Credibility: outcome cross-corroborated by second-hand sources / the key link rests on his own account only / version inconsistency noted
+- **Subject restriction**: Physiological readouts such as the pupils may be used in teaching only for discussion of version drift and quality; they must not be taught as a real-time judgment tool for use on real people.
+- **Verification date / Status**: 2026-12-08 (added in this round) / Status stable.
 
-## C04 · 纳瓦罗 · Dupont Plaza 酒店纵火案（1986）
+## C04 · Navarro · The Dupont Plaza Hotel Arson Case (1986)
 
-- **处境**：波多黎各 Dupont Plaza 酒店大火，97 人死亡，员工问询。
-- **发生了什么**：他自述在问询中注意到一名员工的眼部阻挡（eye-blocking）行为并据此深入。法院记录显示三名纵火者被定罪，定案靠的是同案者的供述链。
-- **读法与成色**：事件与结局可信度高（司法记录）；**他个人观察的决定性作用成色低—中**，与定案证据链对不上。
-- **教学用法**：第 6 级——把「事件是真的」与「我的读法起了作用」分开评，是读一切大师案例的基本功。
-- **出处**：Navarro 自述；法院记录· 可信度：事件一手记录 / 个人作用仅自述
-- **对象限制**：眼部阻挡等行为不得用于对灾难/事故相关人员（含受害者与家属）的举止审查。
-- **核查日期 / 状态**：2026-12-08（本轮补登）/ 状态稳定。
+- **Situation**: The Dupont Plaza Hotel fire in Puerto Rico, in which 97 people died; questioning of employees.
+- **What happened**: He recounts that during questioning he noticed eye-blocking behavior in one employee and pursued it on that basis. Court records show that three arsonists were convicted, and that the case was settled by the chain of confessions from co-perpetrators.
+- **Reading and quality**: The event and the outcome are highly credible (judicial records); **the decisive role of his personal observation is low-to-medium in quality** and does not line up with the evidentiary chain that settled the case.
+- **Teaching use**: Level 6 — rating "the event is real" separately from "my reading played a role" is a basic skill for reading all master cases.
+- **Source**: Navarro's own account; court records · Credibility: event documented in first-hand records / personal role rests on his own account only
+- **Subject restriction**: Behaviors such as eye-blocking must not be used to scrutinize the demeanor of people connected with a disaster / accident (including victims and family members).
+- **Verification date / Status**: 2026-12-08 (added in this round) / Status stable.
 
-## C05 · 纳瓦罗 · Trofimoff 间谍案（2000）
+## C05 · Navarro · The Trofimoff Espionage Case (2000)
 
-- **处境**：乔治·Trofimoff，美军上校，被控为俄方间谍；纳瓦罗是办案探员之一。
-- **发生了什么**：定案证据是 Mitrokhin 档案线索加卧底「旗帜行动」的录像——**不是肢体语言**。Trofimoff 2001 年定罪、无期，为美军被定罪间谍中军衔最高者，2014 年死于狱中。
-- **读法与成色**：纠偏案例。他本人参与的大案，破案靠的是档案与卧底取证；任何把此案讲成「读心破案」的转述都是错的。
-- **教学用法**：当学生（或营销材料）把名案自动归功于「读人技术」时，用此卡纠偏：先问证据链，再谈观察。
-- **出处**：司法与新闻记录· 可信度：二手交叉印证
-- **对象限制**：纠偏卡，无方法应用；禁止把本案当作「读人破案」素材引用。
-- **核查日期 / 状态**：2026-12-08（本轮补登）/ 状态稳定。
+- **Situation**: George Trofimoff, a U.S. Army colonel, charged with spying for Russia; Navarro was one of the case agents.
+- **What happened**: The evidence that settled the case was leads from the Mitrokhin Archive plus video from the undercover "Operation Flag" — **not body language**. Trofimoff was convicted in 2001 and sentenced to life imprisonment, the highest-ranking U.S. service member convicted of espionage, and died in prison in 2014.
+- **Reading and quality**: A corrective case. In a major case in which he personally participated, solving it relied on archives and undercover evidence-gathering; any retelling that presents this case as "mind reading solved the case" is wrong.
+- **Teaching use**: When students (or marketing material) automatically credit a famous case to "people-reading technique," use this card to correct them: ask about the evidentiary chain first, then talk about observation.
+- **Source**: Judicial and news records · Credibility: cross-corroborated by second-hand sources
+- **Subject restriction**: A corrective card, with no method application; this case must not be cited as material for "people-reading solved the case."
+- **Verification date / Status**: 2026-12-08 (added in this round) / Status stable.
 
-## C06 · 纳瓦罗 · 花店抱花案（WIRED 访谈，2019）
+## C06 · Navarro · The Flower-Shop Flower-Carrying Case (WIRED interview, 2019)
 
-- **处境**：WIRED 视频访谈中点评一段监控/纪实画面里女子抱花的方式。
-- **发生了什么**：他指出该女子花茎朝下抱花，是东欧文化习惯，据此判断其背景。
-- **读法与成色**：起作用的细节是**文化习惯知识**，不是边缘系统信号——但此案在后续转述中常被包装成「肢体语言读心」。**仅本人自述、无独立印证。**
-- **教学用法**：第 2 级——区分「文化/情境知识」与「行为信号」；前者常常才是老手真正值钱的东西。
-- **出处**：WIRED (2019) 视频· 可信度：仅本人自述
-- **对象限制**：文化习惯知识只许用来提醒「先查文化背景再解读」，不得反向用作对具体个人的背景 profiling。
-- **核查日期 / 状态**：2026-12-08（本轮补登）/ 状态稳定。
+- **Situation**: In a WIRED video interview, commenting on how a woman in a surveillance / documentary clip was carrying flowers.
+- **What happened**: He pointed out that the woman was carrying the flowers with the stems pointing down, an Eastern European cultural habit, and judged her background on that basis.
+- **Reading and quality**: The detail that did the work was **knowledge of cultural habits**, not a limbic-system signal — yet in later retellings this case is often packaged as "body-language mind reading." **His own account only, with no independent corroboration.**
+- **Teaching use**: Level 2 — distinguish "cultural / situational knowledge" from "behavioral signals"; the former is often what is truly valuable in a veteran.
+- **Source**: WIRED (2019) video · Credibility: his own account only
+- **Subject restriction**: Knowledge of cultural habits may be used only as a reminder to "check the cultural background before interpreting"; it must not be used in reverse for background profiling of a specific individual.
+- **Verification date / Status**: 2026-12-08 (added in this round) / Status stable.
 
-## C07 · 纳瓦罗 · Parker 预订案（口述与手势冲突）
+## C07 · Navarro · The Parker Reservation Case (conflict between speech and gesture)
 
-- **处境**：询问一名男子其预订/行程方向。
-- **发生了什么**：对方嘴上说「往左」，手却指向右边；他据此追问，方向问题成为突破口。
-- **读法与成色**：言行不一致是艾克曼体系里相对最值得追问的一类（与 emblematic slip（象征性失误：文化内含义明确的手势无意识漏出）相邻），但单次冲突同样可能只是口误。**仅本人自述、无独立印证。**
-- **教学用法**：第 4 级——「不一致」是热点的标准形态：记下、追问、核查，三步缺一不可。
-- **出处**：Navarro 自述· 可信度：仅本人自述
-- **对象限制**：言行不一致只许作热点标记并进入追问—核查流程；不得用于受害者/报案人。
-- **核查日期 / 状态**：2026-12-08（本轮补登）/ 状态稳定。
+- **Situation**: Asking a man about the direction of his reservation / itinerary.
+- **What happened**: The other party said "to the left" with his mouth while his hand pointed to the right; Navarro pressed further on that basis, and the direction issue became the breakthrough.
+- **Reading and quality**: Inconsistency between words and actions is, in Ekman's system, relatively the kind most worth asking about (adjacent to the emblematic slip: a gesture with a clear meaning within the culture leaking out unconsciously), but a single conflict may equally be just a slip of the tongue. **His own account only, with no independent corroboration.**
+- **Teaching use**: Level 4 — "inconsistency" is the standard form of a hotspot: note it, ask about it, verify it; none of the three steps can be omitted.
+- **Source**: Navarro's own account · Credibility: his own account only
+- **Subject restriction**: Inconsistency between words and actions may be used only as a hotspot marker and must enter the ask-and-verify process; it must not be used on victims / people reporting a crime.
+- **Verification date / Status**: 2026-12-08 (added in this round) / Status stable.
 
-## C08 · 艾克曼 · 「Mary」案例（1960 年代，UCSF）
+## C08 · Ekman · The "Mary" Case (1960s, UCSF)
 
-- **处境**：艾克曼分析一名住院患者的面谈录像，该患者自称已康复、申请出院。
-- **发生了什么**：他把 12 分钟录像反复看了 100 多个小时，逐帧发现一个被微笑盖住的痛苦表情——只占 24 帧中的 2 帧（约 1/12 秒）；后又找到两处同类片段。患者实际仍在隐瞒自杀计划。这是「微表情」概念的起源叙事。
-- **读法与成色**：概念史价值高：它说明微表情的原始发现方式是**逐帧回放**，不是肉眼实时捕捉——这正是后来一切「实时识谎」营销与原发现之间的距离。出自他本人著作的自述，无独立原始记录可查。
-- **教学用法**：第 3 级开场——先讲清概念怎么来的，再谈它能做什么、不能做什么。
-- **出处**：Ekman《Telling Lies》自述· 可信度：一手自述（概念起源叙事）
-- **对象限制**：本卡对象是临床场景中的患者；求助/临床场景优先支持与转介，不对患者、求助者做真实性审查（与 SKILL.md 全社会场景应用表一致）。
-- **核查日期 / 状态**：2026-12-08（本轮补登）/ 状态稳定。
+- **Situation**: Ekman analyzed interview video of an inpatient who claimed to have recovered and was applying for discharge.
+- **What happened**: He watched the 12-minute video repeatedly for more than 100 hours and, frame by frame, found an expression of pain covered over by a smile — occupying only 2 of 24 frames (about 1/12 of a second); he later found two more segments of the same kind. The patient was in fact still concealing a suicide plan — this is the origin narrative of the "microexpression" concept.
+- **Reading and quality**: High value for the history of the concept: it shows that the original way microexpressions were discovered was **frame-by-frame replay**, not real-time capture by the naked eye — which is precisely the distance between all later "real-time lie detection" marketing and the original discovery. It comes from his own account in his own writings, with no independent original record available for checking.
+- **Teaching use**: The opening of Level 3 — first explain clearly how the concept came about, then talk about what it can and cannot do.
+- **Source**: Ekman's own account in *Telling Lies* · Credibility: first-hand account (concept-origin narrative)
+- **Subject restriction**: The subject of this card is a patient in a clinical setting; help-seeking / clinical settings prioritize support and referral, and no truthfulness scrutiny is performed on patients or help-seekers (consistent with the all-society scenario application table in SKILL.md).
+- **Verification date / Status**: 2026-12-08 (added in this round) / Status stable.
 
-## C09 · 概念卡 · 奥赛罗错误（Othello error）
+## C09 · Concept Card · The Othello Error
 
-- **内容**：奥赛罗误读苔丝狄蒙娜的恐惧为背叛者的心虚。艾克曼以此命名：**未能意识到——被怀疑说谎的诚实者，会表现出与说谎者相同的情绪信号**，因为「怕不被相信」的恐惧与「怕被识破」的恐惧外显相同。他的原话：「simply observing an emotion does not tell you what caused that emotion.」
-- **教学用法**：全课的自检锚点。任何「他看起来很紧张，所以……」的推理，先过此卡。与之成对的是 Brokaw 风险：把某人的 habitual 特质（如天生眼神飘忽）误当欺骗信号。
-- **出处**：Ekman 官网/Medium 同步文本与《Telling Lies》· 可信度：一手
-- **对象限制**：概念卡，无直接对象应用；其功能正是限制一切「凭恐惧下判断」的对象范围。
-- **核查日期 / 状态**：2026-12-08（本轮补登）/ 状态稳定。
+- **Content**: Othello misread Desdemona's fear as the guilty conscience of a betrayer. Ekman named this: **failing to realize that an honest person suspected of lying will display the same emotional signals as a liar**, because the fear of "not being believed" and the fear of "being found out" look the same on the outside. In his own words: "simply observing an emotion does not tell you what caused that emotion."
+- **Teaching use**: The self-check anchor for the whole course. Any reasoning of the form "he looks very nervous, so..." must pass this card first. Paired with it is the Brokaw risk: mistaking someone's habitual trait (such as naturally shifty eyes) for a deception signal.
+- **Source**: Ekman's official website / Medium synchronized text and *Telling Lies* · Credibility: first-hand
+- **Subject restriction**: A concept card, with no direct application to subjects; its function is precisely to limit the range of subjects for all "judgment based on fear."
+- **Verification date / Status**: 2026-12-08 (added in this round) / Status stable.
 
-## C10 · 反面教材 · SPOT 行为侦测计划（TSA）
+## C10 · Negative Example · The SPOT Behavior Detection Program (TSA)
 
-- **处境**：9·11 后美国 TSA 推行行为侦测计划，以行为指标（包含微表情类思路）在机场被动远观筛查旅客。
-- **发生了什么**：累计支出三口径并存——约 8.78 亿美元（DHS OIG，截至 2012 财年）、约 9 亿（GAO 2013）、至少 15 亿（ACLU 2017，2007–2015）；2012 财年经转介逮捕 199 起、无恐怖主义类别；GAO-17-608R 认定 36 个修订指标中 28 个缺乏有效证据；独立项目于 2018 财年初终止、职能降级（GAO-19-268）。
-- **读法与成色**：项目层面的失败不依赖任何个人立场即可成立：未经验证的弱信号 × 极低基率 × 大规模筛查 = 必然的低产出。这是「把信号词典制度化」的完整下场。
-- **教学用法**：第 4 级收尾与第 6 级整合——为什么弱信号不能单独用作筛查与用人事实认定。
-- **出处**：GAO、DHS OIG、ACLU 报告· 可信度：二手权威评估（多源一致）
-- **对象限制**：反面教材；不得把任何读人信号单独用作对人群筛查与用人事实认定；如用于个案，只能触发核查，结论封顶「值得追问」并附免责协议。
-- **核查日期 / 状态**：2026-12-08（本轮补登）/ 项目已终止，状态稳定。
+- **Situation**: After 9/11, the U.S. TSA rolled out a behavior detection program, using behavioral indicators (including microexpression-type thinking) to screen passengers by passive observation from a distance at airports.
+- **What happened**: Cumulative spending exists in three calibers side by side — about $878 million (DHS OIG, through fiscal year 2012), about $900 million (GAO 2013), and at least $1.5 billion (ACLU 2017, 2007–2015); in fiscal year 2012 there were 199 arrests via referral, none in the terrorism category; GAO-17-608R found that 28 of 36 revised indicators lacked valid evidence; the independent program was terminated at the start of fiscal year 2018 and its functions were downgraded (GAO-19-268).
+- **Reading and quality**: The failure at the program level stands without depending on any individual's stance: unverified weak signals × an extremely low base rate × large-scale screening = inevitably low yield. This is the complete outcome of "institutionalizing a signal dictionary."
+- **Teaching use**: The close of Level 4 and the integration of Level 6 — why weak signals cannot be used alone for screening and for factual determinations in hiring.
+- **Source**: GAO, DHS OIG, and ACLU reports · Credibility: authoritative second-hand evaluations (multiple sources in agreement)
+- **Subject restriction**: A negative example; no people-reading signal may be used alone for screening populations or for factual determinations in hiring; if used in an individual case, it can only trigger verification, with the conclusion capped at "worth asking about" and accompanied by the disclaimer protocol.
+- **Verification date / Status**: 2026-12-08 (added in this round) / The program has been terminated; status stable.
 
-## C11 · 证据卡 · Porter & ten Brinke (2008) 微表情出现率实验
+## C11 · Evidence Card · Porter & ten Brinke (2008) Microexpression Occurrence-Rate Experiment
 
-- **内容**：《Psychological Science》研究：697 个表情、104,550 帧逐帧编码。微表情占全部表情 **2%**、见于 21.95% 被试、**只出现在上半脸或下半脸——全脸完整的微表情为 0 个**；不一致情绪泄漏在 100% 被试身上至少出现一次，但多数持续时间长于微表情的定义区间。诚实回应者身上同样出现微表情。
-- **教学用法**：第 4 级的核心数字卡。引用时必须连口径一起给：分母是编码表情，不是「说谎时刻」。
-- **出处**：Porter & ten Brinke (2008), *Psychological Science*, 19(5)（同行评议批评与综述；**已核验**原文全文 + PubMed 摘要，见论文原文核验记录）· 可信度：一手研究
-- **对象限制**：研究证据卡，无直接对象应用；数字引用必须带本卡口径（分母为编码表情）。
-- **核查日期 / 状态**：2026-12-08（本轮补登）/ 状态稳定。
+- **Content**: A study in *Psychological Science*: 697 expressions, 104,550 frames coded frame by frame. Microexpressions accounted for **2%** of all expressions, appeared in 21.95% of participants, and **appeared only in the upper face or the lower face — there were 0 complete full-face microexpressions**; inconsistent emotional leakage appeared at least once in 100% of participants, but most instances lasted longer than the definitional interval for a microexpression. Microexpressions also appeared in honest responders.
+- **Teaching use**: The core numbers card for Level 4. When citing it, the caliber must be given along with the number: the denominator is coded expressions, not "moments of lying."
+- **Source**: Porter & ten Brinke (2008), *Psychological Science*, 19(5) (peer-reviewed criticism and reviews; **verified** against the full text of the original paper + the PubMed abstract; see the original-paper verification record) · Credibility: first-hand research
+- **Subject restriction**: A research evidence card, with no direct application to subjects; citations of the numbers must carry this card's caliber (the denominator is coded expressions).
+- **Verification date / Status**: 2026-12-08 (added in this round) / Status stable.
 
-## C12 · 证据卡 · Jordan et al. (2019) METT 迁移检验
+## C12 · Evidence Card · Jordan et al. (2019) METT Transfer Test
 
-- **内容**：N=90 随机对照：METT 训练组、假训练组、无训练组，随后判断真实访谈视频的真伪。METT 组谎言判断准确率 **46.30%**、假训练组 47.30%，组间无差异；贝叶斯分析强支持「训练无效」的零假设。训练确实能提高「给静态表情贴标签」的成绩——但这份成绩不迁移到识谎。
-- **教学用法**：第 3、4 级之间的断裂带：选训练产品时，先问「它验证的是辨认成绩还是识谎迁移」。
-- **出处**：Jordan et al. (2019), *Journal of Investigative Psychology and Offender Profiling*（测谎与提问研究综述；**已核验**原文全文，见论文原文核验记录）· 可信度：一手研究
-- **对象限制**：研究证据卡，无直接对象应用；引用结论只针对「训练迁移」，不延伸到具体训练产品的现行版本评价（版本变化先查现状）。
-- **核查日期 / 状态**：2026-12-08（本轮补登）/ 状态稳定。
+- **Content**: A randomized controlled trial with N=90: a METT training group, a sham-training group, and a no-training group, who then judged the truthfulness of real interview videos. The METT group's lie-judgment accuracy was **46.30%** and the sham-training group's was 47.30%, with no difference between groups; Bayesian analysis strongly supported the null hypothesis that "the training was ineffective." The training did improve scores at "labeling static expressions" — but that score did not transfer to lie detection.
+- **Teaching use**: The fracture zone between Levels 3 and 4: when choosing a training product, first ask "does it validate recognition scores or lie-detection transfer?"
+- **Source**: Jordan et al. (2019), *Journal of Investigative Psychology and Offender Profiling* (reviews of lie-detection and questioning research; **verified** against the full text of the original paper; see the original-paper verification record) · Credibility: first-hand research
+- **Subject restriction**: A research evidence card, with no direct application to subjects; the cited conclusion concerns only "training transfer" and does not extend to evaluating the current version of any specific training product (for version changes, check the current state first).
+- **Verification date / Status**: 2026-12-08 (added in this round) / Status stable.
 
-## C13 · 证据卡 · Bogaard et al. (2023) 基线法实验
+## C13 · Evidence Card · Bogaard et al. (2023) Baseline-Method Experiment
 
-- **内容**：《Psychology, Crime & Law》两实验：实验 1 未发现真实基线会改变后续陈述的特征；实验 2 中，观察者接触可比真话基线后**真话判对率下降、谎言判对率无差异**，且观察者没能识别出数据中真实存在的言语模式。同组 2022 年研究中，受训编码者按细节偏离判别有增益、普通观察者无增益。
-- **教学用法**：第 1 级的边界卡：基线法保留为「个体内比较」的逻辑纪律与提问导航；「看了基线就更准」按未获支持处理。
-- **出处**：Bogaard, Meijer, Vrij & Nahari (2023)（测谎与提问研究综述；**已核验**官方摘要，见论文原文核验记录）· 可信度：一手研究
-- **对象限制**：研究证据卡，无直接对象应用；结论限于「观察者判断」范式，不外推到编码者分析。
-- **核查日期 / 状态**：2026-12-08（本轮补登）/ 状态稳定。
+- **Content**: Two experiments in *Psychology, Crime & Law*: Experiment 1 found no evidence that a genuine baseline changes the features of a subsequent statement; in Experiment 2, after observers were exposed to a comparable truthful baseline, **their accuracy in judging truths declined and their accuracy in judging lies showed no difference**, and the observers failed to identify verbal patterns that genuinely existed in the data. In a 2022 study by the same group, trained coders gained from discriminating by detail deviation, while ordinary observers gained nothing.
+- **Teaching use**: The boundary card for Level 1: the baseline method is retained as the logical discipline of "within-individual comparison" and as navigation for questioning; "seeing the baseline makes you more accurate" is treated as unsupported.
+- **Source**: Bogaard, Meijer, Vrij & Nahari (2023) (reviews of lie-detection and questioning research; **verified** against the official abstract; see the original-paper verification record) · Credibility: first-hand research
+- **Subject restriction**: A research evidence card, with no direct application to subjects; the conclusion is limited to the "observer judgment" paradigm and is not extrapolated to coder analysis.
+- **Verification date / Status**: 2026-12-08 (added in this round) / Status stable.
 
-## C14 · 证据卡 · Hartwig et al. (2006) SUE 实验
+## C14 · Evidence Card · Hartwig et al. (2006) SUE Experiment
 
-- **内容**：82 名警校学员访谈 82 名模拟嫌疑人。SUE 训练组先让对方自由陈述、暂不亮出已掌握的证据、再围绕证据提问：总准确率 **85.4%**（真话 85.0% / 谎言 85.7%），未训练组 56.1%。机制证据同在：被训练组访谈的说谎者与证据的矛盾显著更多——技术生产出了原本不存在的诊断性线索。
-- **教学用法**：第 5 级的主卡。引用数字必须带范式：预备好的证据、模拟嫌疑人、实验室——85.4% 是范式的性质，不是脱离范式的技巧属性。
-- **出处**：Hartwig, Granhag, Strömwall & Kronkvist (2006), *Law and Human Behavior*（测谎与提问研究综述；**已核验**官方摘要与作者学位论文设计，见论文原文核验记录）· 可信度：一手研究
-- **对象限制**：研究证据卡；SUE 源于执法访谈范式，可讲原理并在满足预备证据与核查结构时应用；日常优先温和版，结论封顶并附免责协议。
-- **核查日期 / 状态**：2026-12-08（本轮补登）/ 状态稳定。
+- **Content**: 82 police-academy cadets interviewed 82 mock suspects. The SUE-trained group first let the other party give a free account, temporarily withheld the evidence already in hand, and then asked questions around the evidence: overall accuracy was **85.4%** (truths 85.0% / lies 85.7%), versus 56.1% for the untrained group. The mechanism evidence is present as well: liars interviewed by the trained group contradicted the evidence significantly more — the technique produced diagnostic cues that had not originally existed.
+- **Teaching use**: The main card for Level 5. Citations of the number must carry the paradigm: prepared evidence, mock suspects, laboratory — 85.4% is a property of the paradigm, not a property of a technique detached from the paradigm.
+- **Source**: Hartwig, Granhag, Strömwall & Kronkvist (2006), *Law and Human Behavior* (reviews of lie-detection and questioning research; **verified** against the official abstract and the design in the author's dissertation; see the original-paper verification record) · Credibility: first-hand research
+- **Subject restriction**: A research evidence card; SUE originates in the law-enforcement interview paradigm, and its principles may be taught and applied when prepared evidence and a verification structure are in place; in everyday life, prefer the gentle version, with conclusions capped and accompanied by the disclaimer protocol.
+- **Verification date / Status**: 2026-12-08 (added in this round) / Status stable.
 
-## C15 · 证据卡 · ten Brinke & Porter (2012) 公开呼吁研究
+## C15 · Evidence Card · ten Brinke & Porter (2012) Public-Plea Study
 
-- **内容**：分析电视公开呼吁（寻找失踪亲属）的真实案例画面：最终被证实无辜的呼吁者身上出现的微表情（8 例）反而多于后来被定罪的说谎呼吁者（6 例）。
-- **教学用法**：第 4 级的反直觉收尾——即使方向都读反了：微表情计数与真伪之间连相关都不稳定，遑论因果判读。
-- **出处**：ten Brinke & Porter (2012)（同行评议批评与研究综述；关键计数经二手转述，引用时标注）· 可信度：一手研究（计数为转述）
-- **对象限制**：研究对象为公开呼吁者影像；本卡结论只许用于拆解「微表情计数判谎」，禁止反向用于审查现实中的呼吁者/报案人举止。
-- **核查日期 / 状态**：2026-12-08（本轮补登）/ 计数为转述口径，引用时保留标注。
-
----
-
-# 补充真实案例（2026-12-08 补入）
-
-> 本节由 2026-12-08 案例调研并入：线索来自近 30 天社媒聚合与网页搜索，每案均回权威源逐项核对后定级。收录卡 C16–C20（原 S1–S5）事实链完整可核；降级卡 C21–C23（原 D1–D3）事件真实、行为解读无独立证据，只作讨论素材。
-
-## C16 · Gabby Petito 案 Moab 拦停（2021）：执法者把受害者读成「施暴方」（原 S1，收录）
-
-- **一句话梗概**：家暴报警拦停中，警员把哭泣、语速快的 Petito 认定为主要施暴方、把平静的 Laundrie 当作较可信一方；两周后 Petito 被 Laundrie 杀害，事后独立审查认定警员犯了多项无意错误。
-- **事实链与出处**：
-  - 2021-08-12，Moab 警方接到 911 报警（报警人称看到男子扇女子耳光）后拦停两人的厢式车，执法记录仪全程录像；现场未取报警人原始陈述、未给 Petito 的伤拍照，处置为两人分开过夜、无人被捕（City of Moab 独立审查报告，Price City 警局 Brandon Ratcliffe 上尉主持，2022-01-12 发布）。
-  - 审查结论：警员犯了「several unintentional mistakes」，对犹他州家暴法律存在误读，建议家暴调查与法律培训、政策与报告复核改进；审查同时明确：无法断定换一种处置能否阻止她的死亡。
-  - FBI 2022-01 结案更新：Laundrie 在其遗骸旁发现的笔记本中承认对 Petito 之死负责；验尸结论为头部与颈部钝器伤合并手扼颈。
-- **流行说法 vs 核实结果**：流行说法（短视频/评论）常说「警察只要会读人就能看出她在求救、他是个杀人犯」。核实结果：审查报告批评的是**程序与法律适用错误**（没找报警人、没拍伤情照片、误读法律），不是「不会读微表情」；报告也拒绝用后事反推当时必然能救人。把此案讲成「读人失败」是把程序失败偷换成识人失败。
-- **可教的点**：①平静 ≠ 可信、激动 ≠ 说谎——压力下的表达方式受创伤、性格、场合影响，这正是奥赛罗错误在家暴场景的版本；②观察必须落到可核查的程序动作（取证、拍照、找原始证人），而不是停留在「感觉谁更像受害者」；③事后诸葛亮偏差：知道结局后再看录像，什么都「很明显」。
-- **证据等级**：A（独立审查报告 + FBI 结案文件，均为机构原始记录）。
-- **教学用法**：第 6 级（整合实战与伦理）或第 1 级（观察纪律）的反面原型案例。
-- **对象限制**：本卡讲的是执法程序与观察纪律；**禁止反向使用本卡去审查任何现实中的家暴受害者/报案人的举止**。
-- **核查日期 / 状态**：2026-12-08 / 已结案事项，状态稳定。
-
-## C17 · Amanda Knox 案（2007–2015）：「举止不像悲伤的人」如何变成呈堂叙事（原 S2，收录）
-
-- **一句话梗概**：室友遇害后，Knox 在警局外与男友接吻、被指在警局做「侧手翻」等举止被媒体与检方叙事塑造成冷血证据；她两度被定罪，2015 年被意大利最高法院终局无罪释放。
-- **事实链与出处**：
-  - 2007-11 室友 Meredith Kercher 在意大利佩鲁贾遇害；Knox 2009 年被定罪，2011 年上诉获无罪，2014 年再审又被定罪，2015-03 意大利最高法院（Cassation）终局无罪释放，判决理由指调查存在重大缺陷、关键 DNA 证据不可靠。
-  - 关于举止：2011 年上诉法院法官 Hellmann 在判决理由中专门回应——悲伤的反应方式不止一种，亲吻、甚至体操式动作都可以是人在悲剧中寻找常态的方式，不能据此推定有罪（判决理由，经多家媒体与法学刊物转述）。
-  - 学术讨论：Harvard Journal of Law & Gender 2017 年专文《What Not To Do When Your Roommate Is Murdered In Italy》系统分析「怪异举止偏见」如何渗入逮捕与两次定罪。
-  - 细节校正：被疯传的「侧手翻（cartwheel）」，按 Knox 本人及多方记述，她在警局做的是瑜伽式劈叉/拉伸动作，「侧手翻」是传播中的变形版本——这个变形本身就是教学素材。
-- **流行说法 vs 核实结果**：流行说法：「她一点都不悲伤，一看就有问题。」核实结果：终局判决靠的是物证崩塌，不是「她其实很悲伤」；法官的要点是**举止与罪责之间没有可用的推论通道**。另外注意：Knox 另有一项诽谤罪（指认酒吧老板 Lumumba）未被推翻，讲授时不要把本案简化成「全部指控都是假的」。
-- **可教的点**：①「不符合预期悲伤脚本」是观察者的问题，不是被观察者的证据；②文化与年龄差异会系统性污染举止解读（美国大学生在意大利警局）——与 SKILL.md 第 0 级「文化校准」条双向引用；③媒体给举止贴的标签（Foxy Knoxy）会反向污染司法判断。
-- **证据等级**：A（终局法院判决与法官理由 + 同行评议法学期刊专文）。
-- **教学用法**：第 0 级（先破后立）或第 4 级（情绪≠谎言），与 C10（SPOT）并列讲「举止定罪的代价」。
-- **对象限制**：本卡的教训正是禁止用举止审查受害者关联人；讲授时不得引导学员对 Knox 本人或其他案件关系人做行为推断。
-- **核查日期 / 状态**：2026-12-08 / 刑事部分终局；诽谤罪一项未推翻，讲授时按本卡口径交代。
-
-## C18 · Chris Watts 门廊呼吁（2018）：认罪之后，全网都成了「当时就看出来」的读人高手（原 S3，收录）
-
-- **一句话梗概**：Watts 在妻女「失踪」次日对着电视镜头呼吁家人回家，次日被捕，后认罪杀害妻女；案发后大量「肢体语言分析」视频逐帧解读他的笑、耸肩、坐姿，宣称信号「一眼可见」。
-- **事实链与出处**：
-  - 2018-08-14，Watts 在家门口接受 Denver7 等媒体采访呼吁妻女回家；08-15 测谎未通过后向父亲及警方承认杀人并指认抛尸地点；2018-11-06 对包括五项一级谋杀在内的九项指控认罪，判处终身监禁（案件时间线与认罪记录见科罗拉多州法院公开记录）。
-  - 真正击穿他的证据链是：邻居门铃摄像头拍到他凌晨把卡车倒进车库装载（与其说法矛盾）、手机/GPS 与油田现场记录、测谎后的讯问突破——均为可核查的物证与内容矛盾，不是面部信号。
-  - 门廊采访中他确实出现过笑与不合时宜的轻松语气（采访原片与文字记录可查），这一点本身属实。
-- **流行说法 vs 核实结果**：流行说法：「他的微笑和耸肩当场就暴露了他，学会读人就能识破。」核实结果：这些解读全部出现在认罪之后，属于典型的**后见之明包装**；同样的笑与耸肩若出现在无辜者身上（焦虑性微笑、压力下表情失调），会被读成「紧张」——信号本身没有方向，是结局给了它方向。当时没有任何人凭他的举止报警或定罪。
-- **可教的点**：①后见之明偏差是「读人案例」产业的头号污染源：先问「这条解读发表于结局揭晓之前还是之后」；②内容核查（说法 vs 摄像头记录）才是本案的破局点，对应第 5 级的可核实细节路线；③焦虑性微笑等表情失调在无辜者身上同样常见（与 C17 互为镜像）。
-- **证据等级**：事实链 A（法院认罪记录）；流行解读部分 D（事后附会，不可证伪）。
-- **教学用法**：作「后见之明」教学案例，流行解读以 D 级标示。
-- **对象限制**：只许讨论「解读者的错误」与证据链结构；禁止把本卡当作「如何从门廊采访识别凶手」的正面示范。
-- **核查日期 / 状态**：2026-12-08 / 已结案，状态稳定。
-
-## C19 · 纽约市政厅「白眼」病毒片段（2026-11）：压缩与翻拍把一次翻白眼变成「蜥蜴人证据」（原 S4，收录）
-
-- **一句话梗概**：2026-11-20 纽约市长 Mamdani 记者会上，其身后州众议员 Jordan Wright 的眼睛在疯传片段里「全白发光」，被传成「蜥蜴人现形」；与官方原始直播逐帧比对后确认只是上翻眼球动作被翻拍屏幕、放大与二次压缩毁掉了虹膜细节。
-- **事实链与出处**：
-  - 原始事件：2026-11-20 纽约市政厅 Rikers Island 相关记者会，市长办公室官方直播存档可查（官方回放中约 1:55 处可见 Wright 眨眼并上翻眼球约一秒，眼白外观正常）。
-  - 疯传版本来源：有人用手机翻拍正在播放 ABC7 画面的平板屏幕，再掐指放大到面部，上传后又被平台二次压缩；Metabunk 论坛 2026-11-22 起的逐帧比对帖给出上述链条；2026-11-23 前后的事实核查结论一致：原始直播中只是普通眼球上翻。
-  - Wright 本人对《纽约邮报》回应称自己显然是人类，对片段为何如此他也表示不解。
-- **流行说法 vs 核实结果**：流行说法：「眼睛全白 = 非人/附体实锤，慢放看得清清楚楚。」核实结果：慢放的是已经被翻拍+放大+压缩毁掉细节的二手文件，放大不会恢复被丢弃的像素信息；回官方原片，异常消失。本案没有任何「读人」成分——它读的是**文件损坏**。
-- **可教的点**：①读视频里的眼睛之前先问三件事：这是原始文件还是翻拍/转码件？目标在画面里占多少像素？平台压缩过几轮？②「慢放看清」错觉：慢放只改变时间轴，不增加空间信息；③眼球上翻在眨眼、疲劳时是常见生理动作（Bell 现象），先找平凡解释。
-- **证据等级**：B（官方原始直播 + 公开逐帧比对；比对由社区事实核查完成，非学术机构，但原始材料人人可复核）。
-- **教学用法**：第 3 级（读脸）作「先核查载体，再解读信号」的开场案例。
-- **对象限制**：本卡对象为公开政治人物在公开记者会上的影像载体问题；不延伸到对当事人本人的任何行为解读。
-- **核查日期 / 状态**：2026-12-08 / 时效性案例，事实核查结论已稳定；如再引用先确认无新进展。
-
-## C20 · Lance Armstrong（1999–2013）：十年「坦荡否认」，击穿他的是 26 份宣誓证词而不是表情（原 S5，收录）
-
-- **一句话梗概**：Armstrong 十余年间在无数采访中镇定、愤怒、甚至反诉质疑者，被广泛认为「不像在说谎」；最终定案靠 USADA 千页证据文件（宣誓证词、付款记录、实验室数据），2013 年他本人在电视上承认用药。
-- **事实链与出处**：
-  - 2012-10-10，USADA 发布 Reasoned Decision（逾千页），含 26 人宣誓证词（含 15 名车手）、付款与邮件记录、科学数据；2012-10-22 UCI 接受决定，剥夺其七个环法冠军；2013-01-17，Armstrong 在 Oprah Winfrey 访谈中承认使用 EPO、生长激素、睾酮与血液兴奋剂（原始文件为 USADA Reasoned Decision）。
-  - 在此之前的十余年里，他多次在镜头前否认、动怒、起诉诽谤者并胜诉/和解，其公开表现被大量观众与赞助商读作清白。
-- **流行说法 vs 核实结果**：流行说法（事后）：「他当年眼神闪烁/摸鼻子，其实早有征兆。」核实结果：没有任何一条当年的行为解读促成过任何调查进展；调查由 Landis 的指控与文件证据驱动。同样成立的反面事实是：**长期、高利害、且有充分准备的说谎者可以维持多年「读得过去」的表现**——这是对「熟练度神话」的直接反例。
-- **可教的点**：①自信、愤怒、敢对质都不是清白信号（「自然表演者」的现实版，与第 4 级呼应）；②内容与文件核查（第 5 级路线）在真实世界中的实际胜率；③动机提醒：观众「想相信英雄叙事」本身就是 truth bias 的燃料。
-- **证据等级**：A（USADA 官方裁决文件 + 本人公开承认）。
-- **教学用法**：第 5 级（提问技术/内容核查）作正面对照案例。
-- **对象限制**：无特殊对象限制；讲授只讨论证据链与公众判断，不延伸到对其人格的推断。
-- **核查日期 / 状态**：2026-12-08 / 已结案，状态稳定。
-
-## C21 · Patrick Clancy《60 Minutes》访谈（2026-09）：丧亲父亲的「平静」被短视频判成有罪（原 D1，降级收录）
-
-- **一句话梗概**：三名幼子被妻子杀害的父亲 Patrick Clancy 在《60 Minutes》访谈中讲述原谅与重建生活；访谈后，短视频平台出现大量逐帧「肢体语言分析」，以其平静、微笑等表现暗示他本人有问题，甚至编造其涉案的阴谋论。
-- **事实链与出处**：
-  - 事件背景：2023-01，Lindsay Clancy 在马萨诸塞州 Duxbury 家中杀害三名子女后自杀未遂；其刑事责任审判于 2026-09-04 因陪审团无法达成一致而流审（ABC News 对《60 Minutes》访谈与流审的报道，2026-09）。
-  - 访谈本身：CBS《60 Minutes》2026-09-20 播出，Patrick 谈及发现孩子当晚、原谅 Lindsay、自杀念头与再婚重建生活（访谈内容经 ABC News、Realtor 等多家转述可查）。
-  - 关于 Patrick 本人：公开报道与检方文件中，他从未被列为嫌疑人；针对他的说法全部来自社媒推测（含此前流传的诽谤性指控，他在访谈中亦回应了这些阴谋论）。
-- **流行说法 vs 核实结果**：流行说法：「他太平静了、还笑得出来，正常父亲不会这样。」核实结果：这是 C17 的悲伤脚本偏见在社媒时代的复刻——「平静」与罪责之间没有任何已知的推论通道，且本案中被「分析」的对象根本不是案件嫌疑人。访谈是剪辑后的电视成品，用剪辑成品做逐帧读人，连素材关都过不了（对照 C19）。
-- **可教的点**：①对非嫌疑人做公开「读人定罪」是结论越过证据上限的现实标本；②创伤后平静、解离式平淡是临床常见反应，不是反证；③讨论素材的正确用法：只讨论「解读者的错误」，不讨论「他的平静说明什么」。
-- **证据等级**：事件 B（权威媒体报道 + 访谈原始节目）；流行解读 D。
-- **教学用法**：仅作第 0 级/第 6 级的讨论素材。
-- **对象限制**：**讲授时禁止对 Patrick 本人做任何行为推断**；本卡只许讨论解读者的错误，不得引导学员分析其本人表现。
-- **核查日期 / 状态**：2026-12-08 / **相关刑事程序未终局（流审后待定后续），讲授前复核**。
-
-## C22 · 沙特王储 MBS《60 Minutes》访谈（2019）：一个拇指动作被写成「部分象征性口误」（原 D2，降级收录）
-
-- **一句话梗概**：MBS 在 CBS《60 Minutes》就 Khashoggi 案接受 Norah O'Donnell 采访、否认下令杀人；肢体语言作者 Jack Brown 随后逐帧发文，称其拇指动作是「部分象征性失误（partial emblematic slip）」、缺乏眼神接触「尖叫着欺骗」。
-- **事实链与出处**：
-  - 访谈本身真实：2019-09-29 CBS《60 Minutes》播出，逐字记录与节目存档可查。MBS 否认下令、称以领导人身份承担责任。
-  - 「拇指失误」等解读只见于 Brown 个人的付费/自媒体分析（Body Language Success 系列第 4398 号），无任何独立复核，也无从复核——它对结论（他是否下令）的判断与 CIA 评估重合纯属方向巧合，不能反证方法有效。
-  - 另注意：访谈经翻译进行，表情与手势的解读还隔着一层语言转换与文化语境。
-- **流行说法 vs 核实结果**：流行说法：「专家从拇指看穿王储。」核实结果：象征性失误（emblematic slip，无意识漏出的、文化内含义明确的手势碎片）是艾克曼体系里真实存在的概念（见虚构案例 F1），但把概念套用到一个未经基线校准、经翻译、经剪辑的电视访谈单帧上，得出的只是不可证伪的评论，不是证据。
-- **可教的点**：①概念真实 ≠ 应用有效：每个概念都有适用条件（基线、同文化、完整语境）；②「与已知结论方向一致」不是方法验证——要看它在不知道结局时会不会误报；③跨文化+翻译场景是读人置信度最低的组合（与 SKILL.md 第 0 级「文化校准」条呼应）。
-- **证据等级**：事件 A（原始节目存档）；解读 C（从业者自述，无独立印证）。
-- **教学用法**：作第 2 级（读身体）讨论素材，专讲「象征性失误的滥用边界」。
-- **对象限制**：只许讨论解读方法与适用条件；不得借本卡对 MBS 或任何在世政治人物下真伪结论。
-- **核查日期 / 状态**：2026-12-08 / 历史访谈，状态稳定。
-
-## C23 · 安德鲁王子《Newsnight》访谈（2019）：真正杀死他的不是表情，是可核查的内容（原 D3，降级收录）
-
-- **一句话梗概**：安德鲁在 BBC《Newsnight》访谈中否认 Giuffre 的指控，给出「当晚在 Woking 的 Pizza Express」与「因福克兰战争肾上腺素过量而不能出汗」两项具体说法；四天后他宣布退出王室公务。事后评论大量使用「眼神闪烁、坐立不安」式读人语言。
-- **事实链与出处**：
-  - 访谈 2019-11-16 播出，BBC 提供完整视频与逐字稿；2019-11-20，安德鲁经白金汉宫发表声明退出公务（王室官方声明）；2022 年他与 Giuffre 的民事诉讼以和解结案且不承认责任，他始终否认指控。
-  - 「不能出汗」说法随即被媒体用其多张公开照片（显示出汗）质疑；Pizza Express 说法成为可核查/可反驳的具体命题——这两项都是**内容层面**的成败，与表情无关。
-  - 须声明：本案至今没有刑事定罪，讲授时只讨论访谈与传播层面，不预设指控真伪。
-- **流行说法 vs 核实结果**：流行说法：「他全程眼神飘忽，一看就在撒谎。」核实结果：造成实际后果的是他给出了可核查的具体命题且经不起核查、以及判断与公关层面的失败；「眼神飘忽」类评论不可证伪，换一位无辜但紧张的受访者同样会出现。
-- **可教的点**：①第 5 级 VA（可核实性）的真实世界样本：让对方给出具体、可核查的细节，比盯着脸有效得多；②区分「访谈失败」（可讨论）与「表情证明说谎」（不可讨论）；③高利害访谈里，内容策略错误 ≫ 表情管理错误。
-- **证据等级**：事件 A（BBC 原始访谈 + 王室声明）；流行解读 D。
-- **教学用法**：事件与内容分析部分可正常讲授，「表情定罪」部分只作反面示例。
-- **对象限制**：本案无刑事定罪；讲授时只讨论访谈与传播层面，不预设指控真伪，不对当事人下真伪结论。
-- **核查日期 / 状态**：2026-12-08 / 民事部分已和解，刑事部分无定罪，状态稳定。
+- **Content**: An analysis of footage from real televised public pleas (searching for missing relatives): microexpressions appeared more often in pleaders who were ultimately proven innocent (8 cases) than in lying pleaders who were later convicted (6 cases).
+- **Teaching use**: The counterintuitive close of Level 4 — even the direction is read backwards: the correlation between microexpression counts and truthfulness is not even stable, let alone a basis for causal interpretation.
+- **Source**: ten Brinke & Porter (2012) (peer-reviewed criticism and research reviews; the key counts come via second-hand reporting and must be labeled as such when cited) · Credibility: first-hand research (counts as reported second-hand)
+- **Subject restriction**: The research subjects are images of public pleaders; this card's conclusion may be used only to dismantle "judging lies by microexpression counts," and must not be used in reverse to scrutinize the demeanor of pleaders / people reporting a crime in real life.
+- **Verification date / Status**: 2026-12-08 (added in this round) / The counts are on a second-hand reporting caliber; retain the label when citing.
 
 ---
 
-# 虚构教学案例（电视剧《别对我撒谎》）
+# Supplementary Real Cases (added 2026-12-08)
 
-> **本节全部为虚构剧情案例，与上文真实案例严格分开。** 用途是借剧集把概念演出来，再用艾克曼本人的逐集博客把戏剧夸大逐条拆掉。讲授时必须先声明「这是电视剧」，不得以剧中情节作为任何现实判断的依据。
+> This section was merged in from case research on 2026-12-08: the leads came from social-media aggregation over the preceding 30 days and web searches, and each case was checked item by item against authoritative sources before being graded. The included cards C16–C20 (originally S1–S5) have complete, verifiable factual chains; the downgraded cards C21–C23 (originally D1–D3) involve real events but behavioral interpretations without independent evidence, and serve only as discussion material.
+
+## C16 · The Gabby Petito Case, Moab Stop (2021): Law Enforcement Read the Victim as the "Aggressor" (originally S1, included)
+
+- **One-sentence summary**: During a stop following a domestic-violence report, officers identified the crying, fast-talking Petito as the primary aggressor and treated the calm Laundrie as the more credible party; two weeks later Petito was killed by Laundrie, and a subsequent independent review found that the officers had made multiple unintentional mistakes.
+- **Factual chain and sources**:
+  - On 2021-08-12, after receiving a 911 call (the caller said he had seen a man slap a woman), Moab police stopped the couple's van, with the whole encounter recorded on body cameras; at the scene they did not take the caller's original statement and did not photograph Petito's injuries, and the disposition was for the two to spend the night apart, with no one arrested (City of Moab independent review report, led by Captain Brandon Ratcliffe of the Price City Police Department, released 2022-01-12).
+  - The review's conclusion: the officers made "several unintentional mistakes" and misread Utah domestic-violence law; it recommended training in domestic-violence investigation and law, and improvements in policy and report review; the review also made clear that it cannot be determined whether a different disposition could have prevented her death.
+  - FBI case-closing update, 2022-01: in a notebook found beside Laundrie's remains, he admitted responsibility for Petito's death; the autopsy conclusion was blunt-force injuries to the head and neck combined with manual strangulation.
+- **Popular account vs. verified result**: The popular account (short videos / comments) often says "if the police had known how to read people, they could have seen that she was crying for help and that he was a murderer." The verified result: what the review report criticized was **errors of procedure and legal application** (not finding the caller, not photographing the injuries, misreading the law), not "not knowing how to read microexpressions"; the report also refused to use hindsight to infer that she necessarily could have been saved at the time. Teaching this case as a "people-reading failure" swaps a procedural failure for a failure of reading people.
+- **Teachable points**: (1) Calm ≠ credible, agitated ≠ lying — how someone expresses themselves under pressure is affected by trauma, personality, and setting, which is exactly the domestic-violence version of the Othello error; (2) observation must land on verifiable procedural actions (collecting evidence, taking photographs, finding the original witness), rather than stopping at "a feeling for who looks more like the victim"; (3) hindsight bias: once you know the outcome and watch the video again, everything is "obvious."
+- **Evidence grade**: A (independent review report + FBI case-closing documents, both original institutional records).
+- **Teaching use**: A negative prototype case for Level 6 (integrated practice and ethics) or Level 1 (observation discipline).
+- **Subject restriction**: This card is about law-enforcement procedure and observation discipline; **using this card in reverse to scrutinize the demeanor of any real domestic-violence victim / person reporting a crime is prohibited**.
+- **Verification date / Status**: 2026-12-08 / A closed matter; status stable.
+
+## C17 · The Amanda Knox Case (2007–2015): How "Demeanor Unlike a Grieving Person" Became a Courtroom Narrative (originally S2, included)
+
+- **One-sentence summary**: After her roommate was murdered, Knox's demeanor — kissing her boyfriend outside the police station, allegedly doing a "cartwheel" at the station, and the like — was shaped by media and prosecution narratives into evidence of cold-bloodedness; she was convicted twice, and in 2015 was definitively acquitted and released by Italy's Supreme Court.
+- **Factual chain and sources**:
+  - In 2007-11, her roommate Meredith Kercher was murdered in Perugia, Italy; Knox was convicted in 2009, acquitted on appeal in 2011, convicted again at retrial in 2014, and definitively acquitted and released by Italy's Supreme Court (Cassation) in 2015-03, with the judgment's reasoning pointing to major flaws in the investigation and unreliable key DNA evidence.
+  - On demeanor: in his reasoning for the 2011 appellate judgment, Judge Hellmann specifically responded that there is more than one way to react to grief, that kissing and even gymnastic movements can be ways for a person to seek normality amid tragedy, and that guilt cannot be inferred from them (judgment reasoning, as reported by multiple media outlets and legal publications).
+  - Academic discussion: a 2017 article in the *Harvard Journal of Law & Gender*, "What Not To Do When Your Roommate Is Murdered In Italy," systematically analyzed how "odd-demeanor bias" seeped into the arrest and the two convictions.
+  - Detail correction: the widely circulated "cartwheel," according to Knox herself and multiple accounts, was in fact a yoga-style split / stretching movement she performed at the police station; "cartwheel" is a deformed version produced in transmission — and that deformation itself is teaching material.
+- **Popular account vs. verified result**: The popular account: "She wasn't grieving at all; you could tell at a glance something was wrong." The verified result: the definitive judgment rested on the collapse of the physical evidence, not on "she actually was grieving"; the judge's point was that **there is no usable inferential channel between demeanor and culpability**. Note also: Knox has a separate defamation conviction (for identifying the bar owner Lumumba) that was not overturned; when teaching, do not simplify this case into "all the charges were false."
+- **Teachable points**: (1) "Not fitting the expected grief script" is the observer's problem, not evidence about the observed person; (2) cultural and age differences systematically contaminate demeanor interpretation (an American university student in an Italian police station) — cross-referenced both ways with the "cultural calibration" item at Level 0 of SKILL.md; (3) labels the media attach to demeanor (Foxy Knoxy) contaminate judicial judgment in return.
+- **Evidence grade**: A (definitive court judgment and judicial reasoning + a peer-reviewed law-journal article).
+- **Teaching use**: Level 0 (dismantle first, then build) or Level 4 (emotion ≠ lying), taught alongside C10 (SPOT) as "the cost of convicting on demeanor."
+- **Subject restriction**: The lesson of this card is precisely the prohibition on scrutinizing people connected to a victim by their demeanor; when teaching, do not lead students to make behavioral inferences about Knox herself or about people connected to other cases.
+- **Verification date / Status**: 2026-12-08 / The criminal part is definitive; the defamation conviction was not overturned, and teaching must state this on this card's caliber.
+
+## C18 · The Chris Watts Porch Plea (2018): After the Guilty Plea, the Whole Internet Became People-Reading Experts Who "Saw It at the Time" (originally S3, included)
+
+- **One-sentence summary**: The day after his wife and daughters "went missing," Watts appealed on television for his family to come home; he was arrested the next day and later pleaded guilty to murdering his wife and daughters; after the case, large numbers of "body language analysis" videos interpreted his smile, shrugs, and sitting posture frame by frame, claiming the signals were "visible at a glance."
+- **Factual chain and sources**:
+  - On 2018-08-14, Watts was interviewed at his front door by Denver7 and other media, appealing for his wife and daughters to come home; on 08-15, after failing a polygraph, he admitted to his father and to police that he had killed them and identified where he had disposed of the bodies; on 2018-11-06 he pleaded guilty to nine charges, including five counts of first-degree murder, and was sentenced to life imprisonment (the case timeline and guilty-plea record are in publicly available Colorado court records).
+  - The evidentiary chain that actually broke him was: a neighbor's doorbell camera recording him backing his truck into the garage in the early morning to load it (contradicting his account), phone / GPS and oil-field site records, and the interrogation breakthrough after the polygraph — all verifiable physical evidence and content contradictions, not facial signals.
+  - He did indeed smile and use an inappropriately relaxed tone in the porch interview (verifiable in the original interview footage and transcripts); that point itself is true.
+- **Popular account vs. verified result**: The popular account: "His smile and shrugs exposed him on the spot; learn to read people and you can see through it." The verified result: these interpretations all appeared after the guilty plea and are a classic case of **hindsight packaging**; the same smile and shrugs, had they appeared on an innocent person (an anxious smile, expressive dysregulation under pressure), would have been read as "nervousness" — the signal itself has no direction; the outcome gave it direction. At the time, no one reported him or convicted him on the basis of his demeanor.
+- **Teachable points**: (1) Hindsight bias is the number-one contaminant of the "people-reading case" industry: first ask "was this interpretation published before or after the outcome was revealed?"; (2) content verification (account vs. camera record) is what broke this case open, corresponding to the verifiable-detail route at Level 5; (3) expressive dysregulation such as the anxious smile is equally common in innocent people (mirroring C17).
+- **Evidence grade**: Factual chain A (court guilty-plea record); the popular-interpretation part D (post hoc fitting, unfalsifiable).
+- **Teaching use**: Use as a "hindsight" teaching case, with the popular interpretations labeled Grade D.
+- **Subject restriction**: Only "the interpreter's errors" and the structure of the evidentiary chain may be discussed; this card must not be used as a positive demonstration of "how to identify a murderer from a porch interview."
+- **Verification date / Status**: 2026-12-08 / Closed; status stable.
+
+## C19 · The New York City Hall "White Eyes" Viral Clip (2026-11): Compression and Screen Recording Turned One Eye-Roll into "Reptilian Evidence" (originally S4, included)
+
+- **One-sentence summary**: At a press conference held by New York Mayor Mamdani on 2026-11-20, the eyes of State Assemblymember Jordan Wright, standing behind him, appeared "entirely white and glowing" in a viral clip and were spread as a "reptilian revealed"; frame-by-frame comparison with the official original livestream confirmed that it was merely an upward eye movement whose iris detail had been destroyed by recording a screen, zooming in, and recompression.
+- **Factual chain and sources**:
+  - The original event: the 2026-11-20 New York City Hall press conference concerning Rikers Island, with the mayor's office's official livestream archive available for checking (at about 1:55 in the official replay, Wright can be seen blinking and rolling his eyes upward for about a second, with the whites of his eyes looking normal).
+  - The source of the viral version: someone used a phone to record a tablet screen playing ABC7 footage, then pinched to zoom in on the face, and after upload it was recompressed again by the platform; a frame-by-frame comparison thread on the Metabunk forum beginning 2026-11-22 laid out the above chain; fact-checking conclusions around 2026-11-23 were consistent: in the original livestream it was only an ordinary upward eye movement.
+  - Wright himself responded to the *New York Post* that he is obviously human and that he, too, did not understand why the clip looked that way.
+- **Popular account vs. verified result**: The popular account: "Entirely white eyes = hard proof of being non-human / possessed; you can see it clearly in slow motion." The verified result: what is being slowed down is a second-hand file whose detail has already been destroyed by screen recording + zooming + compression; zooming in does not restore discarded pixel information; return to the official original and the anomaly disappears. This case contains no "people-reading" component at all — what it reads is **file damage**.
+- **Teachable points**: (1) Before reading eyes in a video, ask three things: is this the original file or a screen-recorded / transcoded copy? How many pixels does the target occupy in the frame? How many rounds of platform compression has it been through? (2) The "see it clearly in slow motion" illusion: slow motion changes only the time axis and adds no spatial information; (3) upward eye movement is a common physiological action when blinking or fatigued (Bell's phenomenon); look for the mundane explanation first.
+- **Evidence grade**: B (official original livestream + public frame-by-frame comparison; the comparison was done by community fact-checking rather than an academic institution, but the original material can be rechecked by anyone).
+- **Teaching use**: An opening case for Level 3 (reading the face) on "verify the medium first, then interpret the signal."
+- **Subject restriction**: The subject of this card is a medium problem in footage of a public political figure at a public press conference; it does not extend to any behavioral interpretation of the person himself.
+- **Verification date / Status**: 2026-12-08 / A time-sensitive case; the fact-checking conclusion has stabilized; if cited again, first confirm there are no new developments.
+
+## C20 · Lance Armstrong (1999–2013): A Decade of "Open Denial," Broken by 26 Sworn Statements Rather Than by His Expression (originally S5, included)
+
+- **One-sentence summary**: For more than a decade, Armstrong was composed and angry in countless interviews and even countersued his questioners, and was widely considered "not like someone lying"; in the end the case was settled by USADA's thousand-page evidentiary file (sworn statements, payment records, laboratory data), and in 2013 he admitted on television that he had used banned substances.
+- **Factual chain and sources**:
+  - On 2012-10-10, USADA released its Reasoned Decision (more than a thousand pages), containing sworn statements from 26 people (including 15 riders), payment and email records, and scientific data; on 2012-10-22 the UCI accepted the decision and stripped him of his seven Tour de France titles; on 2013-01-17, in an interview with Oprah Winfrey, Armstrong admitted using EPO, growth hormone, testosterone, and blood doping (the original document is USADA's Reasoned Decision).
+  - Over the preceding decade and more, he repeatedly denied the allegations on camera, lost his temper, and sued defamers, winning or settling; his public performance was read as innocence by large numbers of viewers and sponsors.
+- **Popular account vs. verified result**: The popular account (after the fact): "His eyes darted / he touched his nose back then; there were signs all along." The verified result: not a single behavioral interpretation from that time advanced any investigation; the investigation was driven by Landis's accusations and documentary evidence. Equally true is the reverse fact: **a long-term, high-stakes, well-prepared liar can sustain a performance that "reads fine" for many years** — a direct counterexample to the "proficiency myth."
+- **Teachable points**: (1) Confidence, anger, and willingness to confront are not signals of innocence (the real-world version of the "natural performer," echoing Level 4); (2) the actual win rate of content and document verification (the Level 5 route) in the real world; (3) a motivation reminder: the audience's "wanting to believe the hero narrative" is itself fuel for truth bias.
+- **Evidence grade**: A (USADA's official decision document + his own public admission).
+- **Teaching use**: A positive contrast case for Level 5 (questioning technique / content verification).
+- **Subject restriction**: No special subject restriction; teaching discusses only the evidentiary chain and public judgment and does not extend to inferences about his personality.
+- **Verification date / Status**: 2026-12-08 / Closed; status stable.
+
+## C21 · Patrick Clancy's *60 Minutes* Interview (2026-09): A Bereaved Father's "Calm" Was Judged Guilty by Short Videos (originally D1, included as downgraded)
+
+- **One-sentence summary**: Patrick Clancy, whose three young children were killed by his wife, spoke in a *60 Minutes* interview about forgiveness and rebuilding his life; after the interview, large numbers of frame-by-frame "body language analyses" appeared on short-video platforms, using his calm and smiling demeanor to imply that he himself had a problem, and even fabricating conspiracy theories about his involvement in the case.
+- **Factual chain and sources**:
+  - Background to the event: in 2023-01, Lindsay Clancy killed her three children at their home in Duxbury, Massachusetts, and then attempted suicide; her criminal-responsibility trial ended in a mistrial on 2026-09-04 because the jury could not reach agreement (ABC News reporting on the *60 Minutes* interview and the mistrial, 2026-09).
+  - The interview itself: CBS's *60 Minutes* aired it on 2026-09-20, with Patrick discussing the night he discovered the children, forgiving Lindsay, suicidal thoughts, and remarrying and rebuilding his life (the interview's content can be checked via reporting by ABC News, Realtor, and others).
+  - Regarding Patrick himself: in public reporting and prosecution documents, he was never listed as a suspect; the claims against him all come from social-media speculation (including previously circulated defamatory accusations, and he also responded to these conspiracy theories in the interview).
+- **Popular account vs. verified result**: The popular account: "He was too calm, and he could even smile; a normal father wouldn't be like that." The verified result: this is a social-media-era replica of the grief-script bias in C17 — there is no known inferential channel between "calm" and culpability, and in this case the person being "analyzed" is not even a suspect in the case. The interview is an edited television product; doing frame-by-frame people-reading on an edited product fails even the material test (compare C19).
+- **Teachable points**: (1) Publicly "convicting by people-reading" a non-suspect is a real-world specimen of conclusions overstepping the evidence ceiling; (2) post-traumatic calm and dissociative flatness are common clinical responses, not counter-evidence; (3) the correct use of discussion material: discuss only "the interpreter's errors," not "what his calm means."
+- **Evidence grade**: Event B (authoritative media reporting + the original interview program); popular interpretations D.
+- **Teaching use**: Discussion material for Level 0 / Level 6 only.
+- **Subject restriction**: **When teaching, making any behavioral inference about Patrick himself is prohibited**; this card may be used only to discuss the interpreter's errors and must not lead students to analyze his own performance.
+- **Verification date / Status**: 2026-12-08 / **The related criminal proceedings are not final (subsequent steps after the mistrial are pending); recheck before teaching**.
+
+## C22 · Saudi Crown Prince MBS's *60 Minutes* Interview (2019): One Thumb Movement Written Up as a "Partial Emblematic Slip" (originally D2, included as downgraded)
+
+- **One-sentence summary**: MBS was interviewed by Norah O'Donnell on CBS's *60 Minutes* about the Khashoggi case and denied ordering the killing; body-language author Jack Brown then published a frame-by-frame analysis claiming that his thumb movement was a "partial emblematic slip" and that his lack of eye contact was "screaming deception."
+- **Factual chain and sources**:
+  - The interview itself is real: CBS's *60 Minutes* aired it on 2019-09-29, and the verbatim transcript and program archive are available for checking. MBS denied giving the order and said he bore responsibility as a leader.
+  - Interpretations such as the "thumb slip" appear only in Brown's personal paid / self-media analysis (Body Language Success series No. 4398), with no independent rechecking and no way to recheck them — its judgment on the conclusion (whether he gave the order) coinciding with the CIA assessment is purely a coincidence of direction and cannot retroactively prove the method effective.
+  - Note also: the interview was conducted through translation, so interpretation of expressions and gestures is separated by an additional layer of language conversion and cultural context.
+- **Popular account vs. verified result**: The popular account: "An expert saw through the crown prince from his thumb." The verified result: the emblematic slip (an unconsciously leaked fragment of a gesture with a clear meaning within the culture) is a genuinely existing concept in Ekman's system (see constructed case F1), but applying the concept to a single frame of a television interview that has not been baseline-calibrated and has passed through translation and editing yields only unfalsifiable commentary, not evidence.
+- **Teachable points**: (1) A real concept ≠ a valid application: every concept has conditions of applicability (baseline, same culture, complete context); (2) "agreeing in direction with a known conclusion" is not method validation — look at whether it would produce false alarms when the outcome is unknown; (3) cross-cultural + translation settings are the combination with the lowest confidence for people-reading (echoing the "cultural calibration" item at Level 0 of SKILL.md).
+- **Evidence grade**: Event A (original program archive); interpretation C (practitioner's own account, no independent corroboration).
+- **Teaching use**: Discussion material for Level 2 (reading the body), specifically on "the misuse boundaries of the emblematic slip."
+- **Subject restriction**: Only the interpretation method and its conditions of applicability may be discussed; this card must not be used to draw a truthfulness conclusion about MBS or any living political figure.
+- **Verification date / Status**: 2026-12-08 / A historical interview; status stable.
+
+## C23 · Prince Andrew's *Newsnight* Interview (2019): What Really Killed Him Was Not His Expression but Verifiable Content (originally D3, included as downgraded)
+
+- **One-sentence summary**: In a BBC *Newsnight* interview, Andrew denied Giuffre's accusations and offered two specific claims: "that evening I was at the Pizza Express in Woking" and "because of an adrenaline overdose during the Falklands War I cannot sweat"; four days later he announced his withdrawal from royal public duties. Subsequent commentary made heavy use of people-reading language of the "darting eyes, restless in his seat" kind.
+- **Factual chain and sources**:
+  - The interview aired on 2019-11-16, with the BBC providing the full video and verbatim transcript; on 2019-11-20, Andrew issued a statement through Buckingham Palace withdrawing from public duties (official royal statement); in 2022 his civil lawsuit with Giuffre ended in a settlement without admission of liability, and he has always denied the accusations.
+  - The "cannot sweat" claim was immediately challenged by the media using multiple public photographs of him (showing him sweating); the Pizza Express claim became a specific proposition that could be verified / refuted — both were successes and failures at the **content level**, unrelated to expression.
+  - It must be stated: this case has to date produced no criminal conviction; when teaching, discuss only the interview and dissemination level, without presupposing the truth or falsity of the accusations.
+- **Popular account vs. verified result**: The popular account: "His eyes were shifty the whole time; you could tell at a glance he was lying." The verified result: what produced real consequences was that he offered specific, verifiable propositions that did not withstand verification, together with failures of judgment and public relations; "shifty eyes" commentary is unfalsifiable and would equally appear in an innocent but nervous interviewee.
+- **Teachable points**: (1) A real-world specimen of VA (verifiability) at Level 5: getting the other party to give specific, verifiable details is far more effective than staring at their face; (2) distinguish "the interview failed" (discussable) from "the expression proves lying" (not discussable); (3) in high-stakes interviews, content-strategy errors ≫ expression-management errors.
+- **Evidence grade**: Event A (BBC original interview + royal statement); popular interpretations D.
+- **Teaching use**: The event and content-analysis parts may be taught normally; the "convicting by expression" part serves only as a negative example.
+- **Subject restriction**: This case has no criminal conviction; when teaching, discuss only the interview and dissemination level, without presupposing the truth or falsity of the accusations and without drawing a truthfulness conclusion about the person concerned.
+- **Verification date / Status**: 2026-12-08 / The civil part has been settled and there is no conviction in the criminal part; status stable.
+
+---
+
+---
+# Fictional Teaching Cases (the TV series *Lie to Me*)
+
+> **Everything in this section is fictional, from the show's plot, and is kept strictly separate from the real cases above.** Its purpose is to use the series to act out the concepts, and then use Ekman's own episode-by-episode blog to dismantle the dramatic exaggerations one by one. When teaching, you must first state that "this is a TV series," and must not use plot points from the show as a basis for any real-world judgment.
 >
-> 背景核对（均有出处）：该剧 2009–2011 年于 Fox 播出共 48 集，主角 Cal Lightman 的原型为艾克曼本人，艾克曼任科学顾问；他坚持的条件之一是每集播出后在官网发表博客《The Truth About Lie to Me – Separating the Facts from the Fiction》逐集点评（现存于 Paul Ekman Group 的 lietome.com）。他在回顾中亲述：剧本里有些他指出无科学依据的内容被制片方以「对剧情太有帮助」为由保留，博客就是为此而设的纠偏机制；他开博时即警告——约 50 分钟一集里，问题必须比现实中解决得更快、更确定（https://lietome.com/the-truth-about-lie-to-me/amp/ ）。
+> Background check (all sourced): The series aired on Fox from 2009 to 2011, for a total of 48 episodes. Its protagonist, Cal Lightman, was modeled on Ekman himself, and Ekman served as scientific advisor; one of the conditions he insisted on was that after each episode aired, he would publish a blog post on the official website, "The Truth About Lie to Me – Separating the Facts from the Fiction," commenting on that episode (now hosted on the Paul Ekman Group's lietome.com). In his retrospective he recounts in his own words: some things in the scripts that he pointed out had no scientific basis were kept by the producers on the grounds that they were "too helpful for the plot," and the blog was the corrective mechanism set up for exactly that; when he started the blog he warned that in an episode of about 50 minutes, problems have to be solved faster, and more definitively, than in real life (https://lietome.com/the-truth-about-lie-to-me/amp/).
 >
-> 标注规则（与 SKILL.md 的 PEG 全局规则一致）：博客中艾克曼本人学派主张按 C 级口径引用；涉及其机构训练产品效能的表述另加利益冲突注。
+> Labeling rule (consistent with the PEG global rule in SKILL.md): claims in the blog that belong to Ekman's own school of thought are cited at Grade C; statements concerning the efficacy of his organization's training products carry an additional conflict-of-interest note.
 
-## F1 · 第一季第 1 集《Pilot》：泄漏、象征性失误，与「基线差」才是关键的那一课
+## F1 · Season 1, Episode 1, "Pilot": leakage, emblematic slips, and the lesson that the "baseline difference" is what matters
 
-- **剧中呈现**：Lightman 从囚犯一闪而过的愉悦微表情推出 FBI 搜错了教堂，又从对方单侧耸肩的碎片动作确认方向；另一线中，他判定少年在关键问题上说谎。
-- **真实科学依据（艾克曼博客口径）**：博客专文（https://lietome.com/season-1/episode-01/ ）确认本集演示了两个真实概念——情绪泄漏（微表情是不自主的、流露者本人通常无意识）与象征性失误（emblematic slip：文化内含义明确的手势以碎片形式在「展示位」之外漏出，如半个耸肩）。对少年一案，艾克曼特意点出 Lightman 判断的真正依据**不是**「他移开了视线」——移开视线只说明在认真思考、措辞谨慎，少年在其他问题上并不回避视线，**是同一人前后反应的差异**支撑了判断；他同时重申「断开眼神接触证明说谎」是神话。
-- **夸大点**：靠一个微表情就在分钟级定位炸弹藏匿点——现实中泄漏至多提示「此处有被压制的情绪，值得追问」，不可能直接输出事实答案；剧集把「线索」演成了「结论」。
-- **可教的点**：泄漏与象征性失误的概念本体；基线内比较（同一个人、不同问题之间的差异）远比跨人套模板重要；眼神接触神话的当场辟谣。
-- **用作教学时的注意事项**：博客里艾克曼对微表情的表述是他本人的学派主张（C 级口径），讲授时须与第 3 级的实证边界（微表情罕见、不能区分诚实与否，Porter & ten Brinke 2008）并置，不许只讲博客一边。
-- **对象限制**：虚构案例，仅用于概念教学；不得引用剧中情节支持任何现实判断。
-- **核查日期 / 状态**：2026-12-08 / 剧集与博客均为存量材料，状态稳定。
+- **What the show presents**: From a prisoner's fleeting micro-expression of pleasure, Lightman deduces that the FBI searched the wrong church, and then confirms the direction from the fragmentary movement of a one-sided shrug; in the other storyline, he determines that a teenager is lying on a key question.
+- **The real scientific basis (in the terms of Ekman's blog)**: The blog post (https://lietome.com/season-1/episode-01/) confirms that this episode demonstrates two real concepts — emotional leakage (micro-expressions are involuntary, and the person showing them is usually unaware of them) and the emblematic slip (a gesture whose meaning is clear within a culture leaks out in fragmentary form outside its "display position," such as half a shrug). For the teenager's case, Ekman specifically points out that the real basis for Lightman's judgment was **not** "he looked away" — looking away only indicates that someone is thinking hard and choosing words carefully; the teenager did not avert his gaze on other questions, and **it is the difference between the same person's reactions at different points** that supports the judgment; at the same time he reiterates that "breaking eye contact proves lying" is a myth.
+- **The exaggeration**: Pinpointing where a bomb is hidden within minutes on the strength of one micro-expression — in reality, leakage at most suggests "there is a suppressed emotion here, worth asking about"; it cannot directly output a factual answer. The series acts out a "clue" as a "conclusion."
+- **What can be taught**: The concepts of leakage and the emblematic slip themselves; within-baseline comparison (the differences between different questions put to the same person) matters far more than applying a template across people; debunking the eye-contact myth on the spot.
+- **Cautions when using this in teaching**: What Ekman says about micro-expressions in the blog is his own school's claim (Grade C terms); when teaching, it must be set alongside the empirical boundaries at Level 3 (micro-expressions are rare and cannot distinguish honesty from dishonesty, Porter & ten Brinke 2008). Teaching only the blog's side is not allowed.
+- **Subject restriction**: Fictional case, for teaching concepts only; plot points from the show must not be cited in support of any real-world judgment.
+- **Verification date / status**: 2026-12-08 / The series and the blog are both existing, archived material; status stable.
 
-## F2 · 第一季第 2 集《Moral Waiver》：「缺席的情绪」与受害者举止审查的危险
+## F2 · Season 1, Episode 2, "Moral Waiver": the "absent emotion" and the danger of scrutinizing a victim's demeanor
 
-- **剧中呈现**：团队因一名报案女兵「没有表现出强奸受害者典型的厌恶情绪」而怀疑其陈述；另一线涉及被指受贿的运动员与「天生的识谎者（naturals）」Torres 的引入。
-- **真实科学依据（艾克曼博客口径）**：博客（https://lietome.com/season-1/episode-02/ ）确实主张「情绪的缺席与出现同样重要」，并以本集为例；同时提到两个可取的点——无辜者被怀疑时常会愤怒（奥赛罗错误的引子）、讯问宜双人分工（一人提问、一人专职观察）。博客还称已发现「五十多位 naturals」、且 TSA 人员受过 Paul Ekman Group 的训练——这两句是**其本人机构的商业性自述，无独立验证**，只能按 C 级看待，并按 PEG 全局规则加注：来源方售卖相关训练产品。
-- **夸大点**：把「没有表现出预期情绪」用作怀疑受害者的理由，是本集最危险的演示：创伤反应个体差异极大，「不符合受害者脚本」在现实中正是冤错的来源（对照真实案例 C16、C17）。剧集让这一推断显得专业而可靠。
-- **可教的点**：正反两面都要讲——「缺席信息也值得注意」作为观察纪律可以成立，但一旦对象是受害者/报案人，举止审查的伦理与证据门槛必须陡然升高；naturals 概念用来讲「天赋叙事为什么诱人、证据为什么跟不上」。
-- **用作教学时的注意事项**：本案只许用作**反面讨论素材**：先让学员说出剧中推断的问题，再给 C16/C17 两个真实案例对照。禁止把「情绪缺席」列为可操作的怀疑工具教给学员。
-- **对象限制**：**本卡方法（以情绪缺席推怀疑）严禁用于受害者/报案人举止审查**；本卡只作反面讨论素材。
-- **核查日期 / 状态**：2026-12-08 / 剧集与博客均为存量材料，状态稳定。
+- **What the show presents**: The team suspects a female soldier who reported a rape because she "did not display the disgust typical of a rape victim"; the other storyline involves an athlete accused of taking bribes and the introduction of Torres, a "natural" lie detector.
+- **The real scientific basis (in the terms of Ekman's blog)**: The blog (https://lietome.com/season-1/episode-02/) does indeed claim that "the absence of emotion is as important as its presence," using this episode as the example; it also mentions two points worth taking — innocent people often become angry when suspected (a lead-in to the Othello error), and interrogation is better done by two people dividing the labor (one asks the questions, one observes full-time). The blog also claims that "more than fifty naturals" have been found, and that TSA personnel have received training from the Paul Ekman Group — these two sentences are **commercial self-descriptions by his own organization, with no independent verification**; they can only be treated as Grade C, and, per the PEG global rule, must be annotated: the source sells related training products.
+- **The exaggeration**: Using "not displaying the expected emotion" as grounds for suspecting a victim is the most dangerous demonstration in this episode: trauma responses vary enormously between individuals, and "not fitting the victim script" is in reality precisely a source of wrongful convictions and miscarriages (compare real cases C16 and C17). The series makes this inference look professional and reliable.
+- **What can be taught**: Both sides must be taught — "absent information is also worth noticing" can stand as a discipline of observation, but once the subject is a victim / complainant, the ethical and evidential bar for scrutinizing demeanor must rise steeply; the naturals concept is used to teach "why talent narratives are seductive, and why the evidence cannot keep up."
+- **Cautions when using this in teaching**: This case may be used only as **material for negative discussion**: first have students identify the problem with the inference in the show, then give them the two real cases, C16/C17, for comparison. Listing "absent emotion" as an operable tool of suspicion and teaching it to students is prohibited.
+- **Subject restriction**: **The method in this card (inferring suspicion from absent emotion) is strictly prohibited for scrutinizing the demeanor of victims / complainants**; this card is for negative discussion material only.
+- **Verification date / status**: 2026-12-08 / The series and the blog are both existing, archived material; status stable.
 
-## F3 · 第一季第 7 集《The Best Policy》：全剧最值得教的一集——热点不是匹诺曹的鼻子
+## F3 · Season 1, Episode 7, "The Best Policy": the episode most worth teaching in the whole series — a hot spot is not Pinocchio's nose
 
-- **剧中呈现**：Lightman 用「罪责知识测试」式的提问观察谁对只有作案者知道的细节有反应；团队成员以限定性措辞、咬唇等表现被逐一讨论；Lightman 承认自己会被「天生表演者」骗过，也会因友谊而判断失准。
-- **真实科学依据（艾克曼博客口径）**：博客（https://lietome.com/season-1/episode-07/ ）逐条给了相当克制的口径——限定性语句说明「有更多东西没说出来」，但明确说这**不是匹诺曹的鼻子、不是说谎的确证**；咬唇提示压力上升，可能源于怕被抓、也可能源于怕不被相信（奥赛罗错误的原话场景），它只是一个标记「需要弄清原因」的热点（hot spot）；「天生表演者」指测遍可测行为仍无法分类的少数人；亲近关系会让人对欺骗信号失明，因为我们不想知道会毁掉关系的真相。
-- **夸大点**：罪责知识测试在剧中近乎一问定案；现实中该技术要求细节未被媒体泄露（博客自己也指出报纸常把细节登完导致技术失效），且反应强度不等于罪责。
-- **可教的点**：这一集几乎可以当第 4 级的教材：热点≠结论、怕被抓 vs 怕不被信的双向解释、关系盲区、表演者上限。博客口径与本课立场罕见地高度一致。
-- **用作教学时的注意事项**：引用博客时注明这是艾克曼的自我修正口径（他在商业场合的表述比这硬得多，见 voice.md 的「四张脸」）；罪责知识测试只许讲原理，不许教用户拿去试探身边人。
-- **对象限制**：虚构案例，仅用于概念教学；其中技术（罪责知识测试）只讲原理，禁止学员对身边人实操。
-- **核查日期 / 状态**：2026-12-08 / 剧集与博客均为存量材料，状态稳定。
+- **What the show presents**: Lightman uses "guilty knowledge test"-style questioning to observe who reacts to details only the perpetrator would know; team members are discussed one by one for displays such as qualified wording and lip-biting; Lightman admits that he can be fooled by "natural performers," and that friendship can also throw his judgment off.
+- **The real scientific basis (in the terms of Ekman's blog)**: The blog (https://lietome.com/season-1/episode-07/) gives a rather restrained account, point by point — qualified statements indicate that "there is more that has not been said," but it states explicitly that this is **not Pinocchio's nose, and not proof of lying**; lip-biting indicates rising pressure, which may come from fear of being caught or equally from fear of not being believed (the original scene of the Othello error), and it is only a hot spot marking "the reason needs to be found out"; "natural performers" refers to the small number of people who still cannot be classified after every measurable behavior has been tested; close relationships make people blind to signals of deception, because we do not want to know a truth that would destroy the relationship.
+- **The exaggeration**: In the show, the guilty knowledge test comes close to settling the case with a single question; in reality, this technique requires that the details have not been leaked by the media (the blog itself points out that newspapers often print all the details, rendering the technique useless), and the strength of a reaction is not the same as guilt.
+- **What can be taught**: This episode can almost serve as the textbook for Level 4: hot spot ≠ conclusion, the two-way interpretation of fear of being caught vs. fear of not being believed, relational blind spots, and the ceiling set by performers. The blog's position and this course's position are, unusually, in a high degree of agreement.
+- **Cautions when using this in teaching**: When citing the blog, note that this is Ekman's self-correcting position (his statements in commercial settings are much harder-edged than this; see "the four faces" in voice.md); the guilty knowledge test may be taught in principle only — teaching users to use it to probe people around them is not allowed.
+- **Subject restriction**: Fictional case, for teaching concepts only; the technique in it (the guilty knowledge test) is to be taught in principle only, and students are prohibited from putting it into practice on people around them.
+- **Verification date / status**: 2026-12-08 / The series and the blog are both existing, archived material; status stable.
 
-## F4 · 第一季第 12 集《Blinded》：当对手故意不给你基线
+## F4 · Season 1, Episode 12, "Blinded": when your opponent deliberately gives you no baseline
 
-- **剧中呈现**：入狱的连环案操纵者 Jenkins 对一切问题都说谎，让团队无法建立他的真实基线；团队转而从狱警的鼻翼扇动、低头移开视线等表现上寻找突破。
-- **真实科学依据（艾克曼博客口径）**：博客（https://lietome.com/season-1/episode-12/ ）确认核心设定成立——基线（此人说真话时是什么样）是判断变化的参照，Jenkins 的策略正是系统性摧毁基线；同时艾克曼对本集的表演细节罕见地挑了刺：鼻翼扇动可以是恐惧、也可以是愤怒或悲伤，要靠面部表情区分，而饰演狱警的演员当时「没有表现出任何我能看出的情绪」——即剧中这条线索连表演层面都没立住；低头移开视线同理（羞耻或厌恶皆可）。
-- **夸大点**：剧中团队在无基线情况下仍能推进判断，靠的是编剧安排；现实中基线被摧毁的正确结论是「本方法在此不适用」，而不是换个信号硬读。
-- **可教的点**：基线方法的失效条件与退出机制（与本课「边界三格」呼应）；单一生理表现的多义性；连艾克曼本人都会对着剧集说「这条不成立」——示范了什么叫逐条核对而非整剧背书。
-- **用作教学时的注意事项**：博客对「病理性说谎者是否存在」表示怀疑（他认为 Jenkins 更像反社会人格而非强迫性说谎），讲授时不要把剧中标签当诊断概念教。
-- **对象限制**：虚构案例，仅用于概念教学；不得把剧中人物标签当诊断概念使用。
-- **核查日期 / 状态**：2026-12-08 / 剧集与博客均为存量材料，状态稳定。
+- **What the show presents**: Jenkins, the imprisoned manipulator behind a series of cases, lies in answer to every question, leaving the team unable to establish his truthful baseline; the team turns instead to looking for a breakthrough in a prison guard's nostril flaring, head-lowering and gaze aversion, and the like.
+- **The real scientific basis (in the terms of Ekman's blog)**: The blog (https://lietome.com/season-1/episode-12/) confirms that the core premise holds — the baseline (what this person is like when telling the truth) is the reference against which change is judged, and Jenkins's strategy is precisely to systematically destroy the baseline; at the same time, Ekman unusually picks fault with this episode's performance details: nostril flaring can indicate fear, but also anger or sadness, and has to be distinguished by facial expression, while the actor playing the prison guard at that moment "did not display any discernible emotion" — that is, this clue in the show does not even hold up at the level of performance; lowering the head and averting the gaze is the same (it can be either shame or disgust).
+- **The exaggeration**: In the show, the team can still push its judgment forward with no baseline, thanks to the screenwriters' arrangements; in reality, when the baseline has been destroyed, the correct conclusion is "this method does not apply here," not switching to another signal and forcing a reading.
+- **What can be taught**: The failure conditions of the baseline method and its exit mechanism (echoing this course's "three boundary boxes"); the ambiguity of a single physiological display; even Ekman himself will say of the series "this one doesn't hold up" — demonstrating what it means to check item by item rather than endorse the whole series.
+- **Cautions when using this in teaching**: The blog expresses doubt about "whether pathological liars exist" (he thinks Jenkins is more like an antisocial personality than a compulsive liar); when teaching, do not teach the label from the show as a diagnostic concept.
+- **Subject restriction**: Fictional case, for teaching concepts only; labels for characters in the show must not be used as diagnostic concepts.
+- **Verification date / status**: 2026-12-08 / The series and the blog are both existing, archived material; status stable.
 
-## 附 · 说法核查：「这部剧让微表情大众化、也让公众高估了识谎能力」有没有权威出处？
+## Appendix · Checking a claim: does "this series popularized micro-expressions, and also made the public overestimate its lie-detection ability" have an authoritative source?
 
-**有，且有两类独立出处，可以收录：**
+**Yes, and there are two independent kinds of source, so it can be included:**
 
-1. **艾克曼本人的担忧（当事人自述）**：他在 lietome.com 的回顾中亲述，自己担心看剧的观众日后坐上陪审席时，会误以为自己能判断刑事嫌疑人是否说谎，并称这是「把抓谎推到美国公众面前所付出的代价」；2009 年《华盛顿邮报》采访中他说得更直白：「我们不希望陪审员因为看了《别对我撒谎》，就以为自己能判断证人席上的人是否在说谎」，并称其测试的约 15,000 人中真正擅长识谎者不到 1%（转述见 ABA Journal；《卫报》2009 年长篇报道亦载其担心「CSI 效应」式的虚假期待）。美国心理学会《Monitor》2009 年的报道还记录了一个具体例子：剧中暗示「揉鼻子 = 说谎」的情节正是他写博客公开纠偏的对象。
-2. **实验测量（同行评议）**：Levine, Serota & Shulman (2010, *Communication Research*, 37(6), 847–856)：108 名被试分别观看一集《别对我撒谎》、另一部剧情片或不看，随后判断真诚与欺骗访谈——看剧组**区分真话与谎话的能力没有提高、反而下降**（准确率 59.5%，低于对照组 65.2%），且更倾向于把诚实者误判为在说谎，即该剧削弱了 truth bias、增加了普遍怀疑。
+1. **Ekman's own concern (first-person account)**: In his retrospective on lietome.com, he recounts in his own words that he worried viewers of the show might one day sit on a jury and mistakenly believe they could judge whether a criminal suspect was lying, calling this "the price of putting lie-catching in front of the American public"; in a 2009 interview with *The Washington Post* he put it more bluntly: "We don't want jurors, because they've watched *Lie to Me*, to think they can tell whether the person on the witness stand is lying," and said that of the roughly 15,000 people he had tested, fewer than 1% were truly good at detecting lies (as reported by the ABA Journal; *The Guardian*'s 2009 long-form report also recorded his worry about "CSI effect"-style false expectations). The American Psychological Association's *Monitor* reported in 2009 on a concrete example: the plot point in the show implying "rubbing the nose = lying" was exactly what he publicly corrected in his blog.
+2. **Experimental measurement (peer-reviewed)**: Levine, Serota & Shulman (2010, *Communication Research*, 37(6), 847–856): 108 participants watched either an episode of *Lie to Me*, another drama, or nothing, and then judged honest and deceptive interviews — the group that watched the show **did not improve in distinguishing truth from lies; it got worse** (accuracy 59.5%, below the control group's 65.2%), and was more inclined to misjudge honest people as lying; that is, the series weakened the truth bias and increased general suspicion.
 
-**结论**：该说法的前半句（大众化）由艾克曼本人的回顾与当时的媒体报道支撑；后半句（高估/误判倾向）有实验数据支撑，但须注意 Levine 研究测到的是「更怀疑、更易误报」，不是直接测量「自评能力膨胀」——讲授时按原文口径表述为「看剧让人更爱怀疑人、却没有更会识谎」，不要改写成「看剧让人自以为是」。
-
----
-
-# 教学构造案例（非真实事件）
-
-> 本节两张卡是为教学构造的大学生日常场景，**不是真实事件**，标题与正文均已标注。用途是把前面各级的方法放进学员自己的生活场景里练；讲授时必须先声明其构造属性，禁止当作真实案例引用。
-
-## C24 · 教学构造案例 · 宿舍冷战：微信里的「没事」两个字
-
-- **处境（构造）**：大一宿舍，室友 A 最近一周明显疏远：微信回复从秒回变成隔几小时、只回「嗯」「没事」，有一次打了一长段又撤回。学员想知道：A 是不是在生我的气、是不是在撒谎说「没事」。
-- **可观察的事实（只到这一层）**：回复间隔变长、单字回复增多、出现一次撤回。这些是**文字通道的行为变化**，没有面部、声音、身体任何一路信号可参照。
-- **读法与成色**：按 SKILL.md 附录课「文字沟通中的状态判断」的纪律——文字场景信号最稀薄、误读率最高：回复速度与标点习惯受课程、兼职、手机状态、情绪、打字习惯共同决定，**没有任何一条文字「信号」有实证支持可推断欺骗或具体情绪**。基线比较在这里至多支持一个结论：「他的沟通状态和之前不一样，值得问一句」，不支持任何原因判断。撤回同理：可能是改主意、打错字、觉得语气不合适，与「差点说漏真话」无已知关联。
-- **正确动作（教学演示）**：①先写观察者日志一行：我自己的状态与先入之见（我是不是因为怕被讨厌而在过度解读）；②把猜测换成可核查的直接提问：「这周看你挺累的，是课程太满还是我有什么地方让你不舒服？」给对方留可回答的具体入口；③重要话题从文字切换到语音或当面——通道越窄，越不该在里面做判断。
-- **教学用法**：附录课（文字沟通）与第 0 级观察者日志的配套练习卡；练习产出是「一句可直接问出口的话」，不是一份人物分析。
-- **对象限制**：构造人物，无真人对应；可分析自己室友的聊天记录，但文字信号禁用清单照旧，结论至多「沟通状态变化、值得问一句」并附免责协议；本卡优先教停止过度分析、开始提问。
-- **出处**：本课教学构造（2026-12-08 为附录课配套编写），无外部出处，不对应任何真实事件 · 可信度：不适用（虚构教学素材）。
-- **核查日期 / 状态**：2026-12-08 构造 / 教学虚构，无事实核查对象。
-
-## C25 · 教学构造案例 · 小组作业「搭便车」争议：他到底是真忙还是装忙
-
-- **处境（构造）**：课程小组作业五人，成员 B 两次错过分工节点，解释是「社团活动和家里的事撞一起了」。组内有人想在下次开会时「观察他的微表情，看他是不是在撒谎」。
-- **可观察的事实（只到这一层）**：两次未按时交付（可核查的行为记录）；解释给出了两个原因，但未给任何可核查细节（哪项社团活动、什么时间）。
-- **读法与成色**：按第 4、5 级纪律拆解——开会盯脸是全课证据最弱的路线（识谎基率约 54%，A 级，Bond & DePaulo 2006）；本场景真正可用的信息全在**内容与记录**层：交付记录是硬事实，解释的可核查细节量才是可追问的变量（VA 思路，A 级，d≈0.49：真话者通常敢给更多可核查细节）。同时过奥赛罗自检：B 若是真忙又怕被误会，紧张、回避眼神接触的样子会和「心虚」一模一样。另外先写观察者日志：小组其他成员的愤怒（觉得自己多干了活）本身就会污染判断——偏向决定实际成绩（模型 4）。
-- **正确动作（教学演示）**：①把争议从「他是不是撒谎」改写成「分工与交付如何可核查」：共享文档留痕、节点提前量、延期提前报备规则；②提问只问可核查项：「社团活动是哪天几点？我们把你的节点往后错开看看」——给真实困难留台阶，也让编造无处落脚；③结论上限：只下「交付记录不达标，需要调整分工机制」，不下「他在装忙」的动机结论。
-- **教学用法**：第 5 级（提问技术）在日常场景的迁移练习 + 第 6 级结业流程的小型复盘素材。
-- **对象限制**：构造人物，无真人对应；在真实小组里优先用它完善分工机制；如作个案核查，须满足证据与核查结构，结论封顶「值得追问」并附免责协议，不裁定某人撒谎。
-- **出处**：本课教学构造（2026-12-08 为第 5、6 级迁移练习编写），无外部出处，不对应任何真实事件 · 可信度：不适用（虚构教学素材）。
-- **核查日期 / 状态**：2026-12-08 构造 / 教学虚构，无事实核查对象。
+**Conclusion**: The first half of the claim (popularization) is supported by Ekman's own retrospective and media reporting from the time; the second half (overestimation / tendency to misjudge) has experimental data behind it, but note that what Levine's study measured was "more suspicion, more false alarms," not a direct measure of "inflated self-assessed ability" — when teaching, state it in the original terms: "watching the show makes people more inclined to suspect others, without making them any better at detecting lies"; do not rewrite it as "watching the show makes people think highly of themselves."
 
 ---
 
-## 第二批案例（2026-12-10 补入）
+# Constructed Teaching Cases (not real events)
 
-> 本批 26 张（C26–C51）：日常 17 / 刑事 9，精 19 / 不精（降级收录）7。来源为法院、官方机构与权威媒体的原始报道，并经逐卡核查。讲述时当事人一律用代称，卡内对象限制照旧执行。
+> The two cards in this section are everyday university-student scenarios constructed for teaching; they are **not real events**, and both their titles and body text are labeled as such. Their purpose is to put the methods from the preceding levels into students' own life situations for practice; when teaching, you must first state their constructed nature, and citing them as real cases is prohibited.
 
-## C26 · 费城星巴克逮捕事件（2018）：「等人」被读成「闹事」（原 X01，收录）
+## C24 · Constructed teaching case · Dormitory cold war: the two characters "I'm fine" on WeChat
 
-- **一句话梗概**：两名顾客在星巴克安静坐着等合伙人、未点单，被店经理读作侵入与威胁并报警逮捕；事件以星巴克公开道歉、和解与全美停业培训收场。
-- **事实链与出处**：
-  - 2018-04-12，Rashon Nelson 与 Donte Robinson 在费城一家星巴克等第三位合伙人，未点单、曾要求使用洗手间被拒；店经理报警称两人拒绝离开，警方到场以涉嫌非法侵入逮捕两人，关押约 8 小时后未起诉释放（逮捕视频疯传）。
-  - 星巴克 CEO 公开道歉并亲赴费城面谈；2018-05-02 双方和解：市政府象征性赔偿每人 1 美元并出资 20 万美元设立青年创业项目，星巴克另行和解（金额未公开＋亚利桑那州立大学在线学位资助）；2018-05-29 星巴克关闭全美 8,000 余家自营门店半天，对约 17.5 万名员工做种族偏见培训（星巴克官方和解新闻稿，2018-05-02；费城市政府发言人对 FactCheck.org 的确认；CPR 报道）。
-- **流行说法 vs 核实结果**：容易讲偏的版本是「店员读错了某个微表情」。核实结果：官方与和解文件定性的是种族偏见与处置失当，不是「读错某个信号」；两名顾客「安静坐着等人、不消费」这一日常行为被读作侵入与威胁，是事件的起点，后续全部纠偏动作针对的正是这种第一印象式判断。讲授时不得改写成信号问题。
-- **可教的点**：先问「这个判断里有多少是对方的行为、多少是我带来的预期」——观察者的预期与偏见是判断的一部分，不是中立背景。
-- **证据等级**：B（官方和解文件与市政府确认 + 权威媒体报道）。
-- **教学用法**：第 0/1 级——偏见校准的生活版原型案例。
-- **对象限制**：讲的是观察者的偏见校准，不得反向用于审查现实顾客/路人的举止。
-- **核查日期 / 状态**：2026-12-10 / 已和解结案，状态稳定。
+- **Situation (constructed)**: A first-year dormitory. Roommate A has been noticeably distant over the past week: WeChat replies have gone from instant to hours later, consisting only of "mm" and "I'm fine," and once A typed a long message and then recalled it. The student wants to know: is A angry with me, and is A lying when saying "I'm fine"?
+- **Observable facts (only up to this layer)**: Reply intervals have lengthened, single-character replies have increased, and there has been one recall. These are **changes in behavior in the text channel**; there is no signal from the face, voice, or body to refer to.
+- **Reading and its quality**: Per the discipline of the appendix lesson in SKILL.md, "judging states in text communication" — in text scenarios signals are thinnest and the misreading rate highest: reply speed and punctuation habits are jointly determined by classes, part-time work, phone state, mood, and typing habits, and **no text "signal" has empirical support for inferring deception or a specific emotion**. Baseline comparison here supports at most one conclusion: "his communication state is different from before, and it's worth asking," and supports no judgment about the cause. The recall is the same: it may be a change of mind, a typo, or a feeling that the tone was not right, and it has no known association with "nearly letting the truth slip."
+- **The right move (teaching demonstration)**: ① First write one line in the observer's log: my own state and preconceptions (am I over-interpreting because I am afraid of being disliked?); ② turn the guess into a direct, checkable question: "You've seemed pretty worn out this week — is it that your course load is too full, or is there something I've done that's made you uncomfortable?" — giving the other person a concrete entry point they can answer; ③ for important topics, switch from text to voice or face-to-face — the narrower the channel, the less judgment should be made inside it.
+- **Teaching use**: A companion practice card for the appendix lesson (text communication) and the Level 0 observer's log; the output of the exercise is "one sentence you can actually ask out loud," not an analysis of a person.
+- **Subject restriction**: Constructed person, with no real counterpart; you may analyze your own roommate's chat history, but the banned list for text signals still applies, the conclusion goes at most as far as "communication state has changed, worth asking," with the disclaimer attached; this card teaches, first and foremost, stopping over-analysis and starting to ask.
+- **Source**: Constructed for teaching in this course (written on 2026-12-08 as a companion to the appendix lesson); no external source, corresponding to no real event · Credibility: not applicable (fictional teaching material).
+- **Verification date / status**: 2026-12-08, constructed / teaching fiction; no facts to verify.
 
-## C27 · 英国银行柜台防骗协议 Banking Protocol（2016– ）：柜员读「不对劲」真的拦下了钱（原 X02，收录）
+## C25 · Constructed teaching case · The group-assignment "free-rider" dispute: is he really busy, or pretending to be busy?
 
-- **一句话梗概**：英国银行柜员受训识别「客户正被诈骗」的行为模式，一旦怀疑不下结论、只启动协议请警方到场核实；自推出至 2025 年累计阻止被骗金额逾 4 亿英镑。
-- **事实链与出处**：
-  - 2016-10 由 UK Finance、各地警方与 National Trading Standards 推出：柜员识别神色慌张、被人电话遥控指挥、急于提取大额现金、说辞是被教好的版本等征兆，怀疑即启动协议、请警方到网点介入；2018-03 起覆盖全英 45 个警区。
-  - UK Finance 口径：自推出至 2025 年累计阻止被骗金额逾 4 亿英镑（其 CEO 在 2025 年经济犯罪大会演讲中陈述）；2018 年单年阻止 3,800 万英镑、4,240 次启动、平均每位受助客户年龄 71 岁（UK Finance 官方演讲与历年新闻稿；苏格兰警方官方稿）。
-- **流行说法 vs 核实结果**：流行说法容易讲成「柜员靠微表情识破骗局」。核实结果：柜员读的不是微表情，是**行为模式与情境的组合**（金额、急迫感、电话遥控、说辞模板），且读完只触发一个核查动作（报警到场核实），不做真伪定案。这是「观察→标记→核查」流程被制度化的正面样本，与 C10（SPOT）恰成对照：同样是制度化，一个触发核查、一个直接筛人。
-- **可教的点**：读行为在真实世界里真正救人的形态——组合模式＋触发核查，而非单信号定案；观察的产物应该是下一个核查动作，不是结论。
-- **证据等级**：B（行业组织官方统计，属机构自报口径，讲授时注明数据来源方）。
-- **教学用法**：第 6 级（整合实战与伦理）正面原型案例。
-- **对象限制**：柜员的观察只许触发核查，不得教成「柜员/店员可以凭举止拒绝正常客户办业务」。
-- **核查日期 / 状态**：2026-12-10 / 机制持续运行中，统计数字以官方后续发布为准。
-
-## C28 · 中央公园观鸟冲突（2020）：电话里升高的「受威胁」语调 vs 镜头里的平静现场（原 X03，收录）
-
-- **一句话梗概**：女子在 911 电话中以明显升高的惊慌语调宣称被威胁，但全程手机录像里无人身威胁动作；虚假报警罪起诉后，她完成修复性司法教育课程，检方撤诉。
-- **事实链与出处**：
-  - 2020-05-25，观鸟者 Christian Cooper 请 Amy Cooper 按规定给狗拴绳，对方拒绝并当面宣称要报警称「一名非裔男子在威胁我」，随后在 911 电话中以明显升高的惊慌语调重复这一说法；全程被对方手机录像，画面中无人身威胁动作。
-  - 次日其雇主 Franklin Templeton 将她解雇；曼哈顿检方以虚假报警罪起诉，2021-02 她完成修复性司法教育课程后撤诉；她诉雇主不当解雇后被联邦法院驳回（2022，上诉 2023 再驳）（曼哈顿地区检察官办公室起诉与撤诉声明，经 NPR 转述；联邦法院驳回其雇佣诉讼的报道）。
-- **流行说法 vs 核实结果**：本案的教学价值不在「谁读谁」，而在同一事件有两份并行记录：电话音频里的情绪强度与现场视频里的实际行为。情绪的**表达强度**可以被策略性放大，它不是威胁程度的度量衡；录像（可核查记录）最终压过了语调（不可核查的印象）。「表演性」属基于双份记录的合理诠释，讲授时须标为诠释层。
-- **可教的点**：情绪读的是表达，不是事实；能留下可核查记录时，记录优先于印象。
-- **证据等级**：A（检方文件与法院裁定，事件链完整）。
-- **教学用法**：第 4 级（情绪≠谎言）——情绪强度≠事实强度。
-- **对象限制**：只许讨论「情绪强度≠事实」的方法论；不得引导学员对任何现实报警电话做真伪裁定。
-- **核查日期 / 状态**：2026-12-10 / 刑事已撤诉、雇佣诉讼已驳回，状态稳定。
-
-## C29 · 瑞典握手面试案（2016–2018）：一个问候动作被读成「不合群」，法院说不是（原 X04，收录）
-
-- **一句话梗概**：求职者以手按胸口代替握手并解释宗教原因，面试当场被终止；瑞典劳动法院以 3:2 裁定构成间接歧视，判赔 40,000 克朗。
-- **事实链与出处**：
-  - 2016-05，Farah Alhajeh 在乌普萨拉应聘 Semantix 公司口译员，面试中被介绍给男性管理者时，她以手按胸口代替握手并解释宗教原因（对异性一律如此，对男女一致）；面试当场被终止。
-  - 瑞典平等监察专员代其起诉，劳动法院 2018-08 以 3:2 裁定构成间接歧视，判赔 40,000 克朗：公司可以要求员工平等对待男女，但不能把「平等」强制规定为只能用握手实现；法院同时指出，了解其宗教理由后，没有理由把按胸问候理解为贬低或拒绝（瑞典劳动法院裁定，经平等监察专员声明与多家媒体转述，含法院引文；NPR/美联社系报道）。
-- **流行说法 vs 核实结果**：接收方的直觉读法是「不握手＝拒绝/不合作」。核实结果：一个文化内含义明确的问候动作，被按接收方本文化脚本误读，并直接变成了录用判断；法院的裁定等于从制度层面确认——动作的意义在发送方的文化系统里，不在接收方的第一反应里。
-- **可教的点**：先查这个动作在对方系统里是什么意思，再轮到我的解读——文化校准不是礼貌，是判断准确性的前提。
-- **证据等级**：A（劳动法院裁定）。
-- **教学用法**：第 0 级（文化校准）的日常版硬案例。
-- **对象限制**：本卡讲跨文化动作解读，不延伸到对任何求职者/面试官的个人判断教学。
-- **核查日期 / 状态**：2026-12-10 / 裁定已生效，状态稳定。
-
-## C30 · Kaepernick 跪国歌（2016）：一个手势的意义是谈出来的，不是读出来的（原 X05，收录）
-
-- **一句话梗概**：球员坐着抗议被广泛读作「不尊重军人」；退役军人 Boyer 与他面谈数小时后达成折中——改坐为单膝跪地，因为跪姿在军人语境里恰是致敬姿态。
-- **事实链与出处**：
-  - 2016-08，NFL 球员 Colin Kaepernick 在奏国歌时坐着抗议警察暴力，引发巨大争议、被广泛读作「不尊重军人」。
-  - 退役绿色贝雷帽队员 Nate Boyer 先是愤怒，随后在《Army Times》发表公开信，听完 Kaepernick 18 分钟完整采访后改变态度；两人 2016-09-01 在球队酒店面谈数小时，达成折中：改坐为单膝跪地——Boyer 的理由是跪姿在军人语境里恰是致敬姿态（为阵亡同袍跪、祈祷跪）。跪姿后被全球运动员沿用，而公共解读至今分裂（Boyer 在《Army Times》的公开信，2016-08-30；两人面谈的 ESPN 报道；Sky Sports 对 Boyer 的专访）。
-- **流行说法 vs 核实结果**：流行读法预设手势有固定含义（坐＝抗议、跪＝臣服或致敬）。核实结果：同一身体姿态在不同解读系统里意义相反；本案最硬的一点是，当事人没有指望公众「读懂」，而是直接对话把意义谈定——象征性动作没有脱离语境的固定含义。
-- **可教的点**：身体动作的「词典义」必须让位于语境与当事人自述；意义不明时，去问、去谈，而不是更用力地读（与词典附录的成色标注互文）。
-- **证据等级**：B（当事人公开信与权威体育媒体原始报道）。
-- **教学用法**：第 2 级（读身体）——手势意义的语境依赖性。
-- **对象限制**：讲授只讨论手势意义的语境依赖性，不站队评价抗议本身的政治立场。
-- **核查日期 / 状态**：2026-12-10 / 历史事件，状态稳定。
-
-## C31 · Ahmed Mohamed 时钟事件（2015）：解释只有一句「这是时钟」，听的人不买账（原 X06，收录）
-
-- **一句话梗概**：14 岁学生把自制时钟带到学校展示，被疑为爆炸装置、戴手铐带走盘问；警方公开表示逮捕原因之一是他「只是反复说这是时钟，没有给出更多解释」。
-- **事实链与出处**：
-  - 2015-09-14，得州欧文市 14 岁学生 Ahmed Mohamed 把拆解重组的数字时钟装进铅笔盒带到学校展示；英语课上时钟蜂鸣，教师认为像炸弹并没收上报，校长与警方将他带走盘问约 1.5 小时，戴手铐送至少年拘留中心、按指纹，后无指控释放，学校仍给予停课 3 天。
-  - 警方发言人公开表示逮捕原因之一是他「只是反复说这是时钟，没有给出更多解释」；警长后确认无证据显示其有制造恐慌的意图。事件引发全球声援（总统邀其访白宫），其家庭后续民事诉讼均被法院驳回（欧文警方记者会与发言人陈述，经 NPR、Dallas Morning News 报道；Education Week 汇总报道；后续诉讼驳回记录）。
-- **流行说法 vs 核实结果**：警方那句「解释不够」本身就是反面教材：把「陈述简单、重复」当作可疑信号，恰是 DePaulo 元分析里站不住的线索（细节量差异小且高度依赖情境）。另有一层与 C26 同构：物件与身份预期如何污染判断。当事人是否受种族/宗教偏见影响，官方否认、家庭主张，至今无定论，讲授时必须两存。
-- **可教的点**：「他解释得太少所以可疑」为什么是坏推理；可核查的做法是查物件、查事实，不是压当事人多说。
-- **证据等级**：B（警方公开陈述与权威媒体报道；偏见动机一环无定论，卡内两存）。
-- **教学用法**：第 1/5 级——言语内容层的误读与核查替代方案。
-- **对象限制**：对象是未成年人个案，讲授只讨论处置流程与判断偏误，不对当年任何当事人的动机下结论。
-- **核查日期 / 状态**：2026-12-10 / 无指控、后续民事诉讼已驳回，状态稳定。
-
-## C32 · 《United Breaks Guitars》（2008–2009）：客服九个月没读懂的愤怒，一首歌三天读懂了（原 X07，收录）
-
-- **一句话梗概**：音乐人的吉他被联航托运损坏，按流程交涉 9 个月被拒赔；他把经历写成歌曲视频发上 YouTube，联航次日即联系致歉赔偿——同一诉求换了表达通道，24 小时内被「读懂」。
-- **事实链与出处**：
-  - 2008-03，加拿大音乐人 Dave Carroll 目睹联航行李员抛掷其吉他盒，价值 3,500 美元的 Taylor 吉他损坏、维修费 1,200 美元；此后 9 个月他按流程反复交涉，联航以错过索赔时限等理由最终拒绝赔偿。
-  - 2009-07-06 他把经历写成歌曲视频发上 YouTube，一天 15 万播放；联航次日即联系致歉，提出赔偿并请求把视频用于内部客服培训，后以其名义向爵士教育机构捐款 3,000 美元。此事后被哈佛商学院写成教学案例（事件经 CBC、ABC News 等报道与哈佛商学院案例研究收录）。
-- **流行说法 vs 核实结果**：流行说法：「视频让联航股价跌 10%、蒸发 1.8 亿美元。」核实结果：经股价记录核对站不住（同期股价四周后反而高出 81%），这条疯传数字是 D 级说法，讲授时必须当场拆掉——这是本课「给数字要给出处口径」的日常版练习。事件本身的核实结论是组织层面的情绪失读：个体客服流程对「持续、克制、按规矩升级的顾客愤怒」毫无响应。
-- **可教的点**：①表达通道决定诉求被读到的概率；②病毒式数字先核再引。
-- **证据等级**：事件 B（权威媒体报道 + 商学院案例研究）；股价说法 D（已核伪）。
-- **教学用法**：第 6 级（整合实战）+ 媒体素养练习。
-- **对象限制**：不许把本卡讲成「闹大就能赢」的维权技巧课；讲的是组织如何系统性失读克制表达的诉求。
-- **核查日期 / 状态**：2026-12-10 / 历史事件，状态稳定。
-
-## C33 · 911「披萨」电话（约 2004–2006 年间，接线员自述）：读懂言外之意的名场面——但只有一面之词（原 X08，降级收录）
-
-- **降级标注**：本卡**降级收录 · 仅作素材/讨论**——通话本身无录音、无公开警务记录可交叉核对，细节全部来自接线员本人多年后的自述，与纳瓦罗自述案例同病；讲授时必须先声明成色。
-- **一句话梗概**：据前 911 接线员自述，一名女子在家暴施害者在场时伪装「订披萨」报警，他改用是非问句确认险情并查得该地址的家暴记录，派警到场逮捕施害者。
-- **事实链与出处**：
-  - 据前 911 接线员 Keith Weisinger 2014 年在 Reddit 的自述（后接受 BuzzFeed News 采访）：一名女子来电「订披萨」，他多次提醒打错电话，对方坚持并简短急促地答话；他改用是非问句确认「你有紧急情况？」「不能说话是因为有人在房间里？」，查得该地址有多次家暴报警记录后派警，警员到场逮捕了殴打她的男友。
-  - 此事后被 NFL 与 No More 基金会 2015 年超级碗公益广告改编（广告明确为演绎）。
-  - 核查边界：BuzzFeed News 采访核实了 Weisinger 的接线员任职凭证，但通话细节无任何第二来源。
-- **流行说法 vs 核实结果**：流行版本把它讲成「接线员神机妙算读懂暗号」的实证名场面。核实结果：任职身份可核，事件细节不可核；即使按自述成立，起作用的也不是表情声音信号，而是**话语内容与情境的不一致**（坚持打错的电话、答话模式异常）加上接线员把问题改造成可回答的是非题。
-- **可教的点**：当对方不能自由说话时，把开放式问题改造成是非题，比读任何信号都管用；同时练「名场面先查成色」。
-- **证据等级**：C（单方自述，无独立印证）。
-- **教学用法**：仅作第 5 级（提问技术）讨论素材。
-- **对象限制**：不得把「暗号报警」讲成可复制的操作指南向求助者推广；讨论对象是接线员的提问改造，不是受害者。
-- **核查日期 / 状态**：2026-12-10 / 单源自述，无官方记录可复核，维持降级。
-
-## C34 · 「Ask for Angela」暗号求助（2016– ）：不读信号，改建信号（原 X09，降级收录）
-
-- **降级标注**：本卡**降级收录 · 仅作素材/讨论**——机制本身有议会文件支撑、存在与推广范围可核，但具体救助个案多为媒体转述、无官方效果统计，效果层成色弱。
-- **一句话梗概**：在参与场所感到不安全的人只需向店员说一句「找 Angela」，店员即按培训流程协助脱身——它承认店员读不出谁在受困，于是把观察问题换成信号协议。
-- **事实链与出处**：
-  - 2016 年，英格兰林肯郡议会性暴力防治协调员 Hayley Crawford 创设该机制：在参与场所（最初为酒吧，后扩展到多国多类场所）感到不安全的人向店员「找 Angela」，店员即按培训流程协助脱身（联系朋友、叫车、叫安保或报警）。
-  - 机制以一名被丈夫杀害的家暴受害者 Angela Phillips（婚后姓 Crompton）命名，后由地方议会与警方系统推广，2026 年成立专门基金会（林肯郡起源经郡议会系统文件与多地议会推广文件记载，如 Tonbridge & Malling 议会许可委员会报告）。
-- **流行说法 vs 核实结果**：容易讲偏的版本是把它当成「店员识人成功」的战绩集。核实结果：它的设计逻辑恰恰相反——承认店员不可能可靠地从人群里「读出」谁在受困，于是让求助者主动发信号、店员只需识别一句暗号。与 C27 是同一课的两种解法（一个训练观察＋核查流程，一个干脆绕开观察）。
-- **可教的点**：「读不出」时的正确反应不是更用力读，是改规则：让信号可发送、可接收、可核查。
-- **证据等级**：机制 B（议会与官方推广文件）；效果层 C（无官方统计）。
-- **教学用法**：仅作第 6 级讨论素材——反读心设计的制度样本。
-- **对象限制**：讲授只介绍机制设计思路，不虚构具体救助战绩。
-- **核查日期 / 状态**：2026-12-10 / 机制持续推广中，效果统计仍缺，维持降级。
-
-## C35 · Justine Sacco 推特事件（2013）：140 字，十一小时，全世界替她「读」完了人品（原 X10，降级收录）
-
-- **降级标注**：本卡**降级收录 · 仅作素材/讨论**——事实链硬，但当事人意图只有本人自述、无法独立核实；围观者读到的「实锤」同样无法核实，只作文字通道误读的讨论素材。
-- **一句话梗概**：公关高管登机前发了一条玩笑推文，在 11 小时无法上网的航程中被全球围观读成种族主义实锤，雇主在她落地前即发表谴责声明，她随即被解雇。
-- **事实链与出处**：
-  - 2013-12-20，IAC 公关总监 Justine Sacco 登机赴南非前发推：「Going to Africa. Hope I don't get AIDS. Just kidding. I'm white!」她在 11 小时航程中无法上网，推文被疯传，雇主 IAC 在她落地前即发表谴责声明，她随即被解雇。
-  - 事后她对 Jon Ronson 表示原意是讽刺白人特权而不自知；Ronson 的《纽约时报》长篇（2015，后收入《So You've Been Publicly Shamed》）完整记录了围观、落地、失业与长期后果（IAC 当时的公开声明；多家媒体对解雇与后续的报道）。
-- **流行说法 vs 核实结果**：围观读法：「这条推文就是她的人品实锤。」核实结果：没有表情、声音、基线，只有一句话和读者的预期，意图在传播中被围观者集体「读定」；她的原意只有本人自述、无法独立核实。本案能教的是通道本身：文字场景里「读人」的置信度应该最低、动作（解雇、网暴）却发生得最快——与本课文字判读附录直接对应。
-- **可教的点**：你读到的确定感，和你实际拥有的信息量，是反着的——通道越贫瘠，置信度越该往下调。
-- **证据等级**：事实链 B（权威媒体长篇报道 + 雇主公开声明）；意图层 C（单方自述）。
-- **教学用法**：仅作附录课（文字沟通）讨论素材，开场案例。
-- **对象限制**：讲授只讨论文字传播的解读机制，不组织学员对 Sacco 本人再做人品裁定。
-- **核查日期 / 状态**：2026-12-10 / 历史事件，状态稳定，维持降级。
-## C36 · Lindy Chamberlain 案（澳大利亚，1980–2012）：「不像悲伤的母亲」——举止脚本如何先于物证定罪
-
-- **一句话梗概**：九周大女婴在露营地失踪，母亲称被野狗（dingo）叼走；其镇定、不合「悲伤脚本」的举止与宗教背景被媒体与公众读成冷血，1982 年被判谋杀；皇家委员会推翻证据基础，1988 年定罪撤销，2012 年第四次死因研讯正式裁定女婴死于野狗袭击。
-- **事实链与出处**：
-  - 1980-08-17，Chamberlain 一家在乌鲁鲁（Uluru）露营，女婴 Azaria 从帐篷中消失，母亲称看见野狗离开帐篷。
-  - 第一次死因研讯（1981，验尸官 Denis Barritt）支持野狗说法并批评警方调查；第二次研讯推翻该结论，Lindy 被控谋杀、丈夫 Michael 被控事后共犯。1982-10-29，Lindy 被判谋杀罪成、终身监禁（定罪的正式支柱是后来被推翻的法医主张，如车内所谓「胎儿血迹」）。
-  - 1986 年，Azaria 的外套在野狗巢穴附近被偶然发现，Lindy 获释；Morling 皇家委员会 1987-06-02 报告认定原定罪证据存在严重疑问；1988-09-15，北领地刑事上诉法院撤销两人全部定罪；赔偿 130 万澳元。
-  - 2012-06-12，第四次研讯中验尸官 Elizabeth Morris 裁定 Azaria 系被野狗袭击并叼走致死，当庭致歉并签发更正后的死亡证明。
-  - 行为观察在其中的角色：举止从未是呈堂证据——它起作用的位置在**怀疑的形成与舆论叙事**：Lindy 的镇定、公开受访时的克制被广泛解读为「冷漠、不像刚丧女的母亲」，其复临安息日会信仰被渲染成可疑背景（包括「Azaria 之名意为荒野献祭」的假说法）；BBC 档案节目（2023 回顾）中她自述第一次受访时记者已判定她「情绪不够」。这一层有同期民调与事后官方/学术回顾支撑，但**无法量化它对陪审团的实际权重**，讲授时必须把两层分开：定罪的正式原因是法医证据（后被证伪），举止是让错误叙事「听起来合理」的放大器。
-  - 出处：2012 年研讯裁定与死亡证明更正（验尸官 Elizabeth Morris，2012-06-12）：https://www.channel4.com/news/dingo-killed-baby-rules-australian-court ；定罪撤销（1988-09-15）与四次研讯时间线：https://en.wikipedia.org/wiki/Disappearance_of_Azaria_Chamberlain （内含 *Inquest into the death of Azaria Chantel Loren Chamberlain* [2012] NTMC 20 等原始文书索引，讲授前建议回原文复核）；BBC 档案回顾（举止与媒体审判部分，含当事人自述）：https://www.yerepouni-news.com/the-police-were-feeding-information-to-the-press-the-australian-mother-wrongly-convicted-of-murder/ （BBC 原文转载页；BBC 本站链接待补查替换）。
-- **流行说法 vs 核实结果**：流行说法：「全澳都看出来她不对劲。」核实结果：终局裁定靠的是物证链重建（外套发现、法医主张崩塌、野狗攻击人类的后续记录），没有任何官方文件把「举止」列为定罪依据；恰恰相反，官方结论等于宣告：一个母亲的悲伤方式不达标，不能推出任何事。
-- **可教的点**：①与 C17（Knox）同构但更完整：悲伤脚本偏见 + 文化/宗教他者化 + 媒体审判，且有 32 年后的官方终局裁定收尾，是「举止定罪」最完整的国际标本；②区分「证据层失败」（法医）与「叙事层失败」（举止解读）——两者互相加固时，纠错需要整整一代人的时间；③先找平凡解释：创伤反应、宗教性的命运观都会让丧亲者显得「过于平静」。
-- **证据等级**：事件链 A（皇家委员会报告、法院撤销裁定、2012 年研讯裁定，均为机构原始记录）；「举止作用」一环 B（BBC 等权威媒体的同期/回顾记录 + 学术讨论，无司法文件量化）——**「举止权重」一环单独标 B 级，不许讲成「举止导致了定罪」**。
-- **教学用法**：第 0 级（文化校准）/ 第 4 级（情绪≠谎言）主案例，与 C17 并列、C16 呼应。
-- **对象限制**：讲授只讨论怀疑形成机制与证据结构；禁止引导学员对 Chamberlain 本人或其他丧亲者的举止做推断。
-- **核查日期 / 状态**：2026-12-10 / 全部程序终局，状态稳定。
-
-## C37 · Colin Stagg 案（英国，1992–2008）：画像「命中」之后——卧底蜜罐与画像的法庭下场
-
-- **一句话梗概**：Rachel Nickell 在温布尔登公园遇害，无任何法医证据指向 Stagg；警方因犯罪心理学家 Paul Britton 的罪犯画像认定他「吻合」，进而设计五个月的卧底「蜜罐」行动试图套出认罪；1994 年法官 Ognall 将全部卧底证据排除、斥警方「以最粗劣的欺骗手段构陷」，检方撤案；真凶 Robert Napper 于 2008 年认罪。
-- **事实链与出处**：
-  - 1992-07-15，Nickell 在 2 岁儿子面前被刺杀；媒体与公众压力巨大，32 名男子被问话。
-  - 警方请犯罪心理学家 Paul Britton 绘制罪犯画像，认定常在公园遛狗的 Stagg 与画像吻合，并请 Britton 协助设计代号 Operation Edzell 的卧底行动：女警化名「Lizzie James」以交友为名与 Stagg 通信、见面五个月，试图引出其与命案有关的表述。Stagg 被羁押约 13 个月后受审。
-  - 1994-09，老贝利法庭（Old Bailey）Ognall 法官裁定警方「过度热切（excessive zeal）」、以「最粗劣的欺骗手段（deceptive conduct of the grossest kind）」构陷嫌疑人，排除全部卧底证据（并指出 Stagg 对现场的描述远没有警方声称的那样接近实情）；检方无其他证据，撤案，Stagg 当庭获释。
-  - 2008 年，冷案 DNA 复核锁定 Robert Napper（已因 1993 年 Bisset 母女案服刑），其于 2008-12-18 认误杀罪；同年 Stagg 获内政部 £706,000 赔偿，伦敦警察厅公开道歉并承认其完全无辜；2010 年 IPCC 复核称原调查存在「一连串糟糕决定与错误」。
-  - 行为观察在其中的角色：本案是「画像/行为解读」的制度标本——画像在这里不是线索排序工具，而是**嫌疑人生成器**：先由画像锁定人，再由卧底行动按画像脚本「生产」证据（Stagg 为迎合「恋人」而附和的话题被解读为罪犯心理的表现）。法官的排除裁定与 IPCC 复核是官方层面对这套读法的否定，记录完整、可核。另须注意：Britton 本人事后称其不同意信件中的幻想内容、事先不知情——画像师在行动中的确切角色存在争议，讲授时按「警方采纳画像并据以设计行动」这一可核层表述，不替任何一方分配个人责任。
-  - 出处：案件全程与 Ognall 裁定原话、Napper 认罪（2008-12-18）：https://en.wikipedia.org/wiki/Killing_of_Rachel_Nickell （含法庭与 IPCC 出处索引）；IPCC 复核与赔偿、道歉的汇编记录：https://world.jiken-db.com/en/cases/murder-of-rachel-nickell-investigative-failures-revealed-by-a-wrongful-prosecution-and-dna-reanalysis/ ；画像与卧底行动设计的二手学术讨论（教学期刊汇编，作背景读物、不作事实依据）：https://www.essaycompany.com/essays/criminology/the-investigation-of-colin-stagg-murder-of-rachel-nickell-criminology-essay 。
-- **流行说法 vs 核实结果**：流行说法：「侧写师一眼锁定变态。」核实结果：画像命中的是一个无辜者；真正锁定真凶的是 16 年后的 DNA 复核。
-- **可教的点**：①画像的正确产出上限是「调查优先序」，一旦被当作身份认定，确认偏误会接管整个行动（对照 C10 SPOT：弱信号制度化的个人尺度版）；②迎合性表述不是供述：人在亲密关系脚本里会说违心的话取悦对方——这是对「读出的话就是真心」最直接的反例；③程序正义的刹车：法官排除证据的理由值得逐字读。
-- **证据等级**：A（法庭排除裁定与法官原话、IPCC 复核、赔偿与道歉、真凶认罪记录）；画像师个人角色一环按争议标注（见事实链）。
-- **教学用法**：第 1 级（观察纪律：画像只是优先序）/ 第 6 级（整合实战与伦理）；与 C10 组成「制度化弱信号」大小两个尺度。
-- **对象限制**：讲授只讨论画像与卧底行动的方法论问题；禁止把本案当作「画像有时也准」的正反两面教材去对冲——本案的官方结论是方法被滥用。不得对 Stagg 本人做任何行为推断。
-- **核查日期 / 状态**：2026-12-10 / 全部程序终局，状态稳定。
-
-## C38 · Stefan Kiszko 案（英国，1975–2007）：三天无律师讯问，与一个「看起来像」的人
-
-- **一句话梗概**：11 岁女童 Lesley Molseed 遇害；有学习障碍的税务员 Kiszko 因「是那种人」式的怀疑被锁定，在无律师在场、三天密集讯问后认罪，被判终身监禁 16 年；能证明他清白的医学证据当年被调查人员压下；1992 年定罪撤销，2007 年真凶 Castree 经 DNA 定罪。
-- **事实链与出处**：
-  - 1975-10-05，Molseed 在 Rochdale 失踪，三天后遗体在荒原被发现。
-  - 怀疑落到 Kiszko 身上的起点是「人设契合」：四名少女指认他曾暴露身体（后承认系编造、其中两人因伪证被警告），加上他记录车牌的「古怪爱好」被读成可疑。1975-12-21 被捕；他要求母亲在场被拒、无律师在场，讯问数日后认罪，随即翻供称系被迫。
-  - 1976-07-21，Leeds 皇家法院以 10:2 多数判定罪，终身监禁。其辩护律师未经他同意改走「减责」辩护，与他始终坚称无辜相冲突。
-  - 关键事实：受害人衣物上的精液含精子，而 Kiszko 因内分泌疾病（Klinefelter 综合征相关）无法产生精子——这一排除性证据在当年被调查团队成员压下，未交辩方与陪审团。1991 年案件重开后该证据被揭出，1992-02 定罪撤销、获释；他已在狱中罹患精神分裂症，1993-12 去世，年 41 岁。
-  - 2006 年，Castree 因另一案件被采集的 DNA 与当年精液样本吻合；2007-11-12，Bradford 皇家法院判其谋杀罪成，最低刑期 30 年。
-  - 行为观察在其中的角色：本案没有「读人技术」，有的是读人技术最原始的形态——**以人设与举止印象代替证据门槛**：「古怪、孤僻、像那种人」使讯问资源全部压向他；而讯问产出的「认罪」又被当作对最初印象的确认。它与 C40（Perez）构成一组：讯问不是发现真相的中性管道，它会生产出讯问者期待的输出，对心智脆弱者尤其如此（Kiszko 的心智年龄显著低于实际年龄，各来源记述数值不一，约在儿童水平，讲授时不要引具体数字）。
-  - 出处：埃克塞特大学 Evidence Based Justice Lab 无罪档案（事实链与时间线，学术机构档案）：https://evidencebasedjustice.exeter.ac.uk/case/stefan-kiszko/ ；Castree 定罪（2007-11-12）与案件回顾（BBC News 报道汇编转载）：https://www.thefreelibrary.com/At+last%2c+justice+for+Lesley%2c+32+years+after+brutal+crime.-a0171199252 。
-- **流行说法 vs 核实结果**：流行说法：「他自己都认了，还能冤？」核实结果：再审与真凶定罪已把事实钉死——认罪发生在无律师、无家人、被许诺「认了就能回家」的条件下；且当年存在一条未被披露的**排除性物证**。认罪的证明力取决于它产生的方式，这正是第 5 级要教的核查顺序。
-- **可教的点**：①怀疑的起点决定资源的去向：「像那种人」是最廉价也最危险的热点；②虚假供述的生成条件清单（脆弱对象、无律师、长时间、以释放为诱饵）与第 5 级提问技术互为反面；③被压下的排除性证据提醒：观察与印象永远排在可核查物证之后。
-- **证据等级**：A（上诉撤销、真凶定罪判决、大学无罪档案实验室汇编的官方记录索引）；「心智年龄」具体数字各源不一，已按存疑处理、不入讲授口径。
-- **教学用法**：第 5 级（提问技术）的反面主案例；与 C40 并列讲「讯问会生产供述」。
-- **对象限制**：受害者为未成年人，讲授时只讲程序与证据结构，不渲染案情细节；禁止对 Kiszko 本人做「他当时表现如何」的回溯性行为推断。
-- **核查日期 / 状态**：2026-12-10 / 全部程序终局，状态稳定。
-
-## C39 · 菅谷利和 · 足利事件（日本，1990–2010）：法官在法庭上向被告道歉
-
-- **一句话梗概**：4 岁女童被杀，幼儿园校车司机菅谷利和在早期 DNA 鉴定「吻合」与高压讯问下认罪，被判无期、服刑 17 年半；新 DNA 鉴定排除其嫌疑后获再审，2010 年宇都宫地方法院判无罪，审判长当庭鞠躬道歉——法院承认「没有听取他真实的声音」。
-- **事实链与出处**：
-  - 1990-05，栃木县足利市 4 岁女童松田真实被绑架杀害；菅谷是其幼儿园校车司机，1991 年因早期 DNA 鉴定（MCT118 探针法）结果被捕。
-  - 菅谷在讯问中认罪（后翻供），其供述成为定罪支柱之一；1993 年一审无期，东京高院、最高法院相继维持，2000 年定罪确定。
-  - 2008 年东京高院决定再审并重新鉴定：以现代方法复检，受害人衣物上体液 DNA 与菅谷不符。2009-06-04 菅谷获释（已服刑 17 年半）。
-  - 2010-03-26，宇都宫地方法院再审判无罪：认定原 DNA 鉴定结果不准确、起诉后检察讯问违法、菅谷的供述「全无可信度、显然虚假」；审判长佐藤正晴当庭道歉（据日本律师联合会声明；个别英文报道名字转写作 Masanobu Sato，讲授时以日弁连口径为准）。检方未上诉，无罪确定；其后获约 8000 万日元刑事补偿。真凶至今未落网。
-  - 行为观察在其中的角色：与 C38 同构但多一层**技术权威的加持**：早期 DNA 鉴定的「科学吻合」先行锁定嫌疑，供述随后被讯问生产出来，两者互相背书，使法庭在 17 年里「听不见」被告的否认——再审判决书点名的正是讯问的违法性与供述的虚假性。它示范了：当讯问对象面对一个被宣布为「科学铁证」的结论时，其一切否认、动摇、顺从都会被读成心虚或认罪过程，而不是求救信号。
-  - 出处：日本律师联合会（日弁连）再审无罪声明（2010-03-26，含判决要点与法官道歉原话）：https://www.nichibenren.or.jp/en/document/statements/20100326.html ；Exoneration Record 无罪档案（时间线与纠错路径汇编）：https://exonerationrecord.org/exonerated/toshikazu-sugaya/ 。
-- **流行说法 vs 核实结果**：流行说法：「日本冤案靠 DNA 平反。」核实结果：DNA 只是纠错工具；再审判决同时认定**讯问程序违法、供述不可信**——如果只讲 DNA，会漏掉本案对读人课真正的价值：供述是讯问条件的函数，不是内心状态的读数。
-- **可教的点**：①「科学证据 + 供述」的双支柱如何互相污染（对照 C38 的「印象 + 供述」）；②讯问中对象的顺从、改口、沉默都不携带真伪信息——先看讯问条件，再看供述内容（第 5 级）；③制度纠错的形态：判决书原文承认错误，是讲「证据上限」时最有分量的文本之一。
-- **证据等级**：A（再审无罪判决要点，日本律师联合会正式声明；无罪档案记录汇编）。
-- **教学用法**：第 5 级（提问技术）主案例之一；亦可用于第 0 级讲「权威（科学/制度）如何放大错误读数」。
-- **对象限制**：受害者为幼童，讲授只讲程序与证据结构，不渲染案情；真凶未落网，讲授时不得引导对任何在世者做嫌疑推断。
-- **核查日期 / 状态**：2026-12-10 / 无罪已终局确定；真凶未明，状态按本卡口径稳定。
-
-## C40 · Thomas Perez Jr. 案（美国，2018–2024）：父亲还活着——17 小时讯问读出的「认罪」
-
-- **一句话梗概**：Perez 向警方报案称 71 岁父亲失踪；警方凭屋内小块血迹与尸体搜寻犬的一次警示转向怀疑报案人本人，经 17 小时讯问（谎称已找到父亲尸体、威胁安乐死他的狗、拒绝提供其精神科药物），他在崩溃中作出被当作「认罪」的表述并在讯问室自杀未遂；其父当时正在洛杉矶国际机场候机。2024 年市政府以 89.8 万美元和解其联邦民权诉讼。
-- **事实链与出处**：
-  - 2018-08-07，美国加州 Fontana，父亲带狗外出取信未归，狗自行回家；次日 Perez 报案。
-  - 警方搜查住宅后，依据小块血迹与一只志愿者尸体搜寻犬的警示（该物质从未经实验室确认），将报案人转为嫌疑人，在警局讯问约 17 小时：不许睡觉、拒绝其取用抑郁/哮喘/高血压药物、谎称父亲已被刺死、把他的狗带进讯问室称将因「目睹谋杀」被安乐死。
-  - 联邦地区法官 Dolly Gee 在裁定中据讯问录像写明：他拉扯自己的头发、击打自己、撕扯衬衫，警员在一旁发笑；法官认定「合理的陪审员可以得出结论：警员对 Perez 施加了违宪的心理折磨（unconstitutional psychological torture）」。
-  - 他在崩溃中向父亲与姐姐「道歉」，被警方记为认罪；独处时以鞋带自缢未遂，被送医并强制精神科留置。其姐随后告知警方：父亲一直在 LAX 机场候机、当日飞往奥克兰探亲。Perez 从未被起诉。2024-05，Fontana 市以 $898,000 和解（和解不含市政府承认过错）；涉事警员无人受内部处分（据和解时报道）。
-  - 行为观察在其中的角色：本案的读人环节有两层，都被法庭文件钉住：①**触发层**——血迹（未确认）+ 犬只警示（弱信号）被当作杀人既成事实，报案人随即被按「嫌疑人脚本」对待（与 C16 的 Moab 案镜像：报案人/关联人被第一印象分配角色）；②**讯问层**——对象在录像中肉眼可见的崩溃（拉扯头发、自击、撕衣）没有被读作「必须停止」的信号，反而被当作施压有效的进程指标。法官的裁定等于官方确认：这套读法读出的不是真相，是顺从。
-  - 出处：联邦法官 Dolly Gee 裁定要点与和解（$898,000，2024-05）的汇编（含裁定引文）：https://policefundingdatabase.org/explore-the-database/settlements/?page=11&sort=largestsettlement （Legal Defense Fund 警务和解数据库，Fontana 条目）；裁定引文与案情原始报道转载（Reason，2024-05-28，引 San Bernardino Sun 首发报道与裁定原文）：https://reason.com/2024/05/28/california-man-gets-900000-settlement-for-psychological-torture-during-17-hour-police-interrogation/ 。
-- **流行说法 vs 核实结果**：流行说法：「美国警察讯问合法骗供，所以供述不可信是常识。」核实结果：本案的特殊性在于**连「命案」本身都不存在**——它把变量控制到了极限：当案件事实为零时，讯问仍然生产出了「认罪」。这是讲虚假供述时能找到的最干净的现代样本，且全程录像经法官逐段审阅、写入裁定。
-- **可教的点**：①讯问输出 = f（讯问条件），先审条件、再谈内容（与 C38、C39 组成三连组，跨英、日、美三法域）；②崩溃表现（自伤、撕衣、语无伦次）是停止信号，不是「心虚」或「戏剧化」的证据——奥赛罗错误的讯问室版本；③弱信号（犬警示、未确认血迹）一旦被制度采信，会自我强化为「事实」，与 C10 同一机制。
-- **证据等级**：A（联邦法院裁定原文要点 + 和解记录；讯问录像经法官审阅）；「警员无人受处分」一节为和解时媒体报道口径，讲授时标注为报道层面。
-- **教学用法**：第 5 级（提问技术）现代主案例；第 4 级讲奥赛罗错误时作讯问室版本。
-- **对象限制**：讲授只讨论讯问条件与信号误读；禁止把讯问录像片段当作「识别崩溃/心虚」的练习素材逐帧分析当事人。
-- **核查日期 / 状态**：2026-12-10 / 民事和解终局、无刑事指控，状态稳定。
-
-## C41 · Project Servator（英国，2014– ）：SPOT 的「表亲」——行为侦测这次有评估数据了，然后呢（降级收录）
-
-- **成色分档**：**不精（降级收录 · 仅作素材/讨论）**——项目事实可核，但「行为观察有效」这一关键环无分离测量；收录价值在评估阅读训练，不在结论。
-- **一句话梗概**：伦敦金融城警察 2014 年推出 Project Servator：不可预测部署 + 受训警员以行为观察（官方表述为识别「计划或准备犯罪者流露的迹象」）决定盘查对象；2025 年首项同行评议实证研究（UCL，Marchment & Gill）显示其盘查的「阳性结果率」高于常规盘查；警方委托评估（2019）称阳性率 37% 对全国平均 17%。这是 C10（SPOT）之后，行为侦测制度案例最重要的后续样本——但它证明的东西比宣传的窄得多。
-- **事实链与出处**：
-  - Servator 由英国国家反恐安全办公室（CPNI，现 NPSA）与伦敦金融城警察开发，2014 年起在金融城部署，后扩展至英国 20 余支警队及海外个别警队。
-  - 机制设计有意区别于 SPOT：部署时间地点不可预测（以制造不确定性、放大意图者的风险行为），行为观察只是触发「接触与盘查」的环节之一，叠加制服/便衣混合、CCTV、ANPR 与公众宣传。
-  - 委托评估（Leicester/Cranfield，Baines，2019，受 CPNI 委托）：2018/19 年度 Servator 盘查约 37% 产生阳性结果（查获违禁品、逮捕等），全国常规盘查平均约 17%；参与警队月均逮捕约 74 起（16 支警队合计），情报报告月均约 201 份。
-  - 首项独立实证研究（Marchment & Gill, *Security Journal*, 2025）：比较伦敦金融城 2015–2017 年 510 次 Servator 盘查与 3,488 次常规盘查，结论为 Servator 盘查「更有效率」（阳性结果率更高），含按「仅凭可疑行为」触发的子样本比较。
-  - 行为观察在其中的角色：行为观察是整套部署的一个组件，**现有评估无法把它的贡献从其他组件（不可预测部署的威慑、警员经验、CCTV 覆盖密度）中分离出来**；且全部阳性结果以查获毒品、武器、一般犯罪为主，公开数据中没有「侦测到恐怖主义图谋」的验证记录——与 SPOT 相同的基率问题在公开评估中没有被正面回答。委托评估由项目主管机构（CPNI）出资、项目方欢迎引用，按本课 PEG 全局规则的同构逻辑，须标利益关联。
-  - 出处：Marchment & Gill (2025) 摘要（PubMed）：https://pubmed.ncbi.nlm.nih.gov/39850958/ ；委托评估结论与 37%/17% 数字（Leicester 大学新闻稿，含委托方 CPNI 信息）：https://le.ac.uk/news/2019/december/17-servator ；委托评估报告全文（Baines, 2019）：https://le.ac.uk/-/media/uol/docs/news/project-servator-report.pdf 。
-- **流行说法 vs 核实结果**：流行说法（项目宣传口径）：「行为侦测这次被证明有效了，成功率是常规两倍。」核实结果：被证明的是「这套部署组合下的盘查命中率更高」，不是「警员能从行为读出犯罪意图」；命中率指标本身还会受盘查门槛与部署区域影响。把它讲成 SPOT 的翻案，等于把 C10 的教训再犯一遍。
-- **可教的点**：①如何读制度评估：先问「阳性结果的定义是什么、对照组是什么、资助方是谁、哪个组件的贡献被单独测量了」；②「有效率的盘查」与「有效的行为侦测」是两个命题，宣传常把前者偷换成后者；③给 C10 补一个不简单的后续：制度学习真实存在（设计上吸收了部分教训），但证据上限同样真实。
-- **证据等级**：项目事实 B（官方与大学新闻）；效能主张 C（委托评估，利益关联）/ 研究证据 B（2025 同行评议，但只覆盖盘查产出、未分离行为组件）。
-- **教学用法**：仅作第 4 级收尾或第 6 级的讨论素材，与 C10 对照讲「后续制度如何回应失败、证据又在哪里止步」。
-- **对象限制**：制度案例，无个人对象；讲授时禁止把 Servator 的盘查命中率引用为「行为侦测识谎/识罪有效」的证据。
-- **核查日期 / 状态**：2026-12-10 / 项目仍在运行，数字为 2015–2019 口径，讲授前复核最新评估。
-## C42 · 光大银行宁波支行：柜员从「神情焦虑」拦下 18 万取现
-
-- **场景**：日常（银行网点 / 电信诈骗劝阻）
-- **一句话梗概**：老人到银行要提前支取 18 万元定期存单并带走现金，柜员注意到其神情焦虑、多问了一句用途，由此识破「孙子车祸」式诈骗并报警止损。
-- **事实链与出处**：
-  - 2023-10-20 上午，一位老年客户到光大银行宁波某支行，要求提前支取两张定期存单合计 18 万元并带走现金；柜员发现老人神情焦虑，仔细询问取款用途（《宁波日报》2023-12-25 A05 版报道，记者徐文燕、通讯员邹琳等）。
-  - 老人称：家中座机早上接到电话，说其孙子出车祸在医院抢救、需缴 19 万元手术费，对方反复强调时间紧急、要把现金存入某银行的一个指定**个人账户**。
-  - 支行员工分析后认定系典型电信诈骗（可疑点：陌生来电称家人出事要求紧急缴费、收款方是个人账户而非医院对公账户、只收现金），立即报告柜台经理与主管行长；老人起初不信劝告、执意取现，支行随即报警。民警到场后一边劝说教育，一边通过公安系统查询联系到老人的儿子核实，老人最终意识到被骗、放弃取款。
-  - 核查依据：《宁波日报》2023-12-25 A05 版面原文（党报）：http://daily.cnnb.com.cn/nbwb/images/2023-12/25/A5/nbwb20231225A5.pdf
-- **行为观察在其中的角色**：**起作用（触发器级别）**。起作用的只有一步：柜员把「神情焦虑 + 异常取现方式」当作**提问触发器**，多问了一句用途。定案与止损靠的全是可核查动作——核对收款账户性质、报警、联系家属核实。没有任何一步是「从表情判断他在被骗」。
-- **流行说法 vs 核实结果**：此类事件在短视频里常被讲成「柜员一眼看穿骗局」。核实结果：柜员看穿的不是人，是**交易结构**（个人账户、现金、紧急话术）；焦虑只负责让她开口问。
-- **成色**：**精**。省级党报记者报道，时间、金额、话术、处置链完整；行为环节（神情焦虑→询问）就在报道正文内，非事后附会。
-- **证据等级**：事件 A（党报原始报道）；「焦虑触发提问」属处置流程事实，非信号效能主张，不标信号等级。
-- **教学用法**：第 1 级（观察纪律）在日常场景的正面对照卡：观察的正确产出是「问一句」，不是「下一个判断」。
-- **对象限制**：本卡教的是「异常状态→开口核查」的柜面流程；**禁止反向使用本卡对取款客户做真伪审查**——焦虑的平凡解释（急用钱、家有病人）远多于被骗，卡内讲授时须同时给出误报口径。
-- **核查日期 / 状态**：2026-12-10 / 事件已完结，状态稳定。
-
-## C43 · AI 换脸视频诈骗 430 万：「眼见为实」被工业化利用
-
-- **场景**：日常（防骗自保 / 视频通话）
-- **一句话梗概**：福州一科技公司法人代表在微信视频通话里「亲眼确认」对面是好友本人，未核实到账便转出 430 万元；对方的脸与声音均为 AI 换脸与拟声伪造。
-- **事实链与出处**：
-  - 2023-04-20 11:40 许，福州市某科技公司法人代表郭先生接到「好友」的微信视频通话，对方称自己在外地投标、需 430 万元保证金借用郭的公司账户过账，随后发来银行转账底单截图；郭基于对好友的信任及视频中的「亲眼确认」，未等核实到账即于 11:49 分两笔转出 430 万元（包头市公安局电信网络犯罪侦查局通报，2023-05-08 经「平安包头」发布）。
-  - 郭事后电话联系真好友才发现被骗；福州警方协请包头警方与银行止付，约 10 分钟拦截 336.84 万元，其余 93.16 万元当时仍在追查。
-  - 新华社「新华视点」2023-06-08 报道此案，并同步刊出公安机关研判：网传「AI 诈骗成功率接近 100%」等说法不实，当时全国此类案件数量有限，但动向值得高度关注。
-  - 核查依据：新华社「新华视点」报道（中国证券网转载新华社稿）：https://news.cnstock.com/news,bwkx-202306-5073425.htm ；CNNIC 反网络钓鱼工作组专题（载包头警方通报细节与来源标注）：https://www.ps.ac.cn/research/phishing/deepfake-phishing.html
-- **行为观察在其中的角色**：**误读（被利用）**。本案没有「读错信号」的技术问题——受害者的感知系统本身被伪造输入攻陷了：脸和声音这两个日常信任的最强通道同时被合成。击穿他的不是观察力不足，是**核查动作缺位**：没有回拨确认、没有核实到账、没有问只有真人知道的细节。
-- **流行说法 vs 核实结果**：流行说法：「以后看视频也得靠微表情识破 AI。」核实结果：警方给出的防法从来不是读脸，而是**通道外核实**——挂断后用原号码回拨、问约定细节、确认到账（公安部网安局提示口径）。在合成输入面前，读信号路线的优先级必须让位于核查路线。
-- **成色**：**精**。公安通报 + 新华社原始报道双源，时间、金额、止付数字一致。
-- **证据等级**：事件 A（公安通报 + 国家通讯社）；「视频通道可被合成伪造」为通报确认的作案手法事实。
-- **教学用法**：附录课（文字/线上沟通）与第 4 级的中国版镜像卡：与 C18（Watts 案）对照——一个是「信号被事后附会」，一个是「信号被事前伪造」。
-- **对象限制**：本卡对象是诈骗手法与核查流程；**禁止把本卡讲成「如何从视频里读出 AI 破绽」**——眨眼频率、口型对位等「破绽读法」时效极短且无稳定证据，讲授时只许作为「为什么核查优先于观察」的论据。
-- **核查日期 / 状态**：2026-12-10 / 通报后追赃进展未见后续公开通报，讲授时按本卡口径表述为止付数字。
-
-## C44 · 广州越秀反诈劝阻：她躲进房间不见人，民警读到的是「状态」
-
-- **场景**：日常（反诈劝阻 / 冒充公检法诈骗）
-- **一句话梗概**：国家反诈中心预警一名老人正遭遇冒充公检法诈骗，民警打了 14 个电话被挂断、上门后丈夫坚称「没接到诈骗电话」、事主本人把自己关在房间拒绝见面；民警据此判断两人已被深度洗脑，没有离开，最终赶在转账前保住 500 多万元。
-- **事实链与出处**：
-  - 广州市公安局越秀区分局反诈中心接市反诈中心预警：一名女事主周某疑似已点击冒充公检法诈骗的涉诈链接（广州市公安局官网「防范诈骗」专题刊载）。
-  - 民警赶往其小区途中持续拨打电话始终打不通；流花派出所民警上门前打了约 14 个电话一直被挂断。敲门后，周的丈夫态度坚决地表示老伴没有接到诈骗电话、没有与任何人保持联络；周某本人一直把自己关在房间内，拒绝和民警见面。
-  - 民警没有接受「没事」的表面结论：一边继续向丈夫讲解冒充公检法手法，一边联系老人的儿子赶回家中——据办案民警自述经验，部分事主要家人在场才肯说出真相。儿子将到加上持续劝说，老人最终道出实情：已按骗子要求将名下 500 多万元存款集中到一张银行卡并开通手机银行，就在即将转账时民警敲门。经银行查询，账户资金分文未少。
-  - 核查依据：广州市公安局官网（越秀区分局反诈中心、流花派出所民警自述处置经过）：https://gaj.gz.gov.cn/gaxw/ztbd/ffzp/content/post_8641701.html
-- **行为观察在其中的角色**：**起作用（状态识别）**。民警读的不是「她有没有说谎」，而是一个行为模式——**回避接触本身**（挂断 14 次电话、拒绝见面、家属一致否认）在反诈处置经验里是「已被深度洗脑」的典型状态标记；正确处置不是更用力地问，而是**升级支持结构**（坚持不走 + 引入家人）。注意因果口径：触发上门的是系统预警（数据），行为观察决定的是「不放弃劝阻」的坚持程度。
-- **流行说法 vs 核实结果**：流行叙事爱讲「民警火眼金睛识破骗局」。核实结果：识破靠的是国家反诈中心的预警数据；民警的专业动作是把「全家否认」正确解读为**风险信号而非排除信号**——这与奥赛罗错误恰成镜像：普通人会把否认当清白，处置者知道深度受骗者的否认正是症状。
-- **成色**：**精**。公安机关官网原始刊载，含办案民警具名自述与完整处置链；「家人在场才肯说真相」一句为民警经验自述（C 级口径），卡内已分开标注。
-- **证据等级**：事件 A（公安官网）；处置经验部分 C（办案者自述）。
-- **教学用法**：第 1 级（观察纪律）与第 6 级的正面卡：观察的产出可以是「调整处置策略」，不必然是判断；与 C42 构成「触发提问 / 坚持处置」一对。
-- **对象限制**：本卡的状态识别只许用于**保护性劝阻**场景（阻止正在发生的财产损失）；禁止把「回避/否认＝有问题」的读法迁移到对普通人的真伪审查——在非诈骗场景里，拒绝沟通有大量平凡解释。
-- **核查日期 / 状态**：2026-12-10 / 事件已完结，状态稳定。
-
-## C45 · 广州白云机场海关：「脚步迟疑、眼神躲闪」之后是检查，不是定罪
-
-- **场景**：日常（口岸通关 / 公共服务筛查，涉刑事查获）
-- **一句话梗概**：白云机场海关关员在进境航班监管中注意到一名旅客脚步迟疑、眼神躲闪，经询问排查后移交缉私部门，医疗监护排毒排出 83 颗毒丸、鉴定为可卡因 1085 克。
-- **事实链与出处**：
-  - 据海关总署「海关发布」消息：近日（2026-12-02 见报），广州海关所属白云机场海关关员对一架进境航班进行监管时，发现一名旅客在通关过程中脚步迟疑、眼神躲闪；经询问排查，现场关员初步判定其存在人体藏毒嫌疑并移交海关缉私部门。
-  - 该旅客被送往指定医疗机构检查和监护排毒，共排出 83 颗用乳白色塑料膜包裹的圆柱形物品；经技术机构鉴定，确认为毒品可卡因，总重 1085 克。报道时该男子已被刑事拘留，案件进一步侦办中。
-  - 同口岸同类前例（2025-07-25 见报）：关员发现一名旅客形迹可疑、神色慌张，进一步调查后其分两批排出毒丸 70 粒、可卡因 1387.45 克——处置链条同构。
-  - 核查依据：海关总署「海关发布」消息（经中华网转载核对全文）：https://news.china.com/socialgd/10000169/20261202/49927989.html ；同类前例：https://news.china.com/socialgd/10000169/20250725/48654272.html
-- **行为观察在其中的角色**：**起作用（筛查触发）**，且是本课最该讲清的一型：观察的产出不是结论，而是**一次有法律授权的核查**（询问→移交→医学检查→物证鉴定）。与 C10（SPOT）对照：同样是「眼神躲闪」类弱信号，SPOT 的失败在于把信号直接制度化成筛查判定；本案的链条里信号只负责「多看一眼」，定案的是排出的 1085 克实物。差别不在信号，在信号后面接的是核查还是判定。
-- **流行说法 vs 核实结果**：海关类通报的标题常写成「眼神躲闪露馅」。核实口径：通报原文的动词链是「发现异常→询问排查→初步判定嫌疑→移交→检查鉴定」，「露馅」发生在检查环节，不在眼神环节；且此类通报只报道查获案例，不报道「眼神躲闪但检查无事」的基数——讲授时必须主动给出这个选择性报道的基率提醒。
-- **成色**：**精（附状态注记）**。原始出处为海关官方发布渠道，事实链完整；但本卡经转载文本核对、未打开官方发布原文存档（已列入出处成色升级复查，见 gap-registry G06），且**案件尚在侦办、未经法院裁判**——讲授范围限于「观察→核查→物证」的程序链条，不预断当事人刑事责任。
-- **证据等级**：事件 B（官方发布，经一家全国性新闻门户转载核对）；「眼神躲闪」的信号效能本卡不作任何主张。
-- **教学用法**：第 4 级与 C10（SPOT）对讲：一对同信号、异处置链的正反样本。
-- **对象限制**：本卡只许讲「有授权核查场景下信号的触发器定位」；**禁止把本卡用作「眼神躲闪是有效识谎/识毒信号」的证据**，禁止迁移到无核查授权的日常人际判断。
-- **核查日期 / 状态**：2026-12-10 / **案件侦办中，未决；讲授前如已裁判须复核更新**。
-
-## C46 · 高校辅导员心理危机干预：读状态的产出是转介，不是判断（原 CN5，降级收录）
-
-> **降级收录 · 仅作素材/讨论**：来源为高校官方机构专栏的辅导员第一人称自述案例稿，无独立第三方报道交叉印证；只作讨论素材，不作「干预有效」的效能证据引用（参照 C21–C23 降级卡口径）。
-
-- **场景**：日常（校园 / 心理危机干预）
-- **一句话梗概**：一名女大学生在课堂上情绪崩溃并流露轻生想法；辅导员调动平时观察积累的基线信息（独处、寡言、家庭支持薄弱、与同学相处模式），联合心理中心现场干预、安排同宿舍同学轮流陪伴、联系家长送医，学生学期末情况好转。
-- **事实链与出处**：
-  - 案例由重庆人文科技学院学生处官网「辅导员说」专栏刊载（辅导员何煦自述案例，2023-05 发布，事件发生于 2019-11）：学生小林线上预约心理咨询并表明当下有轻生想法；当晚在课堂上突然情绪崩溃、不能自控，在楼道大声宣泄、哭泣咆哮。
-  - 辅导员与心理中心老师赶到现场干预，谈话约 1 小时；随后安排班级心理委员、学生骨干与同宿舍同学随时注意其精神状态与行为特征、轮流陪伴不让其独处，收齐剪刀、水果刀等高风险物品；同时向同宿舍同学侧面了解其生活、睡眠、交友信息，并联系家长通报风险、协商送医。家长陪伴下学生寻求专业医生帮助，寒假后基本稳定、能正常学习睡眠。
-  - 案例稿的自述经验总结：「通过学生情绪状态、睡眠、饮食等多方信息做判断，也要时刻关注学生的朋友圈、QQ 状态等，及早发现学生心理问题出现的苗头」；「碰到出现情绪异常、行为异常的学生，要冷静地搜集各方信息，结合相关知识及时研判」。
-  - 核查依据：重庆人文科技学院学生处官网案例原文：http://xsc.cqrk.edu.cn/2023_05/19_15/content-34942.shtml
-- **行为观察在其中的角色**：**起作用（状态识别与风险研判）**。这里观察的对象是**状态变化与风险等级**，不是真伪：基线信息（平时的独处、寡言、家庭沟通模式）用来判断「这次崩溃的背景风险有多高、要动用哪一级支持」，处置产出是陪伴、信息搜集与转介送医——与本课心理委员场景的处置原则完全同构。
-- **成色**：**不精（降级收录）**。来源是高校官方机构的专栏案例稿，事件与处置细节具体、可信度不低，但属**机构第一人称自述**，无独立第三方报道交叉印证；只作讨论素材，不作「干预有效」的效能证据引用。
-- **证据等级**：事件 C（机构官网自述）；干预流程与现行高校心理危机干预规范一致，可作流程讨论，不作效果证据。
-- **教学用法**：第 6 级（整合实战与伦理）讨论素材：给「读状态」划一条正面边界——读得出状态 ≠ 读得出真伪，前者的产出是帮助，后者在本课封顶「值得追问」。
-- **对象限制**：**本卡对象是求助/危机中的学生；讲授时禁止引导学员对身边同学做「风险标签」式审查**——观察在本卡中的唯一正当产出是启动支持与转介，与 SKILL.md 全社会场景应用表互文。
-- **核查日期 / 状态**：2026-12-10 / 存量案例，状态稳定。
-
-## C47 · 乐山血书枕头：外卖小哥「觉得是求救信号」，然后他报了警（原 CN6，降级收录）
-
-> **降级收录 · 仅作素材/讨论**：事件经多家媒体报道、含警方受访与当事人事后现身，事实链可信；但各转载同源（红星新闻首发），无第二家独立采写；且本案练的是「观察纪律」而非「读人」，讲授时必须明说这一层，不得包装成读人案例。
-
-- **场景**：日常（公共空间 / 异常线索求助）
-- **一句话梗概**：兼职外卖的大学生在小区楼下发现一个写有暗红色「110 625」字样的枕头，判断可能是求救信号并立即报警；民警据此逐层定位，破门救出被反锁在卧室 30 小时的女房东。
-- **事实链与出处**：
-  - 2025-08-12 16 时，四川乐山，外卖小哥张焜（暑期兼职的大学生）在一栋楼下发现一个白色枕头，上面有暗红色液体写成的「110 625」字样，他认为这可能是求救信号，当即报警（红星新闻首发，多家媒体转载；乐山市公安局市中区分局民警在报道中受访）。
-  - 民警赶到后在楼梯角落找到枕头，结合落点位置排查周边，经附近酒店工作人员确认同款枕头来自 6 号楼 25 楼一家民宿；上楼后听见门内沉闷撞击声，拨打业主电话时屋内手机铃响却无人接听，撞击声越来越密，民警踹门进入，撞开卧室门救出被困者。
-  - 被困者周女士系该民宿房东：8-11 上午打扫时一阵风把卧室门吹关、门锁故障反锁，手机又在客厅；被困约 30 小时、多番自救无果后，咬破手指在枕头上写下「110 625」抛下楼。事后她向派出所送锦旗、给外卖小哥发 1000 元红包被婉拒。
-  - 核查依据：红星新闻报道（经中华网、新浪财经转载核对）：https://news.china.com/socialgd/10000169/20250818/48732370.html ；当事人还原经过：https://news.china.com/socialgd/10000169/20250817/48728628.html
-- **行为观察在其中的角色**：**起作用（异常识别 + 线索推理）**，但须如实标注：本案观察的对象是**环境中的异常物件**，不是人。成立的是两段教科书式动作——路人端：「注意到异常 → 不自行下结论 → 交给有核查能力的系统（报警）」；民警端：把「110 625」当作待解线索逐层核查（数字→楼栋房号→枕头来源→落点→上门验证），每一步都有可证伪的落点。
-- **成色**：**不精（降级收录）**。事件经多家媒体报道、含警方受访与当事人事后现身，事实链可信；但各转载同源（红星新闻首发），无第二家独立采写；且本案练的是「观察纪律」而非「读人」，讲授时必须明说这一层，不得包装成读人案例。
-- **证据等级**：事件 B（主流媒体首发 + 多源转载 + 警方受访）。
-- **教学用法**：第 1 级（观察纪律）开场讨论素材：第 0 级观察者日志的现实版——先注意到、先记录、先交给核查系统。
-- **对象限制**：无具体个人判断对象；本卡只许用于讲「异常→报警→核查」的动作链，禁止延伸为「普通人应自行循线索查证」——核查环节在本案中由警方完成，这正是分工所在。
-- **核查日期 / 状态**：2026-12-10 / 事件已完结，状态稳定。
-
-## C48 · D38 次列车：列车长对突发崩溃旅客的状态处置（原 CN7，降级收录）
-
-> **降级收录 · 仅作素材/讨论**：单一报道链（地方党报系统），无第二独立信源；旅客异常的医学性质报道未说明，讲授时不得替其补诊断。
-
-- **场景**：日常（公共交通 / 突发状态处置）
-- **一句话梗概**：深夜列车上一名年轻男旅客突然倒地抽搐、放声大哭，列车长赶到后组织救护员施救、广播寻医、持续安抚，并申请在邯郸站临时停车送医，旅客经救治好转。
-- **事实链与出处**：
-  - 2026-11-09 凌晨，汉口开往北京西的 D38 次列车运行至信阳至石家庄区间，一名年轻男旅客突然倒在地上、浑身抽搐、放声大哭（邯郸新闻网 / 河北日报报道，新浪财经转载）。
-  - 列车长王晶晶接报后迅速赶赴现场，安排红十字救护员携带药箱施救并通过广播寻医；车上医护人员到场处置后旅客症状仍未好转，列车长与班组成员一边安抚、一边帮其整理随身物品，劝其下车就医；待其情绪稍平复并同意后，紧急联系申请在邯郸站临时停车、请站方协助拨打 120。3 时 02 分列车临停邯郸站完成交接，旅客再次痛哭，工作人员持续安抚。经医院救治，旅客目前已好转并致谢。
-  - 核查依据：河北日报 / 邯郸新闻网报道（新浪财经转载）：https://finance.sina.cn/2026-11-14/detail-iniysvkz0514280.d.html
-- **行为观察在其中的角色**：**起作用（状态识别与处置升级）**，同时本卡自带一条成色提醒：工作人员是**接报后**赶到处置的，不是在巡视中「读出」异常——本案成立的是「识别状态严重程度 → 安抚 + 医疗转介 + 改变运行安排（临停）」的处置链，不是观察先知。讲授时把这一层说破，恰好用来区分「状态处置」与「神化观察」。
-- **成色**：**不精（降级收录）**。单一报道链（地方党报系统），无第二独立信源；旅客异常的医学性质报道未说明，讲授时不得替其补诊断。
-- **证据等级**：事件 C（党报系统单一来源，未独立交叉核实）。
-- **教学用法**：第 1 级讨论素材：与 C46 构成「校园 / 旅途」一对状态处置案例，说明「读状态」在公共服务岗位上的真实工作形态。
-- **对象限制**：对象为突发状况的旅客；本卡只许讲状态处置流程，**禁止对旅客异常原因做任何推测性解读**（报道未给病因，推测即编造）。
-- **核查日期 / 状态**：2026-12-10 / 事件已完结；旅客具体病情未公开，讲授时保持未知口径。
-
-## C49 · 杭州许国利案：「镇定受访」什么都没证明，化粪池证明了一切
-
-- **场景**：刑事（故意杀人案 / 公开呼吁与媒体采访）
-- **一句话梗概**：妻子「失踪」后，许国利配合报案、陪同家属悬赏 10 万元、出镜接受媒体采访讲述「失踪经过」，表现镇定；18 天后警方在小区化粪池筛查出人体组织将其抓获，他供认预谋杀妻分尸。一审死刑、二审维持，2023 年经最高法核准执行死刑。
-- **事实链与出处**：
-  - 2020-07-05 凌晨，许国利在杭州江干区三堡北苑家中趁妻子来惠利熟睡将其杀害、分尸后分散抛弃，部分组织经马桶冲入化粪池（杭州市中级人民法院一审判决认定，2021-07-26 以故意杀人罪判处死刑；浙江省高院 2022-04-08 二审驳回上诉维持原判；经最高人民法院核准，2023-03-21 执行死刑——杭州中院消息，经每日经济新闻等刊载）。
-  - 案发后他对外谎称妻子失踪：陪同家属报案、参与悬赏 10 万元寻人、出镜接受媒体采访详细叙述「凌晨起夜时人还在、5 点半醒来人不见了」的经过。警方侦查推进靠的是可核查线索：小区监控中来惠利从未离开、家中案发日用水量异常（约 2 吨）、最终在化粪池筛查中发现人体组织，2020-07-23 将其抓获，其初步交代作案经过。
-  - 举止层面的两个有出处细节：①办案民警（江干区公安分局刑侦大队副大队长胡天俊）事后评价其「十分善于伪装，事发后配合家属报案、接受媒体采访，反侦查意识极强」（中国新闻周刊报道）；②来惠利表姐夫童成根回忆：他当面对许说「那栋楼的人都有嫌疑，你也有」，许表情平静、未见异常，但随后匆匆离开——而童特别指出，许平时告别时会说很多客气话，**这一次的匆匆离开偏离了他的基线**（每日人物特稿）。
-  - 核查依据：一审判决与执行死刑（杭州中院消息，每日经济新闻）：http://www.nbd.com.cn/rss/toutiao/articles/2719599.html ；二审维持（浙江高院消息，界面新闻）：https://www.jiemian.com/article/7308950.html ；举止细节与办案民警评价（每日人物特稿，新浪转载；含中国新闻周刊采访）：https://think.sina.cn/doc-iivhvpwx8497712.d.html?vt=4
-- **行为观察在其中的角色**：**基本无关 + 一处轶事级基线偏离**。破案链条里没有任何一步来自「读他的表情」：他的镇定既没帮他脱罪、也没让他露馅，公众与自媒体对采访视频的逐帧「读心」全部发生在抓获之后（与 C18 同构的后见之明）。唯一真实世界里的观察样本是亲戚的基线比较——「他平时告别很客气、这次直接走了」：这正是本课第 1 级教的个体内基线偏离，但它在本案中只是亲属的事后回忆，没有进入侦查证据链，讲授时必须按这个成色交代，不许升格为「亲戚读出了真相」。
-- **流行说法 vs 核实结果**：流行说法：「他接受采访时眼神/微表情早就露馅了，高手当时就能看出来。」核实结果：案发后 18 天里，没有任何人凭其举止报警或锁定他；锁定他的是监控缺口、用水量与化粪池物证。「镇定」在无辜的报案家属身上同样常见——若把镇定当信号，本案的镜像错误就是先冤枉每一个冷静的报案人（与 C17 的悲伤脚本互为镜像）。
-- **成色**：**精（分层标注）**。事件与裁判链为 A 级（法院判决与执行通报）；举止层面材料来自两家主流杂志的调查特稿（含具名办案民警与亲属采访），可直接讲课，但讲授时须按卡内分层交代：判决事实是硬的，「基线偏离」是亲属回忆、成色低一档。
-- **证据等级**：事件 A；举止材料 B（主流媒体调查报道）；流行解读 D（事后附会）。
-- **教学用法**：第 4 级（情绪≠谎言）的中国版主卡，与 C17、C18 三卡成组：悲伤脚本、后见之明、镇定伪装，一次讲透「举止在真实大案里的实际权重」。
-- **对象限制**：**禁止把本卡讲成「如何从受访举止识别凶手」**；本卡只许讨论解读者的后见之明、基线比较的正确成色位置，以及「物证链 vs 举止链」的优先级。讲授涉被害人时保持克制，不复述分尸细节猎奇化内容。
-- **核查日期 / 状态**：2026-12-10 / 已执行死刑，终局，状态稳定。
-
-## C50 · 长沙货拉拉案：法院认定的不是「他读没读懂她」，是「他没回应已升级的恐慌」
-
-- **场景**：刑事（过失致人死亡 / 网约货运出行）
-- **一句话梗概**：深夜搬家途中司机为省时偏航偏僻路段、无视女乘客四次反对与停车要求，乘客恐惧升级、探身出车窗坠亡；法院认定司机在发现其危险举动、预见可能坠车后未采取有效制止措施，构成过失致人死亡。
-- **事实链与出处**：
-  - 2021-02-06 晚，长沙，货拉拉签约司机周阳春接单为车莎莎搬家；因等候装车时间长、两次提议收费搬运被拒而心生不满，出发时未提醒副驾驶乘客系安全带，途中再提收费卸车被拒后，自行改走人车稀少、灯光昏暗的偏僻路线（长沙市岳麓区人民法院一审认定；长沙市中级人民法院 2022-01-07 二审裁定维持）。
-  - 21:30 前后，车莎莎先后 4 次提醒车辆偏航，周阳春未予理睬；她要求停车亦未获理会，遂起身离开座椅、双手抓住车窗下沿、上身探出车外。周发现后轻点刹车减速并打开双闪，但未采取制止或制动等有效措施，车莎莎坠车，头部着地受重度颅脑损伤，2021-02-10 经抢救无效死亡。周随后停车并拨打 120、110。
-  - 法院认定：周的行为给车莎莎造成心理恐慌；其在发现对方探身车外、可能坠车的危险情况下轻信可以避免，未及时采取有效措施，未履行安全保障义务，过失与死亡结果有刑法因果关系——一审以过失致人死亡罪判处有期徒刑一年、缓刑一年，二审驳回上诉维持原判。
-  - 核查依据：长沙市中级人民法院二审裁定内容（新闻媒体全文转载核对）：https://news.mydrivers.com/1/808/808005.htm ；长沙警方 2021-03-03 通报（新华社报道，含警方公布的监控时间线）
-- **行为观察在其中的角色**：**起作用（以「未回应」的形式进入司法认定）+ 误读（舆论层）**。司法层：本案罕见地把「可观察的恐慌升级」（四次提醒、要求停车、探身）写进因果链——但法院认定的不是司机「读心失败」，而是他对**已经明示的言语与行为信号**（反对偏航、要求停车都是明示信息，不是微表情）未作回应。舆论层：案发后大量网民揣测被害人的职业与动机、以性别立场反推其「为什么跳车」，属典型的对死者举止与动机的无据解读，讲授时与司法层严格分开。
-- **流行说法 vs 核实结果**：流行说法分两极：「司机从她的表情就该知道她要跳车」与「她跳车纯属无理取闹、司机无责」。核实结果：裁定书的责任基础是**明示信号 + 职业注意义务**，不是读心义务；同时裁定也未采纳对被害人动机的任何揣测。「该读懂微表情」与「她动机有问题」两种流行读法，都不在裁定书里。
-- **成色**：**精**。定案事实与责任认定均出自法院裁判文本；舆论揣测部分在卡内已单独标明为无据解读，不混入事实链。
-- **证据等级**：事件与认定 A（法院裁定）；流行解读 D。
-- **教学用法**：第 6 级（整合实战）主卡：把「信号分层」讲实——明示言语/行为信号（必须回应）vs 微弱非言语信号（只许追问），责任与证据待遇完全不同。
-- **对象限制**：**禁止引导学员推测被害人当时的心理动机**（裁定未认定、本人已无法陈述）；本卡只许讨论「明示信号的回应义务」与「微表情义务论」的界限，不得把司机义务扩张讲成「任何人都应读懂他人未明说的恐慌」。
-- **核查日期 / 状态**：2026-12-10 / 二审已生效；**据公开报道周阳春 2023 年曾提交申诉，讲授时如引用程序状态须先复核**。
-
-## C51 · 杜培武案：测谎仪说他「说谎」，然后冤案开始了
-
-- **场景**：刑事（冤案 / 测谎技术的司法误用）
-- **一句话梗概**：昆明一名戒毒所民警被怀疑杀害妻子与另一名警察，在缺乏直接证据时接受测谎，结论称其回答「符合说谎征象、应该是知情或参与作案」；办案人员把测谎结论当作「科学证据」坚定有罪判断，其后他遭刑讯逼供、违心供述并被判死刑；两年后真凶团伙落网、本案凶器被缴获，他经再审改判无罪。
-- **事实链与出处**：
-  - 1998-04-20，昆明发现两名警察被枪杀（死者为昆明市公安局通讯处民警王晓湘与路南县公安局副局长王俊波），王晓湘的丈夫、戒毒所民警杜培武被认定有重大嫌疑；侦查发现其有作案动机与时间，但无直接证明其实施杀人的证据（何家弘《当今我国刑事司法的十大误区》，中国人民大学法学院证据学研究，中国刑事错案实证研究课题组材料）。
-  - 1998-06-30，侦查人员将杜培武带至昆明市中级人民法院测谎：两名测谎员评断后给出审查意见——其对一些相关问题的回答「符合说谎的征象」，「应该是知情的或参与作案的」。何家弘文记载：办案人员听到结果后「认为这是证明杜培武杀人的科学证据，便决定采取一切手段让杜培武交代『罪行』」；其后杜遭受 20 余日刑讯逼供后违心供述，1999 年一审被以故意杀人罪判处死刑（二审改判死缓）。
-  - 同期另有警犬气味鉴定、火药喷溅物质检测指向他，事后复盘指出平凡解释俱在：死者是其妻、车中留有其气味并不奇怪；他本人是警察、常参加射击训练，衣袖有射击残留物在情理之中；且其鞋裤泥土与案发车辆踏板泥土并不吻合（纽约大学 U.S.-Asia Law Institute 冤案档案对本案法证问题有专节分析，见核查依据）。
-  - 2000 年，昆明警方破获杨天勇团伙特大杀人劫车案，在其团伙处缴获杜培武案的作案凶器（七·七式手枪），真相大白；2000-07 云南省高院再审宣告杜培武无罪。此案后被收入刑事错案实证研究的典型样本。
-  - 规则锚点：最高人民检察院 1999 年批复已明确，CPS 多道心理测试（测谎）鉴定结论不属于刑事诉讼法规定的证据种类、不能作为诉讼证据使用，只能作为审查判断其他证据的辅助手段——本案测谎发生在批复前夜，其使用方式正是该批复要堵住的口子。
-  - 核查依据：何家弘《当今我国刑事司法的十大误区》（爱思想刊载全文，含测谎经过与脚注出处）：https://www.aisixiang.com/data/82590.html ；程序史与法证问题复盘（纽约大学 U.S.-Asia Law Institute 冤案档案：2000-07-06 云南省高院再审宣告无罪，凶器在杨天勇团伙处缴获）：https://usali.org/wc-case-archive/du-peiwu-case
-- **行为观察在其中的角色**：**误判（且是本课主题的中国版制度样本）**。测谎测的是生理唤醒，不是谎言本身——被羁押、被怀疑杀妻的无辜者在测谎仪前的紧张，与作案者的紧张在仪器上无法区分（奥赛罗错误的仪器版）。更致命的是第二环：一个「参考性意见」在办案链条里被逐级升格为「科学证据」，再反过来为刑讯提供正当性——与 C10（SPOT）的教训同构：弱信号的危险不在信号本身，在制度给它多大的权重。
-- **流行说法 vs 核实结果**：流行说法：「测谎仪准确率 90% 以上，是他先没通过测谎才被查的。」核实结果：测谎结论在本案中先于任何实质证据出现，且方向全错；中国司法规则层面从未承认测谎结论的证据资格（最高检 1999 年批复）。所谓「准确率」在本案的基率与程序条件下没有任何操作意义。
-- **成色**：**精**。核心事实链由证据学学者的专题论文（人民大学刑事错案课题组实证研究）完整记载并注明出处，再审无罪为公开司法事实；测谎环节细节（日期、结论措辞）出自该论文的案卷转述，讲授时按此口径交代来源层级。
-- **证据等级**：事件 A（学者实证研究 + 再审司法事实）；「测谎准确率 90%」类说法 D。
-- **教学用法**：第 4 级（情绪≠谎言）与第 6 级的中国版制度卡，与 C10（SPOT）成对：一台仪器、一个项目，同一个错误——把唤醒当谎言、把参考当证据。
-- **对象限制**：本卡用于拆解「仪器化读谎」的制度风险；**禁止把本卡讲成「测谎有时也准」的平衡叙事**——本案的教训是权重问题：在无其他证据时，测谎结论连启动强制措施的资格都不该被赋予。
-- **核查日期 / 状态**：2026-12-10 / 已再审无罪，终局，状态稳定。
+- **Situation (constructed)**: A course group assignment with five members. Member B has missed the agreed division-of-labor deadlines twice, explaining that "club activities and things at home collided." Someone in the group wants, at the next meeting, to "watch his micro-expressions and see whether he is lying."
+- **Observable facts (only up to this layer)**: Two failures to deliver on time (a checkable behavioral record); the explanation gives two reasons but no checkable details (which club activity, at what time).
+- **Reading and its quality**: Broken down per the discipline of Levels 4 and 5 — staring at a face in a meeting is the route with the weakest evidence in the whole course (the base rate for lie detection is about 54%, Grade A, Bond & DePaulo 2006); the genuinely usable information in this scenario is all at the **content and record** layer: the delivery record is a hard fact, and the amount of checkable detail in the explanation is the variable worth asking about (the VA approach, Grade A, d≈0.49: truth-tellers usually dare to give more checkable detail). At the same time, run the Othello self-check: if B really is busy and afraid of being misunderstood, looking tense and avoiding eye contact will look exactly like "a guilty conscience." Also write the observer's log first: the other group members' anger (feeling they did extra work) will itself contaminate the judgment — bias determines the actual grade (Model 4).
+- **The right move (teaching demonstration)**: ① Rewrite the dispute from "is he lying?" to "how can the division of labor and delivery be made checkable?": shared documents that leave a trail, lead time before deadlines, a rule that delays be reported in advance; ② ask only checkable items: "What day and time is the club activity? Let's shift your deadline around it and see" — leaving a step down for genuine difficulty, and leaving fabrication nowhere to stand; ③ cap on conclusions: conclude only "the delivery record does not meet the standard, and the division-of-labor mechanism needs adjusting"; do not reach a conclusion about motive such as "he is pretending to be busy."
+- **Teaching use**: A transfer exercise applying Level 5 (questioning technique) to an everyday scenario + material for a small review in the Level 6 capstone process.
+- **Subject restriction**: Constructed person, with no real counterpart; in a real group, use it first to improve the division-of-labor mechanism; if used for a case check, the evidence and verification structure must be satisfied, the conclusion is capped at "worth asking about" with the disclaimer attached, and no ruling is made that someone is lying.
+- **Source**: Constructed for teaching in this course (written on 2026-12-08 for the Level 5 and 6 transfer exercises); no external source, corresponding to no real event · Credibility: not applicable (fictional teaching material).
+- **Verification date / status**: 2026-12-08, constructed / teaching fiction; no facts to verify.
 
 ---
 
-## 第二批小结（贯穿性发现）
+## Second batch of cases (added 2026-12-10)
 
-中国语境一路的核查得出、且与欧美案例互证的结论：能站住的案例里，行为观察的正当形态高度一致——**触发核查、识别状态并调整处置、发现异常后移交系统**（C27、C42、C44、C45）；出事的方式也高度一致——**被升格为判定**（测谎与举止定罪：C36、C51）、**被后见之明附会**（C49 的受访解读）、**被合成输入攻陷**（C43 的 AI 换脸）。这与第一批案例的结论同向：观察的价值在「下一步做什么」，不在「我看穿了什么」。
+> This batch has 26 cards (C26–C51): 17 everyday / 9 criminal; 19 full / 7 not full (included as downgraded). Sources are original reporting from courts, official bodies, and authoritative media, verified card by card. When narrating, refer to the persons involved by aliases throughout, and the subject restrictions within the cards still apply.
+
+## C26 · The Philadelphia Starbucks arrest incident (2018): "waiting for someone" read as "causing trouble" (formerly X01, included)
+
+- **One-sentence summary**: Two customers sat quietly in a Starbucks waiting for a business partner without ordering, were read by the store manager as trespassers and a threat, and were arrested after she called the police; the incident ended with Starbucks publicly apologizing, a settlement, and closing stores nationwide for training.
+- **Chain of facts and sources**:
+  - On 2018-04-12, Rashon Nelson and Donte Robinson were waiting for a third business partner in a Starbucks in Philadelphia; they had not ordered, and had asked to use the restroom and been refused. The store manager called the police saying the two refused to leave; police arrived and arrested them on suspicion of trespassing, and after about 8 hours in custody they were released without charge (the arrest video went viral).
+  - The Starbucks CEO publicly apologized and went to Philadelphia in person to meet them; on 2018-05-02 the parties settled: the city government made a symbolic payment of 1 dollar to each and funded a 200,000-dollar youth entrepreneurship program, and Starbucks settled separately (amount undisclosed, plus funding for an online degree at Arizona State University); on 2018-05-29 Starbucks closed more than 8,000 company-operated stores nationwide for half a day to give racial-bias training to about 175,000 employees (Starbucks's official settlement press release, 2018-05-02; confirmation by a Philadelphia city government spokesperson to FactCheck.org; CPR reporting).
+- **Popular version vs. verified result**: The version that is easy to tell wrongly is "the staff misread some micro-expression." Verified result: what the official and settlement documents characterize is racial bias and mishandling, not "misreading some signal"; the starting point of the incident was that the everyday behavior of two customers "sitting quietly waiting for someone, not consuming" was read as trespass and threat, and every subsequent corrective action targeted exactly this kind of first-impression judgment. When teaching, do not rewrite it as a signal problem.
+- **What can be taught**: Ask first, "how much of this judgment is the other person's behavior, and how much is the expectation I brought with me?" — the observer's expectations and biases are part of the judgment, not a neutral background.
+- **Evidence grade**: B (official settlement documents and city government confirmation + authoritative media reporting).
+- **Teaching use**: Levels 0/1 — the everyday-life prototype case for bias calibration.
+- **Subject restriction**: This is about calibrating the observer's bias; it must not be turned around and used to scrutinize the demeanor of real customers / passersby.
+- **Verification date / status**: 2026-12-10 / Settled and closed; status stable.
+
+## C27 · The UK bank-counter anti-fraud scheme, the Banking Protocol (2016– ): tellers reading that "something is off" really did stop the money (formerly X02, included)
+
+- **One-sentence summary**: UK bank tellers are trained to recognize the behavioral pattern of "a customer is being scammed"; once they suspect it, they reach no conclusion — they only activate the protocol and ask the police to come and verify; from its launch to 2025, the total amount of fraud prevented exceeds £400 million.
+- **Chain of facts and sources**:
+  - Launched in 2016-10 by UK Finance, police forces around the country, and National Trading Standards: tellers recognize signs such as looking panicked, being directed remotely by someone on the phone, being in a hurry to withdraw a large amount of cash, and giving an account that is a coached version; on suspicion they activate the protocol and ask the police to come to the branch and intervene; from 2018-03 it covered all 45 police force areas in the UK.
+  - In UK Finance's terms: from launch to 2025, the cumulative amount of fraud prevented exceeds £400 million (stated by its CEO in a speech at the 2025 Economic Crime Congress); in 2018 alone it prevented £38 million, with 4,240 activations, and the average age of each customer helped was 71 (UK Finance's official speech and press releases over the years; Police Scotland's official release).
+- **Popular version vs. verified result**: The popular version is easily told as "tellers saw through the scam by micro-expressions." Verified result: what tellers read is not micro-expressions but a **combination of behavioral pattern and situation** (amount, urgency, phone direction, a scripted account), and after reading it they trigger only one verification action (calling the police to come and verify); they do not rule on truth or falsity. This is a positive specimen of the "observe → flag → verify" process made institutional, and it forms a direct contrast with C10 (SPOT): both are institutionalized, but one triggers verification and the other directly screens people.
+- **What can be taught**: The form in which reading behavior genuinely saves people in the real world — combined patterns + triggering verification, rather than a single signal deciding the case; the product of observation should be the next verification action, not a conclusion.
+- **Evidence grade**: B (official statistics from an industry body, which are self-reported by the institution; when teaching, state the source of the data).
+- **Teaching use**: Level 6 (integrated practice and ethics) positive prototype case.
+- **Subject restriction**: A teller's observation may only trigger verification; do not teach it as "tellers / shop staff may refuse normal customers service on the basis of demeanor."
+- **Verification date / status**: 2026-12-10 / The mechanism is still operating; statistics are subject to subsequent official releases.
+
+## C28 · The Central Park birdwatching conflict (2020): the rising "threatened" tone on the phone vs. the calm scene on camera (formerly X03, included)
+
+- **One-sentence summary**: In a 911 call, a woman claimed in a markedly raised, panicked tone that she was being threatened, but the phone video of the whole encounter shows no physically threatening action; after she was charged with filing a false report, she completed a restorative-justice education program and prosecutors dropped the case.
+- **Chain of facts and sources**:
+  - On 2020-05-25, birdwatcher Christian Cooper asked Amy Cooper to leash her dog as required; she refused and announced to his face that she would call the police and say "an African American man is threatening me," then repeated the claim in the 911 call in a markedly raised, panicked tone; the whole encounter was recorded on his phone, and the footage shows no physically threatening action.
+  - The next day her employer, Franklin Templeton, fired her; Manhattan prosecutors charged her with filing a false report, and in 2021-02, after she completed a restorative-justice education program, they dropped the case; her suit against her employer for wrongful termination was dismissed by a federal court (2022, and dismissed again on appeal in 2023) (the Manhattan District Attorney's office's charging and dismissal statements, as reported by NPR; reporting on the federal court's dismissal of her employment suit).
+- **Popular version vs. verified result**: The teaching value of this case is not "who read whom," but that the same event has two parallel records: the emotional intensity in the phone audio and the actual behavior in the on-site video. The **intensity of expression** of emotion can be strategically amplified; it is not a measure of the degree of threat; the video (a checkable record) ultimately overrode the tone of voice (an uncheckable impression). "Performative" is a reasonable interpretation based on the two records, and when teaching it must be labeled as the interpretive layer.
+- **What can be taught**: What emotion-reading reads is expression, not fact; when a checkable record can be left, the record takes priority over the impression.
+- **Evidence grade**: A (prosecutorial documents and court rulings; the chain of events is complete).
+- **Teaching use**: Level 4 (emotion ≠ lie) — emotional intensity ≠ factual intensity.
+- **Subject restriction**: Discussion is limited to the methodology of "emotional intensity ≠ fact"; do not lead students to rule on the truth or falsity of any real emergency call.
+- **Verification date / status**: 2026-12-10 / Criminal case dropped, employment suit dismissed; status stable.
+
+## C29 · The Swedish handshake interview case (2016–2018): a greeting gesture read as "not a team player" — the court said it was not (formerly X04, included)
+
+- **One-sentence summary**: A job applicant placed her hand on her chest instead of shaking hands and explained the religious reason; the interview was terminated on the spot. The Swedish Labour Court ruled 3:2 that this constituted indirect discrimination and awarded 40,000 kronor in compensation.
+- **Chain of facts and sources**:
+  - In 2016-05, Farah Alhajeh was interviewing in Uppsala for an interpreter position at Semantix; when she was introduced to a male manager during the interview, she placed her hand on her chest instead of shaking hands and explained the religious reason (she does this with the opposite sex in all cases, consistently for men and women); the interview was terminated on the spot.
+  - The Swedish Equality Ombudsman sued on her behalf, and in 2018-08 the Labour Court ruled 3:2 that this constituted indirect discrimination, awarding 40,000 kronor: the company may require employees to treat men and women equally, but it cannot mandate that "equality" be realized only through a handshake; the court also noted that, once her religious reason was understood, there was no reason to understand the hand-on-chest greeting as demeaning or rejecting (the Swedish Labour Court's ruling, as reported in the Equality Ombudsman's statement and by multiple media outlets, including quotations from the court; reporting by NPR / the Associated Press).
+- **Popular version vs. verified result**: The receiving side's intuitive reading is "not shaking hands = rejection / uncooperativeness." Verified result: a greeting gesture whose meaning is clear within one culture was misread according to the receiving side's own cultural script, and directly became a hiring judgment; the court's ruling amounts to confirming at the institutional level that the meaning of the gesture lies in the sender's cultural system, not in the receiver's first reaction.
+- **What can be taught**: First check what this gesture means in the other person's system; only then is it my turn to interpret — cultural calibration is not politeness, it is a precondition for accuracy of judgment.
+- **Evidence grade**: A (Labour Court ruling).
+- **Teaching use**: Level 0 (cultural calibration) — a hard, everyday-life case.
+- **Subject restriction**: This card is about interpreting gestures across cultures; it does not extend to teaching personal judgment of any job applicant / interviewer.
+- **Verification date / status**: 2026-12-10 / The ruling is in effect; status stable.
+
+## C30 · Kaepernick kneeling during the national anthem (2016): the meaning of a gesture is negotiated, not read off (formerly X05, included)
+
+- **One-sentence summary**: A player sitting in protest was widely read as "disrespecting service members"; after veteran Boyer met with him face to face for hours, they reached a compromise — sitting changed to kneeling on one knee, because in a military context kneeling is precisely a posture of respect.
+- **Chain of facts and sources**:
+  - In 2016-08, NFL player Colin Kaepernick sat during the national anthem in protest against police violence, provoking enormous controversy and being widely read as "disrespecting service members."
+  - Retired Green Beret Nate Boyer was at first angry, then published an open letter in the *Army Times*; after listening to Kaepernick's full 18-minute interview he changed his attitude. The two met face to face at the team hotel on 2016-09-01 for several hours and reached a compromise: sitting would change to kneeling on one knee — Boyer's reason was that in a military context kneeling is precisely a posture of respect (kneeling for fallen comrades, kneeling in prayer). The kneeling posture was later taken up by athletes around the world, while public interpretation remains divided to this day (Boyer's open letter in the *Army Times*, 2016-08-30; ESPN's reporting on their meeting; Sky Sports' interview with Boyer).
+- **Popular version vs. verified result**: The popular reading presupposes that gestures have fixed meanings (sitting = protest, kneeling = submission or respect). Verified result: the same bodily posture means opposite things in different interpretive systems; the hardest point in this case is that the person involved did not count on the public "reading him correctly," but instead talked directly and negotiated the meaning into place — symbolic gestures have no fixed meaning detached from context.
+- **What can be taught**: The "dictionary meaning" of a bodily gesture must yield to context and the person's own account; when the meaning is unclear, go and ask, go and talk, rather than reading harder (in dialogue with the quality labels in the dictionary appendix).
+- **Evidence grade**: B (the person's own open letter and original reporting by authoritative sports media).
+- **Teaching use**: Level 2 (reading the body) — the context-dependence of gesture meaning.
+- **Subject restriction**: When teaching, discuss only the context-dependence of gesture meaning; do not take sides in evaluating the political stance of the protest itself.
+- **Verification date / status**: 2026-12-10 / Historical event; status stable.
+
+## C31 · The Ahmed Mohamed clock incident (2015): an explanation of only "it's a clock," and the listeners would not buy it (formerly X06, included)
+
+- **One-sentence summary**: A 14-year-old student brought a homemade clock to school to show it, was suspected of having an explosive device, and was taken away in handcuffs for questioning; police publicly stated that one reason for the arrest was that he "just kept saying it was a clock, without giving more explanation."
+- **Chain of facts and sources**:
+  - On 2015-09-14, Ahmed Mohamed, a 14-year-old student in Irving, Texas, brought a digital clock he had taken apart and reassembled, fitted into a pencil case, to school to show it; during English class the clock beeped, the teacher thought it looked like a bomb and confiscated it and reported it, and the principal and police took him away for questioning for about 1.5 hours; he was taken in handcuffs to a juvenile detention center, fingerprinted, and later released without charge, while the school still suspended him for 3 days.
+  - A police spokesperson publicly stated that one reason for the arrest was that he "just kept saying it was a clock, without giving more explanation"; the police chief later confirmed there was no evidence he had intended to cause alarm. The incident drew worldwide support (the President invited him to visit the White House), and his family's subsequent civil suits were all dismissed by the courts (the Irving police press conference and spokesperson's statements, as reported by NPR and the Dallas Morning News; Education Week's roundup reporting; records of the subsequent suits' dismissal).
+- **Popular version vs. verified result**: That police line — "not enough explanation" — is itself a negative example: treating "a simple, repeated statement" as a suspicious signal is exactly a cue that does not hold up in DePaulo's meta-analysis (the difference in amount of detail is small and highly context-dependent). There is another layer isomorphic with C26: how expectations about objects and identity contaminate judgment. Whether the person involved was affected by racial / religious bias is denied by officials and claimed by the family, with no conclusion to this day; when teaching, both must be kept.
+- **What can be taught**: Why "he explained too little, so he is suspicious" is bad reasoning; the checkable approach is to examine the object and the facts, not to pressure the person to say more.
+- **Evidence grade**: B (public police statements and authoritative media reporting; the bias-motive link has no conclusion, and both sides are kept in the card).
+- **Teaching use**: Levels 1/5 — misreading at the level of verbal content, and checkable alternatives.
+- **Subject restriction**: The subject is a minor's case; when teaching, discuss only the handling process and biases in judgment, and do not reach conclusions about the motives of anyone involved at the time.
+- **Verification date / status**: 2026-12-10 / No charges; subsequent civil suits dismissed; status stable.
+
+## C32 · "United Breaks Guitars" (2008–2009): the anger customer service failed to read for nine months, a song read in three days (formerly X07, included)
+
+- **One-sentence summary**: A musician's guitar was damaged in United Airlines' checked baggage, and after 9 months of negotiating through the proper channels he was refused compensation; he turned the experience into a song video and posted it on YouTube, and United contacted him the next day to apologize and compensate him — the same request, switched to a different channel of expression, was "read" within 24 hours.
+- **Chain of facts and sources**:
+  - In 2008-03, Canadian musician Dave Carroll watched United baggage handlers throw his guitar case; his Taylor guitar, worth 3,500 dollars, was damaged, with repair costs of 1,200 dollars; over the following 9 months he negotiated repeatedly through the proper channels, and United ultimately refused compensation on grounds including that he had missed the claims deadline.
+  - On 2009-07-06 he turned the experience into a song video and posted it on YouTube, reaching 150,000 views in one day; United contacted him the next day to apologize, offered compensation, and asked to use the video in internal customer-service training, and later donated 3,000 dollars in his name to a jazz education organization. The incident was later written up as a teaching case by Harvard Business School (the incident as reported by CBC, ABC News, and others, and included in a Harvard Business School case study).
+- **Popular version vs. verified result**: The popular version: "The video made United's share price fall 10%, wiping out 180 million dollars." Verified result: checked against share-price records, this does not hold up (over the same period, the share price four weeks later was in fact 81% higher); this viral figure is a Grade D claim, and when teaching it must be dismantled on the spot — this is the everyday-life exercise for this course's "when you give a number, give its source and terms." The verified conclusion about the incident itself is at the organizational level: a failure to read emotion — the individual customer-service process had no response at all to "sustained, restrained customer anger escalating by the rules."
+- **What can be taught**: ① The channel of expression determines the probability that a request gets read; ② check viral numbers before citing them.
+- **Evidence grade**: The incident, B (authoritative media reporting + business-school case study); the share-price claim, D (verified as false).
+- **Teaching use**: Level 6 (integrated practice) + a media-literacy exercise.
+- **Subject restriction**: Do not teach this card as a rights-defense techniques lesson in "make a scene and you win"; what it teaches is how organizations systematically fail to read requests expressed with restraint.
+- **Verification date / status**: 2026-12-10 / Historical event; status stable.
+
+## C33 · The 911 "pizza" call (sometime around 2004–2006, the dispatcher's own account): a famous scene of reading between the lines — but only one side of the story (formerly X08, included as downgraded)
+
+- **Downgrade label**: This card is **included as downgraded · material / discussion only** — there is no recording of the call itself and no public police record against which to cross-check it; the details all come from the dispatcher's own account years later, the same ailment as Navarro's self-reported cases; when teaching, its quality must be stated first.
+- **One-sentence summary**: According to a former 911 dispatcher's own account, a woman, with the perpetrator of domestic violence present, disguised her call for help as "ordering a pizza"; he switched to yes/no questions to confirm the danger, found the address's domestic-violence record, and dispatched police, who arrived and arrested the perpetrator.
+- **Chain of facts and sources**:
+  - According to former 911 dispatcher Keith Weisinger's own account on Reddit in 2014 (he later gave an interview to BuzzFeed News): a woman called to "order a pizza"; he told her several times she had the wrong number, but she persisted and answered briefly and urgently; he switched to yes/no questions to confirm — "Do you have an emergency?" "Can't you talk because someone is in the room?" — and after finding that the address had multiple prior domestic-violence calls, he dispatched police, and officers arrived and arrested the boyfriend who had been beating her.
+  - The incident was later adapted by the NFL and the No More foundation in a 2015 Super Bowl public-service advertisement (the advertisement is explicitly a dramatization).
+  - Verification boundary: BuzzFeed News's interview verified Weisinger's credentials as a dispatcher, but there is no second source for the details of the call.
+- **Popular version vs. verified result**: The popular version tells it as an empirically proven famous scene of "the dispatcher ingeniously reading the code." Verified result: his employment identity can be verified, the details of the incident cannot; even if the account is taken as true, what did the work was not facial or vocal signals but **the inconsistency between the content of the speech and the situation** (persisting with a wrong-number call, an abnormal pattern of answering), plus the dispatcher reshaping his questions into answerable yes/no questions.
+- **What can be taught**: When the other person cannot speak freely, reshaping open-ended questions into yes/no questions is more useful than reading any signal; at the same time, practice "check the quality of a famous scene first."
+- **Evidence grade**: C (one-sided self-report, no independent corroboration).
+- **Teaching use**: Discussion material for Level 5 (questioning technique) only.
+- **Subject restriction**: Do not teach "code-word calls for help" as a replicable how-to guide to promote to people seeking help; the subject of discussion is the dispatcher's reshaping of questions, not the victim.
+- **Verification date / status**: 2026-12-10 / Single-source self-report, no official record available for re-verification; remains downgraded.
+
+## C34 · "Ask for Angela" code-word help-seeking (2016– ): don't read signals — build a signal instead (formerly X09, included as downgraded)
+
+- **Downgrade label**: This card is **included as downgraded · material / discussion only** — the mechanism itself is supported by council documents, and its existence and scope of promotion can be verified, but specific rescue cases are mostly media retellings, with no official effectiveness statistics; the effectiveness layer is weak in quality.
+- **One-sentence summary**: A person who feels unsafe in a participating venue need only say to a staff member, "I'm looking for Angela," and the staff member will follow the trained procedure to help them get away — it admits that staff cannot read who is in trouble, and so trades the observation problem for a signal protocol.
+- **Chain of facts and sources**:
+  - In 2016, Hayley Crawford, sexual-violence prevention coordinator for Lincolnshire County Council in England, created the mechanism: a person who feels unsafe in a participating venue (initially bars, later expanded to many kinds of venues in many countries) asks a staff member for "Angela," and the staff member follows the trained procedure to help them get away (contacting a friend, calling a taxi, calling security, or calling the police).
+  - The mechanism is named after Angela Phillips (married name Crompton), a domestic-violence victim killed by her husband, and was later promoted systematically by local councils and police; in 2026 a dedicated foundation was established (the Lincolnshire origin is documented in county-council system documents and in promotion documents from councils in many places, such as the Tonbridge & Malling council licensing committee report).
+- **Popular version vs. verified result**: The version that is easy to tell wrongly treats it as a tally of "staff successfully reading people." Verified result: its design logic is exactly the opposite — it admits that staff cannot reliably "read" from a crowd who is in trouble, and so has the person seeking help actively send a signal, with staff needing only to recognize one code phrase. It and C27 are two solutions to the same lesson (one trains observation + a verification process; the other simply bypasses observation altogether).
+- **What can be taught**: The correct response to "I can't read it" is not to read harder, but to change the rules: make the signal sendable, receivable, and verifiable.
+- **Evidence grade**: The mechanism, B (council and official promotion documents); the effectiveness layer, C (no official statistics).
+- **Teaching use**: Discussion material for Level 6 only — an institutional specimen of anti-mind-reading design.
+- **Subject restriction**: When teaching, introduce only the design thinking behind the mechanism; do not fabricate specific rescue achievements.
+- **Verification date / status**: 2026-12-10 / The mechanism continues to be promoted; effectiveness statistics are still lacking; remains downgraded.
+
+## C35 · The Justine Sacco Twitter incident (2013): 140 characters, eleven hours, and the whole world finished "reading" her character for her (formerly X10, included as downgraded)
+
+- **Downgrade label**: This card is **included as downgraded · material / discussion only** — the chain of facts is hard, but the person's intent rests only on her own account and cannot be independently verified; the "smoking gun" the onlookers read likewise cannot be verified. It serves only as discussion material on misreading in the text channel.
+- **One-sentence summary**: A public-relations executive posted a joking tweet before boarding a flight; during the 11-hour flight, when she could not get online, it was read by a global audience as a smoking gun of racism; her employer issued a statement condemning her before she landed, and she was fired immediately after.
+- **Chain of facts and sources**:
+  - On 2013-12-20, Justine Sacco, communications director at IAC, tweeted before boarding a flight to South Africa: "Going to Africa. Hope I don't get AIDS. Just kidding. I'm white!" She could not get online during the 11-hour flight; the tweet spread wildly, her employer IAC issued a statement condemning her before she landed, and she was fired immediately after.
+  - Afterwards she told Jon Ronson that her original intent had been to satirize white privilege without realizing it herself; Ronson's long-form piece in *The New York Times* (2015, later included in *So You've Been Publicly Shamed*) records in full the onlooking, the landing, the job loss, and the long-term consequences (IAC's public statement at the time; multiple media outlets' reporting on the firing and what followed).
+- **Popular version vs. verified result**: The onlookers' reading: "This tweet is the smoking gun of her character." Verified result: there was no facial expression, no voice, no baseline — only one sentence and the readers' expectations — and her intent was collectively "read as settled" by onlookers in the course of its spread; her original intent rests only on her own account and cannot be independently verified. What this case can teach is the channel itself: in text scenarios, confidence in "reading a person" should be at its lowest, yet the actions (firing, online abuse) happened fastest — corresponding directly to this course's appendix on reading text.
+- **What can be taught**: The sense of certainty you read, and the amount of information you actually have, run in opposite directions — the poorer the channel, the more your confidence should be adjusted downward.
+- **Evidence grade**: The chain of facts, B (authoritative long-form media reporting + the employer's public statement); the intent layer, C (one-sided self-report).
+- **Teaching use**: Discussion material for the appendix lesson (text communication) only; opening case.
+- **Subject restriction**: When teaching, discuss only the interpretive mechanism of text spreading; do not organize students to pass judgment on Sacco's character again.
+- **Verification date / status**: 2026-12-10 / Historical event; status stable; remains downgraded.
+## C36 · The Lindy Chamberlain Case (Australia, 1980–2012): "Not Like a Grieving Mother" — How a Demeanor Script Convicted Before the Physical Evidence Did
+
+- **One-sentence summary**: A nine-week-old baby girl disappeared from a campsite, and her mother said she had been taken by a dingo; her composure, her demeanor that did not fit the "grief script," and her religious background were read by the media and the public as cold-bloodedness, and she was convicted of murder in 1982; a royal commission dismantled the evidentiary basis, the conviction was quashed in 1988, and in 2012 a fourth inquest formally ruled that the baby had died in a dingo attack.
+- **Fact chain and sources**:
+  - On 1980-08-17, the Chamberlain family was camping at Uluru when baby Azaria disappeared from the tent; her mother said she had seen a dingo leaving the tent.
+  - The first inquest (1981, Coroner Denis Barritt) supported the dingo account and criticized the police investigation; a second inquest overturned that conclusion, Lindy was charged with murder, and her husband Michael with being an accessory after the fact. On 1982-10-29, Lindy was convicted of murder and sentenced to life imprisonment (the formal pillars of the conviction were forensic claims later overturned, such as the alleged "fetal blood" in the car).
+  - In 1986, Azaria's jacket was found by chance near a dingo lair, and Lindy was released; the Morling Royal Commission report of 1987-06-02 found serious doubt in the evidence for the original conviction; on 1988-09-15, the Northern Territory Court of Criminal Appeal quashed all convictions against both of them; compensation was 1.3 million Australian dollars.
+  - On 2012-06-12, at the fourth inquest, Coroner Elizabeth Morris ruled that Azaria had died after being attacked and taken by a dingo, apologized in court, and issued a corrected death certificate.
+  - The role of behavioral observation in this case: demeanor was never evidence presented in court — where it operated was in **the formation of suspicion and the public narrative**: Lindy's composure and her restraint in public interviews were widely interpreted as "indifference, not like a mother who had just lost her daughter," and her Seventh-day Adventist faith was played up as a suspicious background (including the false claim that "the name Azaria means sacrifice in the wilderness"); in a BBC archive program (2023 retrospective) she recounted that at her first interview the journalist had already judged her "not emotional enough." This layer is supported by contemporary opinion polls and later official and academic retrospectives, but **its actual weight with the jury cannot be quantified**, and when teaching, the two layers must be kept apart: the formal cause of the conviction was forensic evidence (later falsified), while demeanor was the amplifier that made the wrong narrative "sound plausible."
+  - Sources: the 2012 inquest ruling and correction of the death certificate (Coroner Elizabeth Morris, 2012-06-12): https://www.channel4.com/news/dingo-killed-baby-rules-australian-court ; the quashing of the convictions (1988-09-15) and the timeline of the four inquests: https://en.wikipedia.org/wiki/Disappearance_of_Azaria_Chamberlain (which indexes the original documents, including *Inquest into the death of Azaria Chantel Loren Chamberlain* [2012] NTMC 20; checking the originals before teaching is recommended); the BBC archive retrospective (the demeanor and trial-by-media portion, including the subject's own account): https://www.yerepouni-news.com/the-police-were-feeding-information-to-the-press-the-australian-mother-wrongly-convicted-of-murder/ (a republication page of the BBC original; the link to the BBC site itself is still to be checked and substituted).
+- **Popular claim vs. verified result**: Popular claim: "All of Australia could see something was wrong with her." Verified result: the final ruling rested on a reconstruction of the physical-evidence chain (the discovery of the jacket, the collapse of the forensic claims, later records of dingoes attacking humans); no official document lists "demeanor" as a basis for the conviction; on the contrary, the official conclusion amounts to a declaration that a mother whose way of grieving falls short of the standard proves nothing at all.
+- **Teachable points**: (1) Isomorphic with C17 (Knox) but more complete: grief-script bias + cultural/religious othering + trial by media, capped by an official final ruling 32 years later — the most complete international specimen of "conviction by demeanor"; (2) distinguish "failure at the evidence layer" (forensics) from "failure at the narrative layer" (demeanor interpretation) — when the two reinforce each other, correcting the error takes an entire generation; (3) look for the mundane explanation first: trauma responses and a religious view of fate can both make a bereaved person seem "too calm."
+- **Evidence grade**: the event chain is A (royal commission report, court order quashing the convictions, 2012 inquest ruling — all original institutional records); the "role of demeanor" link is B (contemporary/retrospective records in authoritative media such as the BBC + academic discussion, with no judicial document quantifying it) — **the "weight of demeanor" link is separately graded B, and must not be taught as "demeanor caused the conviction."**
+- **Teaching use**: main case for Level 0 (cultural calibration) / Level 4 (emotion ≠ lying), alongside C17 and echoing C16.
+- **Subject restriction**: teaching discusses only the mechanism by which suspicion formed and the structure of the evidence; do not lead students to make inferences about the demeanor of Chamberlain herself or of other bereaved people.
+- **Verification date / status**: 2026-12-10 / all proceedings final, status stable.
+
+## C37 · The Colin Stagg Case (United Kingdom, 1992–2008): After the Profile "Hit" — The Undercover Honey Trap and the Profile's Fate in Court
+
+- **One-sentence summary**: Rachel Nickell was murdered in a Wimbledon park, with no forensic evidence pointing to Stagg; because criminal psychologist Paul Britton's offender profile deemed him a "match," the police designed a five-month undercover "honey trap" operation to extract a confession; in 1994 Judge Ognall excluded all the undercover evidence and rebuked the police for framing him "by the grossest deception," and the prosecution dropped the case; the real killer, Robert Napper, pleaded guilty in 2008.
+- **Fact chain and sources**:
+  - On 1992-07-15, Nickell was stabbed to death in front of her 2-year-old son; media and public pressure was enormous, and 32 men were questioned.
+  - The police asked criminal psychologist Paul Britton to draw up an offender profile, concluded that Stagg, who regularly walked his dog in the park, matched the profile, and asked Britton to help design an undercover operation codenamed Operation Edzell: a policewoman using the name "Lizzie James" corresponded and met with Stagg for five months under the pretext of dating, trying to elicit statements from him relating to the murder. Stagg was held for about 13 months before trial.
+  - In 1994-09, at the Old Bailey, Judge Ognall ruled that the police had shown "excessive zeal" and framed the suspect by "deceptive conduct of the grossest kind," and excluded all the undercover evidence (also noting that Stagg's descriptions of the scene were far less close to the facts than the police had claimed); with no other evidence, the prosecution dropped the case and Stagg was released in court.
+  - In 2008, a cold-case DNA review identified Robert Napper (already serving a sentence for the 1993 Bisset mother-and-daughter case), who pleaded guilty to manslaughter on 2008-12-18; the same year Stagg received £706,000 in compensation from the Home Office, and the Metropolitan Police publicly apologized and acknowledged that he was completely innocent; a 2010 IPCC review said the original investigation involved "a series of bad decisions and errors."
+  - The role of behavioral observation in this case: this case is an institutional specimen of "profiling/behavioral interpretation" — here the profile was not a tool for ordering leads but a **suspect generator**: first the profile fixed on a person, then the undercover operation "produced" evidence according to the profile's script (things Stagg said to go along with his "lover" were interpreted as manifestations of a criminal mind). The judge's exclusion ruling and the IPCC review are the official level's repudiation of this way of reading people, fully documented and verifiable. Note also: Britton himself later said he did not agree with the fantasy content of the letters and had not known about it in advance — the profiler's exact role in the operation is contested, so when teaching, use the verifiable layer, "the police adopted the profile and designed the operation on its basis," and do not assign personal responsibility to either side.
+  - Sources: the full course of the case, Judge Ognall's exact words, and Napper's guilty plea (2008-12-18): https://en.wikipedia.org/wiki/Killing_of_Rachel_Nickell (including an index of court and IPCC sources); a compiled record of the IPCC review, the compensation, and the apology: https://world.jiken-db.com/en/cases/murder-of-rachel-nickell-investigative-failures-revealed-by-a-wrongful-prosecution-and-dna-reanalysis/ ; secondary academic discussion of the profile and the design of the undercover operation (a teaching-journal compilation, as background reading, not as a factual basis): https://www.essaycompany.com/essays/criminology/the-investigation-of-colin-stagg-murder-of-rachel-nickell-criminology-essay .
+- **Popular claim vs. verified result**: Popular claim: "The profiler spotted the pervert at a glance." Verified result: the profile hit an innocent man; what actually identified the real killer was a DNA review 16 years later.
+- **Teachable points**: (1) The correct ceiling on a profile's output is "investigative priority"; once it is treated as an identification, confirmation bias takes over the whole operation (compare C10, SPOT: the individual-scale version of institutionalized weak signals); (2) accommodating statements are not confessions: within an intimate-relationship script, people say things against their own feelings to please the other person — the most direct counterexample to "what you read out of someone is what they truly think"; (3) the brake of procedural justice: the judge's reasons for excluding the evidence are worth reading word for word.
+- **Evidence grade**: A (the court's exclusion ruling and the judge's exact words, the IPCC review, the compensation and apology, the record of the real killer's guilty plea); the link concerning the profiler's personal role is marked as contested (see the fact chain).
+- **Teaching use**: Level 1 (observation discipline: a profile is only a priority ordering) / Level 6 (integrated practice and ethics); together with C10 it forms the large and small scales of "institutionalized weak signals."
+- **Subject restriction**: teaching discusses only the methodological problems of profiling and the undercover operation; do not use this case as a "profiling is sometimes right too" two-sided teaching example to hedge — the official conclusion in this case is that the method was abused. Do not make any behavioral inferences about Stagg himself.
+- **Verification date / status**: 2026-12-10 / all proceedings final, status stable.
+
+## C38 · The Stefan Kiszko Case (United Kingdom, 1975–2007): Three Days of Interrogation Without a Lawyer, and a Man Who "Looked Like One"
+
+- **One-sentence summary**: 11-year-old Lesley Molseed was murdered; Kiszko, a tax clerk with a learning disability, was fixed on out of "he's that type" suspicion, confessed after three days of intensive interrogation with no lawyer present, and was sentenced to life imprisonment for 16 years; medical evidence that could have proved his innocence was suppressed at the time by investigators; his conviction was quashed in 1992, and in 2007 the real killer, Castree, was convicted on DNA.
+- **Fact chain and sources**:
+  - On 1975-10-05, Molseed disappeared in Rochdale; three days later her body was found on moorland.
+  - The starting point of the suspicion falling on Kiszko was "persona fit": four girls identified him as having exposed himself (they later admitted fabricating this, and two of them were cautioned for perjury), and his "odd hobby" of recording car registration plates was read as suspicious. He was arrested on 1975-12-21; his request for his mother to be present was refused, no lawyer was present, and after days of interrogation he confessed, then immediately retracted it, saying it had been coerced.
+  - On 1976-07-21, Leeds Crown Court convicted him by a 10:2 majority and sentenced him to life imprisonment. His defense lawyer, without his consent, switched to a diminished-responsibility defense, in conflict with his consistent insistence on his innocence.
+  - The key fact: the semen on the victim's clothing contained sperm, while Kiszko, because of an endocrine condition (related to Klinefelter syndrome), could not produce sperm — this exculpatory evidence was suppressed at the time by members of the investigation team and never given to the defense or the jury. When the case was reopened in 1991 the evidence came to light; in 1992-02 his conviction was quashed and he was released; he had developed schizophrenia in prison and died in 1993-12, aged 41.
+  - In 2006, DNA taken from Castree in connection with another case matched the semen sample from the time; on 2007-11-12, Bradford Crown Court convicted him of murder, with a minimum term of 30 years.
+  - The role of behavioral observation in this case: this case contains no "people-reading technique"; what it contains is the most primitive form of people-reading — **substituting persona and demeanor impressions for an evidence threshold**: "odd, withdrawn, looks like that type" directed all interrogation resources at him; and the "confession" the interrogation produced was then treated as confirmation of the initial impression. It forms a pair with C40 (Perez): interrogation is not a neutral conduit for discovering the truth; it produces the output the interrogator expects, especially with a mentally vulnerable subject (Kiszko's mental age was markedly below his actual age; sources give differing figures, roughly at a child's level, so do not cite a specific number when teaching).
+  - Sources: the University of Exeter Evidence Based Justice Lab innocence archive (fact chain and timeline, an academic institution's archive): https://evidencebasedjustice.exeter.ac.uk/case/stefan-kiszko/ ; Castree's conviction (2007-11-12) and a case retrospective (a republication compiling BBC News reporting): https://www.thefreelibrary.com/At+last%2c+justice+for+Lesley%2c+32+years+after+brutal+crime.-a0171199252 .
+- **Popular claim vs. verified result**: Popular claim: "He confessed himself — how could he have been wronged?" Verified result: the retrial and the real killer's conviction have nailed down the facts — the confession occurred with no lawyer, no family member, and a promise that "confess and you can go home"; and at the time there existed an undisclosed piece of **exculpatory physical evidence**. The probative force of a confession depends on how it was produced, which is exactly the checking order Level 5 teaches.
+- **Teachable points**: (1) Where suspicion starts determines where resources go: "looks like that type" is the cheapest and most dangerous hotspot; (2) the checklist of conditions that generate false confessions (vulnerable subject, no lawyer, long duration, release dangled as bait) is the mirror image of Level 5 questioning technique; (3) the suppressed exculpatory evidence is a reminder: observation and impressions always rank behind verifiable physical evidence.
+- **Evidence grade**: A (the appeal quashing the conviction, the judgment convicting the real killer, the university innocence-archive laboratory's compiled index of official records); the specific figures for "mental age" differ across sources and have been treated as doubtful, not to enter the teaching line.
+- **Teaching use**: the main negative case for Level 5 (questioning technique); taught alongside C40 as "interrogation produces confessions."
+- **Subject restriction**: the victim was a minor; when teaching, discuss only procedure and evidence structure, without dwelling on case details; do not make retrospective behavioral inferences about "how Kiszko behaved at the time."
+- **Verification date / status**: 2026-12-10 / all proceedings final, status stable.
+
+## C39 · Toshikazu Sugaya · The Ashikaga Incident (Japan, 1990–2010): A Judge Apologizing to the Defendant in Court
+
+- **One-sentence summary**: A 4-year-old girl was murdered, and kindergarten bus driver Toshikazu Sugaya confessed under an early DNA test "match" and high-pressure interrogation, was sentenced to life, and served 17 and a half years; after new DNA testing excluded him he was granted a retrial, and in 2010 the Utsunomiya District Court found him not guilty, with the presiding judge bowing and apologizing in court — the court admitted it had "not listened to his true voice."
+- **Fact chain and sources**:
+  - In 1990-05, 4-year-old Matsuda was abducted and murdered in Ashikaga, Tochigi Prefecture; Sugaya was her kindergarten bus driver, and in 1991 he was arrested on the basis of early DNA testing (the MCT118 probe method).
+  - Sugaya confessed during interrogation (and later retracted it), and his confession became one of the pillars of the conviction; in 1993 he was sentenced to life at first instance, the Tokyo High Court and the Supreme Court successively upheld it, and the conviction became final in 2000.
+  - In 2008 the Tokyo High Court decided on a retrial and re-testing: re-examined by modern methods, the DNA in bodily fluid on the victim's clothing did not match Sugaya. On 2009-06-04 Sugaya was released (having served 17 and a half years).
+  - On 2010-03-26, the Utsunomiya District Court acquitted him at retrial: it found that the original DNA test result had been inaccurate, that the prosecutors' post-indictment interrogation had been unlawful, and that Sugaya's confession was "wholly lacking in credibility, plainly false"; Presiding Judge Sato apologized in court (according to the Japan Federation of Bar Associations statement; some English reports render the name as Masanobu Sato — when teaching, follow the JFBA wording). The prosecution did not appeal, the acquittal became final, and he later received about 80 million yen in criminal compensation. The real killer has still not been caught.
+  - The role of behavioral observation in this case: isomorphic with C38 but with an added layer of **technical authority**: the early DNA test's "scientific match" fixed the suspect first, the confession was then produced by interrogation, and the two endorsed each other, so that for 17 years the court "could not hear" the defendant's denials — what the retrial judgment names is precisely the unlawfulness of the interrogation and the falsity of the confession. It demonstrates this: when an interrogation subject faces a conclusion announced as "scientific ironclad evidence," all of his denials, wavering, and compliance will be read as signs of a guilty conscience or as stages of confessing, not as cries for help.
+  - Sources: the Japan Federation of Bar Associations (JFBA) statement on the retrial acquittal (2010-03-26, including the judgment's key points and the judge's exact words of apology): https://www.nichibenren.or.jp/en/document/statements/20100326.html ; the Exoneration Record innocence archive (a compilation of the timeline and the path to correction): https://exonerationrecord.org/exonerated/toshikazu-sugaya/ .
+- **Popular claim vs. verified result**: Popular claim: "Japanese wrongful convictions are overturned by DNA." Verified result: DNA was only the tool of correction; the retrial judgment also found **the interrogation procedure unlawful and the confession not credible** — teaching only the DNA would miss this case's real value for a people-reading course: a confession is a function of interrogation conditions, not a readout of an inner state.
+- **Teachable points**: (1) How the twin pillars of "scientific evidence + confession" contaminate each other (compare C38's "impression + confession"); (2) a subject's compliance, changes of story, and silence during interrogation carry no information about truth or falsity — look at the interrogation conditions first, then at the confession's content (Level 5); (3) the form institutional correction takes: a judgment that admits the error in its own text is one of the weightiest texts available when teaching "the ceiling of evidence."
+- **Evidence grade**: A (the key points of the retrial acquittal judgment, in the Japan Federation of Bar Associations' formal statement; the innocence archive's compiled record).
+- **Teaching use**: one of the main cases for Level 5 (questioning technique); also usable at Level 0 to teach "how authority (scientific/institutional) amplifies a wrong reading."
+- **Subject restriction**: the victim was a young child; when teaching, discuss only procedure and evidence structure, without dwelling on the case; the real killer has not been caught, so do not lead students to make suspicion inferences about any living person.
+- **Verification date / status**: 2026-12-10 / the acquittal is final; the real killer is unknown, and the status is stable as stated in this card.
+
+## C40 · The Thomas Perez Jr. Case (United States, 2018–2024): The Father Was Alive — The "Confession" Read Out by 17 Hours of Interrogation
+
+- **One-sentence summary**: Perez reported to the police that his 71-year-old father was missing; on the basis of a small bloodstain in the house and one alert by a cadaver dog, the police turned their suspicion on the reporter himself, and over 17 hours of interrogation (falsely claiming they had found his father's body, threatening to euthanize his dog, refusing him his psychiatric medication), in his breakdown he made statements treated as a "confession" and attempted suicide in the interrogation room; his father was at that moment waiting for a flight at Los Angeles International Airport. In 2024 the city settled his federal civil-rights suit for $898,000.
+- **Fact chain and sources**:
+  - On 2018-08-07, in Fontana, California, USA, his father took the dog out to get the mail and did not return; the dog came home on its own; the next day Perez reported him missing.
+  - After searching the house, on the basis of a small bloodstain and an alert by a volunteer cadaver dog (the substance was never laboratory-confirmed), the police turned the reporter into a suspect and interrogated him at the station for about 17 hours: not allowing him to sleep, refusing him access to his depression/asthma/hypertension medication, falsely claiming his father had been stabbed to death, and bringing his dog into the interrogation room saying it would be euthanized for having "witnessed a murder."
+  - Federal District Judge Dolly Gee wrote in her ruling, on the basis of the interrogation video, that he pulled at his own hair, struck himself, and tore at his shirt while officers laughed nearby; the judge found that "a reasonable jury could conclude that the officers inflicted unconstitutional psychological torture on Perez."
+  - In his breakdown he "apologized" to his father and sister, which the police recorded as a confession; left alone, he attempted to hang himself with a shoelace, was taken to hospital, and was placed on an involuntary psychiatric hold. His sister then told the police: their father had been waiting for a flight at LAX all along and had flown to Oakland that day to visit relatives. Perez was never charged. In 2024-05, the City of Fontana settled for $898,000 (the settlement included no admission of fault by the city); none of the officers involved received internal discipline (according to reporting at the time of the settlement).
+  - The role of behavioral observation in this case: the people-reading element here has two layers, both pinned down by court documents: (1) **the trigger layer** — a bloodstain (unconfirmed) + a dog alert (a weak signal) were treated as an established murder, and the reporter was then treated according to the "suspect script" (a mirror of the Moab case in C16: the reporter/associated person is assigned a role by first impressions); (2) **the interrogation layer** — the subject's breakdown, visible to the naked eye on video (pulling his hair, striking himself, tearing his clothes), was not read as a "must stop" signal but instead as a progress indicator that the pressure was working. The judge's ruling amounts to official confirmation: what this way of reading produced was not the truth but compliance.
+  - Sources: a compilation of the key points of Federal Judge Dolly Gee's ruling and the settlement ($898,000, 2024-05), including quotations from the ruling: https://policefundingdatabase.org/explore-the-database/settlements/?page=11&sort=largestsettlement (the Legal Defense Fund police settlements database, Fontana entry); a republication of the original reporting on the ruling quotations and the case (Reason, 2024-05-28, citing the San Bernardino Sun's original reporting and the text of the ruling): https://reason.com/2024/05/28/california-man-gets-900000-settlement-for-psychological-torture-during-17-hour-police-interrogation/ .
+- **Popular claim vs. verified result**: Popular claim: "American police may legally trick people in interrogation, so it is common knowledge that confessions are unreliable." Verified result: what is special about this case is that **even the "murder" itself did not exist** — it controls the variables to the limit: when the case facts are zero, interrogation still produced a "confession." This is the cleanest modern sample available for teaching false confessions, with the whole process on video, reviewed segment by segment by a judge and written into a ruling.
+- **Teachable points**: (1) Interrogation output = f(interrogation conditions); examine the conditions first, then talk about the content (with C38 and C39 it forms a trio across the British, Japanese, and American jurisdictions); (2) breakdown behavior (self-harm, tearing clothes, incoherence) is a stop signal, not evidence of a "guilty conscience" or of being "dramatic" — the interrogation-room version of the Othello error; (3) once a weak signal (a dog alert, an unconfirmed bloodstain) is institutionally accepted, it self-reinforces into "fact" — the same mechanism as C10.
+- **Evidence grade**: A (the key points of the federal court's ruling + the settlement record; the interrogation video was reviewed by the judge); the portion on "no officer was disciplined" is at the level of media reporting at the time of the settlement and should be marked as reporting-level when taught.
+- **Teaching use**: the modern main case for Level 5 (questioning technique); the interrogation-room version when teaching the Othello error at Level 4.
+- **Subject restriction**: teaching discusses only interrogation conditions and signal misreading; do not use clips of the interrogation video as practice material for "recognizing breakdown/a guilty conscience" and analyze the subject frame by frame.
+- **Verification date / status**: 2026-12-10 / the civil settlement is final, with no criminal charges; status stable.
+
+## C41 · Project Servator (United Kingdom, 2014– ): SPOT's "Cousin" — Behavioral Detection Has Evaluation Data This Time, and Then What (Downgraded Inclusion)
+
+- **Quality tier**: **Not refined (downgraded card · material/discussion only)** — the project facts are verifiable, but the key link, "behavioral observation is effective," has no isolated measurement; its value in inclusion lies in training evaluation-reading, not in its conclusion.
+- **One-sentence summary**: In 2014 the City of London Police launched Project Servator: unpredictable deployments + trained officers using behavioral observation (officially described as identifying "the signs given off by those planning or preparing crime") to decide whom to stop and search; the first peer-reviewed empirical study, in 2025 (UCL, Marchment & Gill), showed that its stops had a higher "positive outcome rate" than ordinary stops; a police-commissioned evaluation (2019) put the positive rate at 37% against a national average of 17%. This is the most important follow-up sample of an institutional behavioral-detection case since C10 (SPOT) — but what it proves is far narrower than what is publicized.
+- **Fact chain and sources**:
+  - Servator was developed by the UK Centre for the Protection of National Infrastructure (CPNI, now NPSA) together with the City of London Police, deployed in the City from 2014, and later expanded to more than 20 UK police forces and a few overseas forces.
+  - The mechanism was deliberately designed to differ from SPOT: deployment times and places are unpredictable (to create uncertainty and amplify the risky behavior of those with intent), and behavioral observation is only one of the links triggering "engagement and stop-and-search," layered with mixed uniformed/plainclothes officers, CCTV, ANPR, and public publicity.
+  - The commissioned evaluation (Leicester/Cranfield, Baines, 2019, commissioned by CPNI): in 2018/19 about 37% of Servator stops produced a positive outcome (seizure of contraband, arrest, etc.), against a national average for ordinary stops of about 17%; participating forces averaged about 74 arrests per month (16 forces combined) and about 201 intelligence reports per month.
+  - The first independent empirical study (Marchment & Gill, *Security Journal*, 2025): comparing 510 Servator stops and 3,488 ordinary stops in the City of London in 2015–2017, it concluded that Servator stops were "more efficient" (a higher positive outcome rate), including a subsample comparison of stops triggered "solely by suspicious behavior."
+  - The role of behavioral observation in this case: behavioral observation is one component of the whole deployment, and **existing evaluations cannot separate its contribution from the other components (the deterrence of unpredictable deployment, officer experience, CCTV coverage density)**; moreover, the positive outcomes are overwhelmingly seizures of drugs and weapons and general crime, and the public data contain no verified record of "detecting a terrorist plot" — the same base-rate problem as SPOT has not been squarely answered in the public evaluations. The commissioned evaluation was funded by the project's governing body (CPNI) and is welcomed and cited by the project side; by the isomorphic logic of this course's PEG global rule, the interest link must be marked.
+  - Sources: the Marchment & Gill (2025) abstract (PubMed): https://pubmed.ncbi.nlm.nih.gov/39850958/ ; the commissioned evaluation's conclusions and the 37%/17% figures (University of Leicester press release, including information on the commissioning body, CPNI): https://le.ac.uk/news/2019/december/17-servator ; the full commissioned evaluation report (Baines, 2019): https://le.ac.uk/-/media/uol/docs/news/project-servator-report.pdf .
+- **Popular claim vs. verified result**: Popular claim (the project's publicity line): "Behavioral detection has been proved effective this time, with twice the success rate of ordinary stops." Verified result: what has been proved is "a higher hit rate for stops under this deployment combination," not "officers can read criminal intent from behavior"; the hit-rate metric itself is also affected by the stop threshold and the deployment area. Teaching it as a reversal of SPOT would be committing C10's lesson all over again.
+- **Teachable points**: (1) How to read an institutional evaluation: ask first "what is the definition of a positive outcome, what is the comparison group, who funded it, and which component's contribution was separately measured"; (2) "efficient stops" and "effective behavioral detection" are two different propositions, and publicity often substitutes the former for the latter; (3) it gives C10 a non-simple sequel: institutional learning is real (the design absorbed some lessons), but the evidence ceiling is equally real.
+- **Evidence grade**: project facts B (official and university news); efficacy claim C (commissioned evaluation, interest-linked) / research evidence B (2025 peer-reviewed, but covering only stop outcomes, without isolating the behavioral component).
+- **Teaching use**: discussion material only, for the close of Level 4 or for Level 6, taught against C10 as "how a follow-up institution responded to failure, and where the evidence stops."
+- **Subject restriction**: an institutional case with no individual subject; when teaching, do not cite Servator's stop hit rate as evidence that "behavioral detection effectively identifies lying/crime."
+- **Verification date / status**: 2026-12-10 / the project is still running, and the figures are on a 2015–2019 basis; check the latest evaluation before teaching.
+## C42 · China Everbright Bank, Ningbo Branch: A Teller Stops an 180,000-Yuan Cash Withdrawal on "An Anxious Expression"
+
+- **Scenario**: everyday life (bank branch / telecom-fraud dissuasion)
+- **One-sentence summary**: An elderly man came to the bank to withdraw early 180,000 yuan in fixed-term deposit certificates and take the cash away; the teller noticed his anxious expression and asked one more question about the purpose, thereby seeing through a "grandson in a car accident" scam and calling the police to stop the loss.
+- **Fact chain and sources**:
+  - On the morning of 2023-10-20, an elderly customer came to a Ningbo branch of China Everbright Bank and asked to withdraw early two fixed-term deposit certificates totaling 180,000 yuan and take the cash away; the teller noticed the old man's anxious expression and carefully asked about the purpose of the withdrawal (reported in the *Ningbo Daily*, 2023-12-25, page A05, by reporter Xu Wenyan, correspondent Zou Lin, et al.).
+  - The old man said: that morning the landline at home had received a call saying his grandson had been in a car accident and was being resuscitated in hospital, needing 190,000 yuan for surgery; the caller repeatedly stressed the urgency and told him to deposit the cash into a designated **personal account** at a certain bank.
+  - After analysis, branch staff concluded it was a typical telecom scam (the suspicious points: a stranger's call claiming a family member was in trouble and demanding urgent payment, the payee being a personal account rather than the hospital's corporate account, cash only), and immediately reported it to the counter manager and the supervising branch president; the old man at first did not believe the advice and insisted on withdrawing the cash, so the branch called the police. After arriving, the officers both persuaded and educated him and, through the public security system, contacted the old man's son to verify; the old man finally realized he was being scammed and gave up the withdrawal.
+  - Verification basis: the original page of the *Ningbo Daily*, 2023-12-25, page A05 (a party newspaper): http://daily.cnnb.com.cn/nbwb/images/2023-12/25/A5/nbwb20231225A5.pdf
+- **The role of behavioral observation in this case**: **It worked (at trigger level)**. Only one step did the work: the teller treated "anxious expression + unusual manner of cash withdrawal" as a **questioning trigger** and asked one more question about the purpose. What settled the matter and stopped the loss were all verifiable actions — checking the nature of the receiving account, calling the police, contacting a family member to verify. No step was "judging from his expression that he was being scammed."
+- **Popular claim vs. verified result**: In short videos, such incidents are often told as "the teller saw through the scam at a glance." Verified result: what the teller saw through was not the person but the **transaction structure** (personal account, cash, urgency script); the anxiety was only responsible for making her open her mouth and ask.
+- **Quality**: **Refined**. A provincial party-newspaper reporter's report, with the time, amount, script, and handling chain complete; the behavioral link (anxious expression → questioning) is in the body of the report itself, not an after-the-fact embellishment.
+- **Evidence grade**: the event is A (original party-newspaper report); "anxiety triggered the questioning" is a fact of the handling process, not a claim about signal efficacy, and is not given a signal grade.
+- **Teaching use**: a positive contrast card for Level 1 (observation discipline) in an everyday scenario: the correct output of observation is "ask one question," not "make a judgment."
+- **Subject restriction**: this card teaches the counter process of "abnormal state → open one's mouth and verify"; **do not use this card in reverse to vet withdrawing customers for truthfulness** — the mundane explanations for anxiety (urgent need for money, a sick family member) far outnumber being scammed, and when teaching the card, the false-alarm rate must be given at the same time.
+- **Verification date / status**: 2026-12-10 / the event is concluded, status stable.
+
+## C43 · AI Face-Swap Video Scam of 4.3 Million Yuan: "Seeing Is Believing," Industrially Exploited
+
+- **Scenario**: everyday life (fraud self-protection / video calls)
+- **One-sentence summary**: The legal representative of a Fuzhou technology company "saw with his own eyes" on a WeChat video call that the person opposite was his friend himself, and transferred 4.3 million yuan without verifying receipt; the other party's face and voice were both AI face-swap and voice-cloning forgeries.
+- **Fact chain and sources**:
+  - At about 11:40 on 2023-04-20, Mr. Guo, legal representative of a technology company in Fuzhou, received a WeChat video call from a "friend," who said he was bidding on a project out of town and needed 4.3 million yuan in bid security passed through Guo's company account, then sent a screenshot of a bank transfer slip; based on his trust in his friend and the "confirmation with his own eyes" in the video, Guo did not wait to verify receipt and at 11:49 transferred 4.3 million yuan in two payments (bulletin of the Baotou Municipal Public Security Bureau's telecommunications network crime investigation bureau, published 2023-05-08 via "Ping'an Baotou").
+  - Guo afterwards telephoned his real friend and only then discovered he had been scammed; Fuzhou police asked Baotou police and the bank to stop payment, intercepting 3.3684 million yuan in about 10 minutes, with the remaining 931,600 yuan still being pursued at the time.
+  - Xinhua's "Xinhua Viewpoint" reported the case on 2023-06-08 and at the same time published the public security organs' assessment: online claims such as "the success rate of AI scams is close to 100%" were untrue, and the number of such cases nationwide at the time was limited, but the trend warranted close attention.
+  - Verification basis: the Xinhua "Xinhua Viewpoint" report (Xinhua copy republished by China Securities Network): https://news.cnstock.com/news,bwkx-202306-5073425.htm ; the CNNIC Anti-Phishing Working Group feature (carrying the details of the Baotou police bulletin and source annotations): https://www.ps.ac.cn/research/phishing/deepfake-phishing.html
+- **The role of behavioral observation in this case**: **Misread (exploited)**. This case has no technical problem of "reading a signal wrong" — the victim's perceptual system itself was breached by forged input: face and voice, the two strongest channels of everyday trust, were synthesized at the same time. What broke through him was not insufficient powers of observation but the **absence of verification actions**: no call-back to confirm, no verification of receipt, no question about a detail only the real person would know.
+- **Popular claim vs. verified result**: Popular claim: "From now on, even watching video will require microexpressions to see through AI." Verified result: the defense the police give has never been face-reading but **out-of-channel verification** — hang up and call back on the original number, ask about an agreed detail, confirm receipt (the line of the Ministry of Public Security's Cyber Security Bureau advisories). In the face of synthesized input, the signal-reading route must yield priority to the verification route.
+- **Quality**: **Refined**. Dual sources, a public security bulletin + an original Xinhua report, with consistent times, amounts, and stop-payment figures.
+- **Evidence grade**: the event is A (public security bulletin + national news agency); "the video channel can be synthetically forged" is a fact about the modus operandi confirmed by the bulletin.
+- **Teaching use**: a Chinese mirror card for the appendix lesson (text/online communication) and Level 4: set against C18 (the Watts case) — one is "a signal embellished after the fact," the other is "a signal forged in advance."
+- **Subject restriction**: this card's subject is the scam technique and the verification process; **do not teach this card as "how to read AI tells from a video"** — "tell-reading" such as blink frequency and lip-sync alignment has an extremely short shelf life and no stable evidence, and when teaching it may be used only as an argument for "why verification takes priority over observation."
+- **Verification date / status**: 2026-12-10 / no later public bulletin on recovery progress has been seen since the bulletin; when teaching, state the stop-payment figures as given in this card.
+
+## C44 · Anti-Fraud Dissuasion in Yuexiu District, Guangzhou: She Hid in a Room and Would See No One; What the Officers Read Was a "State"
+
+- **Scenario**: everyday life (anti-fraud dissuasion / impersonating public security, procuratorate, and court officials)
+- **One-sentence summary**: The National Anti-Fraud Center warned that an elderly woman was being scammed by people impersonating public security, procuratorate, and court officials; officers had 14 calls hung up on, and after arriving at her home her husband firmly insisted she had "received no scam call" while the woman herself shut herself in a room and refused to meet them; the officers judged from this that the two had been deeply brainwashed, did not leave, and in the end saved more than 5 million yuan before the transfer.
+- **Fact chain and sources**:
+  - The anti-fraud center of the Yuexiu District Branch of the Guangzhou Municipal Public Security Bureau received a warning from the municipal anti-fraud center: a woman, Zhou, was suspected of having clicked a fraud-linked link in a scam impersonating public security, procuratorate, and court officials (published in the "Fraud Prevention" feature on the Guangzhou Municipal Public Security Bureau's official website).
+  - On their way to her residential compound, officers kept calling and could never get through; before going to her door, officers from the Liuhua Police Station made about 14 calls, all hung up on. After they knocked, Zhou's husband firmly stated that his wife had received no scam call and was not in contact with anyone; Zhou herself stayed shut in a room the whole time and refused to meet the officers.
+  - The officers did not accept the surface conclusion of "nothing is wrong": while continuing to explain the impersonation technique to the husband, they contacted the elderly couple's son to come home — according to the handling officers' own account of their experience, some victims will tell the truth only with family present. With the son about to arrive and continued persuasion, the old woman finally told the truth: as the scammers had instructed, she had concentrated more than 5 million yuan of savings in her name into one bank card and opened mobile banking, and the officers had knocked just as she was about to transfer. A bank check showed the account funds untouched to the last cent.
+  - Verification basis: the Guangzhou Municipal Public Security Bureau's official website (the Yuexiu District Branch anti-fraud center and Liuhua Police Station officers' own account of the handling process): https://gaj.gz.gov.cn/gaxw/ztbd/ffzp/content/post_8641701.html
+- **The role of behavioral observation in this case**: **It worked (state recognition)**. What the officers read was not "whether she was lying" but a behavioral pattern — **avoidance of contact itself** (hanging up 14 calls, refusing to meet, the family unanimously denying) is, in anti-fraud handling experience, a typical state marker of "having been deeply brainwashed"; the correct handling is not to question harder but to **upgrade the support structure** (insist on staying + bring in family). Note the causal line: what triggered the visit was a system warning (data); what behavioral observation determined was the degree of persistence in "not giving up the dissuasion."
+- **Popular claim vs. verified result**: The popular narrative loves to tell of "officers with piercing eyes seeing through the scam." Verified result: the seeing-through relied on the National Anti-Fraud Center's warning data; the officers' professional move was to correctly interpret "the whole family denying it" as a **risk signal rather than an exclusion signal** — the exact mirror image of the Othello error: ordinary people take denial for innocence, while handlers know that a deeply scammed person's denial is precisely the symptom.
+- **Quality**: **Refined**. Originally published on a public security organ's official website, including the named handling officers' own accounts and the complete handling chain; the line "will tell the truth only with family present" is the officers' experiential account (grade C line) and is separately marked in the card.
+- **Evidence grade**: the event is A (public security official website); the handling-experience portion is C (the handlers' own account).
+- **Teaching use**: a positive card for Level 1 (observation discipline) and Level 6: the output of observation can be "adjust the handling strategy," not necessarily a judgment; with C42 it forms a pair, "trigger a question / persist in handling."
+- **Subject restriction**: this card's state recognition may be used only in **protective dissuasion** scenarios (stopping a property loss in progress); do not transfer the reading "avoidance/denial = something is wrong" to vetting ordinary people for truthfulness — in non-scam scenarios, refusing to communicate has a great many mundane explanations.
+- **Verification date / status**: 2026-12-10 / the event is concluded, status stable.
+
+## C45 · Guangzhou Baiyun Airport Customs: After "Hesitant Steps, Evasive Eyes" Comes Inspection, Not Conviction
+
+- **Scenario**: everyday life (port clearance / public-service screening, involving a criminal seizure)
+- **One-sentence summary**: During supervision of an inbound flight, a Baiyun Airport customs officer noticed a traveler with hesitant steps and evasive eyes; after questioning and screening he was handed over to the anti-smuggling department, and under medical supervision he expelled 83 drug pellets, identified as 1,085 grams of cocaine.
+- **Fact chain and sources**:
+  - According to a message from the General Administration of Customs' "Customs Release": recently (reported 2026-12-02), while supervising an inbound flight, an officer of Baiyun Airport Customs, subordinate to Guangzhou Customs, found a traveler whose steps were hesitant and whose eyes were evasive during clearance; after questioning and screening, the officer on the scene preliminarily judged him suspected of concealing drugs inside his body and handed him over to the customs anti-smuggling department.
+  - The traveler was sent to a designated medical institution for examination and supervised expulsion, expelling in total 83 cylindrical objects wrapped in milky-white plastic film; technical institution identification confirmed them as the drug cocaine, with a total weight of 1,085 grams. At the time of reporting the man had been criminally detained and the case was under further investigation.
+  - A similar precedent at the same port (reported 2025-07-25): an officer found a traveler behaving suspiciously and looking panicked; after further investigation he expelled in two batches 70 drug pellets, 1,387.45 grams of cocaine — an isomorphic handling chain.
+  - Verification basis: the General Administration of Customs' "Customs Release" message (full text checked via a China.com republication): https://news.china.com/socialgd/10000169/20261202/49927989.html ; the similar precedent: https://news.china.com/socialgd/10000169/20250725/48654272.html
+- **The role of behavioral observation in this case**: **It worked (screening trigger)**, and it is the type this course most needs to make clear: the output of observation is not a conclusion but **one legally authorized verification** (questioning → handover → medical examination → physical-evidence identification). Set against C10 (SPOT): with the same kind of weak signal, "evasive eyes," SPOT's failure lay in institutionalizing the signal directly into a screening determination; in this case's chain the signal is only responsible for "taking one more look," and what settles the case is the 1,085 grams of physical material expelled. The difference is not in the signal but in whether what follows the signal is verification or determination.
+- **Popular claim vs. verified result**: Headlines of customs bulletins are often written as "evasive eyes gave him away." The verified line: the verb chain in the bulletin original is "noticed an abnormality → questioning and screening → preliminarily judged suspicion → handover → examination and identification"; the "giving away" happened at the examination stage, not the eyes stage; and such bulletins report only seizure cases, not the base number of "evasive eyes but nothing found on inspection" — when teaching, this selective-reporting base-rate reminder must be given proactively.
+- **Quality**: **Refined (with a status note)**. The original source is an official customs release channel and the fact chain is complete; but this card was checked against a republished text and the archived original of the official release was not opened (already entered in the source-quality upgrade review, see gap-registry G06), and **the case is still under investigation and has not been adjudicated by a court** — the scope of teaching is limited to the procedural chain of "observation → verification → physical evidence," without prejudging the person's criminal liability.
+- **Evidence grade**: the event is B (official release, checked via republication by one national news portal); this card makes no claim whatsoever about the signal efficacy of "evasive eyes."
+- **Teaching use**: taught at Level 4 against C10 (SPOT): a pair of positive and negative samples with the same signal and different handling chains.
+- **Subject restriction**: this card may be used only to teach "the trigger positioning of a signal in a scenario with authorized verification"; **do not use this card as evidence that "evasive eyes are an effective lie/drug detection signal,"** and do not transfer it to everyday interpersonal judgment without verification authorization.
+- **Verification date / status**: 2026-12-10 / **the case is under investigation and undecided; if it has been adjudicated by the time of teaching, it must be checked and updated**.
+
+## C46 · University Counselor Psychological-Crisis Intervention: The Output of Reading a State Is Referral, Not Judgment (Originally CN5, Downgraded Inclusion)
+
+> **Downgraded card · material/discussion only**: the source is a counselor's first-person case account in a university official institution's column, with no independent third-party reporting to cross-check it; for discussion material only, not to be cited as efficacy evidence that "the intervention worked" (following the downgraded-card line of C21–C23).
+
+- **Scenario**: everyday life (campus / psychological-crisis intervention)
+- **One-sentence summary**: A female university student broke down emotionally in class and expressed suicidal thoughts; the counselor drew on baseline information accumulated from everyday observation (being solitary, taciturn, weak family support, her pattern of getting along with classmates), intervened on the spot jointly with the psychological center, arranged for dormitory classmates to take turns accompanying her, and contacted her parents to take her for medical care; by the end of the semester the student's condition had improved.
+- **Fact chain and sources**:
+  - The case was published in the "Counselors Speak" column on the official website of the Student Affairs Office of Chongqing College of Humanities, Science and Technology (a case account by counselor He Xu, published 2023-05, the event occurring in 2019-11): the student, Xiaolin, booked a psychological consultation online and indicated that she currently had suicidal thoughts; that evening in class she suddenly broke down emotionally, could not control herself, and vented loudly, crying and shouting in the corridor.
+  - The counselor and a teacher from the psychological center arrived and intervened on the spot, talking with her for about 1 hour; afterwards they arranged for the class psychological committee member, student leaders, and dormitory classmates to keep an eye on her mental state and behavioral characteristics at all times and take turns accompanying her so she would not be alone, and collected high-risk items such as scissors and fruit knives; at the same time they discreetly learned from her dormitory classmates about her life, sleep, and socializing, and contacted her parents to report the risk and discuss taking her for medical care. Accompanied by her parents, the student sought help from a professional doctor, and after the winter break she was basically stable and able to study and sleep normally.
+  - The case account's own summary of experience: "judge through multiple sources of information such as the student's emotional state, sleep, and diet, and also keep constant attention on the student's social-media feed, QQ status, and the like, to detect early the signs of psychological problems appearing"; "when encountering a student with emotional or behavioral abnormality, calmly collect information from all sides and, combining relevant knowledge, assess promptly."
+  - Verification basis: the original case text on the official website of the Student Affairs Office of Chongqing College of Humanities, Science and Technology: http://xsc.cqrk.edu.cn/2023_05/19_15/content-34942.shtml
+- **The role of behavioral observation in this case**: **It worked (state recognition and risk assessment)**. Here what observation targets is **state change and risk level**, not truth or falsity: baseline information (her usual solitariness, taciturnity, and family communication pattern) is used to judge "how high the background risk of this breakdown is, and which level of support to mobilize," and the handling output is accompaniment, information gathering, and referral for medical care — completely isomorphic with the handling principles for this course's psychological committee member scenario.
+- **Quality**: **Not refined (downgraded inclusion)**. The source is a case account in a university official institution's column; the event and handling details are specific and not low in credibility, but it is an **institution's first-person account**, with no independent third-party reporting to cross-check it; for discussion material only, not to be cited as efficacy evidence that "the intervention worked."
+- **Evidence grade**: the event is C (institution official website's own account); the intervention process is consistent with current university psychological-crisis intervention norms and can be used for process discussion, not as outcome evidence.
+- **Teaching use**: discussion material for Level 6 (integrated practice and ethics): drawing a positive boundary for "reading a state" — being able to read a state ≠ being able to read truth or falsity; the former's output is help, while the latter is capped in this course at "worth asking about."
+- **Subject restriction**: **this card's subject is a student seeking help / in crisis; when teaching, do not lead students to conduct "risk label" style vetting of classmates around them** — the sole legitimate output of observation in this card is initiating support and referral, in intertextual relation with the all-society scenario application table in SKILL.md.
+- **Verification date / status**: 2026-12-10 / a stock case, status stable.
+
+## C47 · The Leshan Pillow Written in Blood: The Delivery Rider "Felt It Was a Cry for Help," and Then He Called the Police (Originally CN6, Downgraded Inclusion)
+
+> **Downgraded card · material/discussion only**: the event was reported by multiple media outlets, including police interviews and the person concerned appearing afterwards, and the fact chain is credible; but the republications share a single source (first reported by Red Star News), with no second independent reporting; and what this case trains is "observation discipline," not "people-reading" — when teaching, this layer must be stated plainly, and it must not be packaged as a people-reading case.
+
+- **Scenario**: everyday life (public space / abnormal-clue call for help)
+- **One-sentence summary**: A university student working part-time in food delivery found, downstairs in a residential compound, a pillow bearing the characters "110 625" in dark red, judged it might be a cry for help, and immediately called the police; officers located the source floor by floor from it and broke in to rescue a female landlord who had been locked in a bedroom for 30 hours.
+- **Fact chain and sources**:
+  - At 16:00 on 2025-08-12, in Leshan, Sichuan, delivery rider Zhang Kun (a university student working part-time over the summer) found downstairs in a building a white pillow with "110 625" written in a dark red liquid; he thought it might be a cry for help and called the police at once (first reported by Red Star News, republished by multiple media outlets; officers of the Shizhong District Branch of the Leshan Municipal Public Security Bureau were interviewed in the reporting).
+  - After arriving, officers found the pillow in a stairwell corner and, in light of where it had landed, checked the surroundings; staff of a nearby hotel confirmed that a pillow of the same style came from a homestay on the 25th floor of Building 6; after going up, they heard muffled banging from inside the door, and when they called the owner's phone, a phone rang inside with no one answering and the banging grew denser; officers kicked the door in, broke open the bedroom door, and rescued the trapped person.
+  - The trapped person, Ms. Zhou, was the homestay's landlord: on the morning of 8-11, while cleaning, a gust of wind blew the bedroom door shut and a faulty lock locked her in, with her phone in the living room; after being trapped for about 30 hours and failing in many attempts at self-rescue, she bit her finger open, wrote "110 625" on a pillow, and threw it downstairs. Afterwards she presented a banner to the police station and offered the delivery rider a 1,000-yuan red packet, which he declined.
+  - Verification basis: the Red Star News report (checked via republications by China.com and Sina Finance): https://news.china.com/socialgd/10000169/20250818/48732370.html ; the person concerned's account of what happened: https://news.china.com/socialgd/10000169/20250817/48728628.html
+- **The role of behavioral observation in this case**: **It worked (abnormality recognition + clue reasoning)**, but it must be marked honestly: what observation targets in this case is **an abnormal object in the environment**, not a person. What holds up is two textbook moves — on the bystander's side: "notice an abnormality → do not draw a conclusion oneself → hand it to a system with verification capacity (call the police)"; on the officers' side: treating "110 625" as a clue to be solved and verifying it layer by layer (numbers → building and room number → pillow source → landing point → going up to verify), each step with a falsifiable landing point.
+- **Quality**: **Not refined (downgraded inclusion)**. The event was reported by multiple media outlets, including police interviews and the person concerned appearing afterwards, and the fact chain is credible; but the republications share a single source (first reported by Red Star News), with no second independent reporting; and what this case trains is "observation discipline," not "people-reading" — when teaching, this layer must be stated plainly, and it must not be packaged as a people-reading case.
+- **Evidence grade**: the event is B (mainstream-media first report + multi-source republication + police interviews).
+- **Teaching use**: opening discussion material for Level 1 (observation discipline): the real-life version of the Level 0 observer's log — notice first, record first, hand it to the verification system first.
+- **Subject restriction**: there is no specific individual judgment subject; this card may be used only to teach the action chain of "abnormality → call the police → verification," and must not be extended into "ordinary people should follow clues and investigate on their own" — in this case the verification link was completed by the police, which is exactly where the division of labor lies.
+- **Verification date / status**: 2026-12-10 / the event is concluded, status stable.
+
+## C48 · Train D38: A Conductor's State Handling of a Passenger in Sudden Breakdown (Originally CN7, Downgraded Inclusion)
+
+> **Downgraded card · material/discussion only**: a single reporting chain (the local party-newspaper system), with no second independent source; the reporting does not state the medical nature of the passenger's abnormality, and when teaching, do not supply a diagnosis for him.
+
+- **Scenario**: everyday life (public transport / sudden-state handling)
+- **One-sentence summary**: Late at night on a train, a young male passenger suddenly fell to the ground convulsing and crying loudly; after arriving, the conductor organized first-aiders to treat him, broadcast for a doctor, kept comforting him, and applied for a temporary stop at Handan Station to send him for medical care; the passenger improved after treatment.
+- **Fact chain and sources**:
+  - In the early hours of 2026-11-09, train D38 from Hankou to Beijing West was running on the section from Xinyang to Shijiazhuang when a young male passenger suddenly fell to the ground, convulsing all over and crying loudly (reported by Handan News Network / Hebei Daily, republished by Sina Finance).
+  - Conductor Wang Jingjing, on receiving the report, quickly rushed to the scene, arranged for Red Cross first-aiders to bring a medicine kit and treat him, and broadcast for a doctor; after medical personnel on board arrived and treated him, the passenger's symptoms still did not improve, so the conductor and crew members comforted him while helping him organize his belongings and persuading him to get off for medical care; after his emotions calmed somewhat and he agreed, they urgently contacted and applied for a temporary stop at Handan Station and asked station staff to help call 120. At 03:02 the train made its temporary stop at Handan Station and completed the handover; the passenger cried bitterly again, and staff kept comforting him. After hospital treatment, the passenger has now improved and expressed thanks.
+  - Verification basis: the Hebei Daily / Handan News Network report (republished by Sina Finance): https://finance.sina.cn/2026-11-14/detail-iniysvkz0514280.d.html
+- **The role of behavioral observation in this case**: **It worked (state recognition and handling escalation)**, and at the same time this card carries its own quality reminder: the staff arrived to handle it **after receiving a report**, not by "reading" the abnormality while patrolling — what holds up in this case is the handling chain of "recognize the severity of the state → comfort + medical referral + change the operating arrangements (temporary stop)," not observational foresight. Making this layer explicit when teaching is exactly what distinguishes "state handling" from "mythologizing observation."
+- **Quality**: **Not refined (downgraded inclusion)**. A single reporting chain (the local party-newspaper system), with no second independent source; the reporting does not state the medical nature of the passenger's abnormality, and when teaching, do not supply a diagnosis for him.
+- **Evidence grade**: the event is C (a single source in the party-newspaper system, not independently cross-checked).
+- **Teaching use**: Level 1 discussion material: with C46 it forms a "campus / journey" pair of state-handling cases, showing the real working form of "reading a state" in public-service posts.
+- **Subject restriction**: the subject is a passenger in a sudden situation; this card may be used only to teach the state-handling process, and **do not make any speculative interpretation of the cause of the passenger's abnormality** (the reporting gives no cause, and speculation would be fabrication).
+- **Verification date / status**: 2026-12-10 / the event is concluded; the passenger's specific condition has not been made public, and when teaching, keep to the unknown line.
+
+## C49 · The Xu Guoli Case in Hangzhou: "Composed Interviews" Proved Nothing; the Septic Tank Proved Everything
+
+- **Scenario**: criminal (intentional homicide case / public appeals and media interviews)
+- **One-sentence summary**: After his wife "disappeared," Xu Guoli cooperated in reporting her missing, accompanied family members in offering a 100,000-yuan reward, and appeared on camera for media interviews recounting "the course of the disappearance," behaving composedly; 18 days later, police screened human tissue from the residential compound's septic tank and arrested him, and he confessed to premeditatedly murdering his wife and dismembering her body. He was sentenced to death at first instance, upheld on appeal, and executed in 2023 after approval by the Supreme People's Court.
+- **Fact chain and sources**:
+  - In the early hours of 2020-07-05, at home in Sanbao Beiyuan, Jianggan District, Hangzhou, Xu Guoli killed his wife Lai Huili while she slept, dismembered her body and disposed of it in scattered places, with some tissue flushed through the toilet into the septic tank (as found in the first-instance judgment of the Hangzhou Intermediate People's Court, which on 2021-07-26 sentenced him to death for intentional homicide; on 2022-04-08 the Zhejiang Provincial High Court dismissed the appeal at second instance and upheld the original judgment; with the approval of the Supreme People's Court, the death sentence was carried out on 2023-03-21 — a Hangzhou Intermediate Court announcement, published by National Business Daily and others).
+  - After the crime he falsely claimed to the outside that his wife was missing: accompanying family members to report her missing, taking part in offering a 100,000-yuan reward for finding her, and appearing on camera for media interviews recounting in detail that "she was still there when I got up in the night, and gone when I woke at 5:30." What advanced the police investigation was verifiable clues: on the compound's surveillance Lai Huili never left, the household water use on the day of the crime was abnormal (about 2 tons), and finally human tissue was found in screening the septic tank; he was arrested on 2020-07-23 and gave a preliminary account of the crime.
+  - Two sourced details at the demeanor level: (1) the handling officer (Hu Tianjun, deputy head of the criminal investigation brigade of the Jianggan District Public Security Branch) afterwards assessed him as "very good at disguise; after the incident he accompanied family members to report her missing and accepted media interviews, with extremely strong counter-investigation awareness" (China Newsweek reporting); (2) Lai Huili's cousin-in-law Tong Chenggen recalled: he said to Xu's face, "Everyone in that building is a suspect, and so are you," and Xu's expression was calm with nothing abnormal visible, but he then left in a hurry — and Tong particularly pointed out that Xu usually said many polite things when taking his leave, and **this hurried departure deviated from his baseline** (a People magazine feature).
+  - Verification basis: the first-instance judgment and execution of the death sentence (Hangzhou Intermediate Court announcement, National Business Daily): http://www.nbd.com.cn/rss/toutiao/articles/2719599.html ; the second-instance upholding (Zhejiang High Court announcement, Jiemian News): https://www.jiemian.com/article/7308950.html ; the demeanor details and the handling officer's assessment (a People magazine feature, republished by Sina; including a China Newsweek interview): https://think.sina.cn/doc-iivhvpwx8497712.d.html?vt=4
+- **The role of behavioral observation in this case**: **Basically irrelevant + one anecdote-level baseline deviation**. No step in the case-solving chain came from "reading his expression": his composure neither helped him escape guilt nor gave him away, and the public's and self-media's frame-by-frame "mind-reading" of the interview videos all happened after his arrest (hindsight isomorphic with C18). The only real-world observation sample is the relative's baseline comparison — "he was usually very polite when taking his leave; this time he just left": this is exactly the within-individual baseline deviation taught at Level 1 of this course, but in this case it is only a relative's after-the-fact recollection and never entered the investigative evidence chain; when teaching, it must be presented at that quality and must not be promoted into "the relative read the truth."
+- **Popular claim vs. verified result**: Popular claim: "His eyes/microexpressions in the interviews had long since given him away; an expert could have seen it at the time." Verified result: in the 18 days after the crime, no one reported or fixed on him on the basis of his demeanor; what fixed on him was the surveillance gap, the water use, and the septic-tank physical evidence. "Composure" is equally common in innocent family members reporting someone missing — if composure is treated as a signal, this case's mirror error is to first wrong every calm reporter (a mirror image of C17's grief script).
+- **Quality**: **Refined (layered marking)**. The event and adjudication chain is grade A (court judgments and the execution announcement); the demeanor-level material comes from investigative features in two mainstream magazines (including interviews with the named handling officer and relatives) and can be taught directly, but when teaching it must be presented in the card's layers: the judgment facts are hard, while the "baseline deviation" is a relative's recollection, one quality tier lower.
+- **Evidence grade**: the event is A; the demeanor material is B (mainstream-media investigative reporting); the popular interpretation is D (after-the-fact embellishment).
+- **Teaching use**: the main Chinese card for Level 4 (emotion ≠ lying), grouped with C17 and C18 as three cards: grief script, hindsight, composed disguise — teaching in one pass "the actual weight of demeanor in real major cases."
+- **Subject restriction**: **do not teach this card as "how to identify a killer from interview demeanor"**; this card may be used only to discuss the interpreters' hindsight, the correct quality position of baseline comparison, and the priority of "physical-evidence chain vs. demeanor chain." When teaching about the victim, keep restraint and do not recount dismemberment details as sensational content.
+- **Verification date / status**: 2026-12-10 / the death sentence has been carried out, final, status stable.
+
+## C50 · The Changsha Huolala Case: What the Court Found Was Not "Whether He Read Her," but "He Did Not Respond to Escalated Panic"
+
+- **Scenario**: criminal (negligent homicide / app-based freight travel)
+- **One-sentence summary**: During a late-night move, the driver, to save time, deviated onto a secluded road and ignored the female passenger's four objections and requests to stop; the passenger's fear escalated, she leaned out of the window, fell, and died; the court found that after discovering her dangerous actions and foreseeing she might fall from the vehicle, the driver took no effective measures to stop her, constituting negligent homicide.
+- **Fact chain and sources**:
+  - On the evening of 2021-02-06, in Changsha, Huolala contract driver Zhou Yangchun took an order to move house for Che Shasha; dissatisfied because the wait for loading was long and two proposals of paid carrying help were refused, he did not remind the front-seat passenger to fasten her seat belt when setting off, and on the way, after another proposal of paid unloading help was refused, he changed on his own to a secluded route with few people and vehicles and dim lighting (as found at first instance by the Yuelu District People's Court of Changsha; upheld by the Changsha Intermediate People's Court's second-instance ruling of 2022-01-07).
+  - At around 21:30, Che Shasha reminded him four times in succession that the vehicle was deviating from the route, and Zhou Yangchun paid no attention; her request to stop was likewise ignored, so she rose from her seat, gripped the lower edge of the window with both hands, and leaned her upper body out of the vehicle. After discovering this, Zhou lightly tapped the brakes to slow down and turned on the hazard lights, but took no effective measures such as stopping her or braking, and Che Shasha fell from the vehicle, struck her head on the ground, and suffered severe craniocerebral injury, dying on 2021-02-10 after rescue efforts failed. Zhou then stopped and called 120 and 110.
+  - The court found: Zhou's conduct caused Che Shasha psychological panic; in the dangerous situation where he had discovered her leaning out of the vehicle and possibly falling, he rashly believed it could be avoided, did not promptly take effective measures, and did not fulfill his safety-protection duty, and the negligence bore a criminal-law causal relationship to the death — at first instance he was sentenced for negligent homicide to one year's imprisonment, suspended for one year, and at second instance the appeal was dismissed and the original judgment upheld.
+  - Verification basis: the content of the Changsha Intermediate People's Court's second-instance ruling (checked against a full-text media republication): https://news.mydrivers.com/1/808/808005.htm ; the Changsha police bulletin of 2021-03-03 (Xinhua reporting, including the surveillance timeline released by police)
+- **The role of behavioral observation in this case**: **It worked (entering the judicial finding in the form of "non-response") + misread (at the public-opinion layer)**. Judicial layer: this case unusually writes "observable panic escalation" (four reminders, a request to stop, leaning out) into the causal chain — but what the court found was not that the driver "failed at mind-reading"; it was that he did not respond to **already explicit verbal and behavioral signals** (objecting to the deviation and requesting a stop are explicit information, not microexpressions). Public-opinion layer: after the incident, large numbers of netizens speculated about the victim's occupation and motives and reasoned backwards from gender positions about "why she jumped from the vehicle," a typical unfounded interpretation of a dead person's demeanor and motives, to be kept strictly separate from the judicial layer when teaching.
+- **Popular claim vs. verified result**: The popular claims split into two poles: "the driver should have known from her expression that she was going to jump" and "her jumping was pure unreasonableness and the driver bore no responsibility." Verified result: the ruling's basis of responsibility is **explicit signals + professional duty of care**, not a duty of mind-reading; at the same time, the ruling adopted none of the speculation about the victim's motives. Neither popular reading — "he should have read her microexpressions" nor "her motives were problematic" — is in the ruling.
+- **Quality**: **Refined**. The facts establishing the case and the responsibility finding both come from the court ruling text; the public-opinion speculation portion is separately marked in the card as unfounded interpretation and is not mixed into the fact chain.
+- **Evidence grade**: the event and the finding are A (court ruling); the popular interpretations are D.
+- **Teaching use**: a main card for Level 6 (integrated practice): making "signal layering" concrete — explicit verbal/behavioral signals (must be responded to) vs. weak nonverbal signals (may only prompt questions), with completely different responsibility and evidence treatment.
+- **Subject restriction**: **do not lead students to speculate about the victim's psychological motives at the time** (the ruling made no such finding, and she can no longer state them herself); this card may be used only to discuss the boundary between "the duty to respond to explicit signals" and "the doctrine of a microexpression duty," and the driver's duty must not be expansively taught as "everyone should read others' unspoken panic."
+- **Verification date / status**: 2026-12-10 / the second instance has taken effect; **according to public reporting, Zhou Yangchun submitted a petition for retrial in 2023, and if the procedural status is cited when teaching, it must be checked first**.
+
+## C51 · The Du Peiwu Case: The Polygraph Said He Was "Lying," and Then the Wrongful Conviction Began
+
+- **Scenario**: criminal (wrongful conviction / judicial misuse of polygraph technology)
+- **One-sentence summary**: A police officer at a drug rehabilitation center in Kunming was suspected of murdering his wife and another police officer; lacking direct evidence, he underwent a polygraph, whose conclusion said his answers "conformed to the signs of lying and he should be someone who knew about or participated in the crime"; investigators treated the polygraph conclusion as "scientific evidence" and firmed up their judgment of guilt, after which he was tortured into a confession against his will and sentenced to death; two years later the real killer gang was caught and the murder weapon in this case was seized, and on retrial he was acquitted.
+- **Fact chain and sources**:
+  - On 1998-04-20, two police officers were found shot dead in Kunming (the deceased were Wang Xiaoxiang, an officer in the communications division of the Kunming Municipal Public Security Bureau, and Wang Junbo, deputy director of the Lunan County Public Security Bureau), and Wang Xiaoxiang's husband, drug-rehabilitation-center officer Du Peiwu, was deemed a major suspect; the investigation found he had a motive and the time, but no evidence directly proving he had committed the killings (He Jiahong, "The Ten Major Misconceptions in China's Criminal Justice Today," evidence-studies research at Renmin University of China Law School, materials of the Chinese Criminal Wrongful Convictions Empirical Research Group).
+  - On 1998-06-30, investigators took Du Peiwu to the Kunming Intermediate People's Court for a polygraph: after assessment, the two polygraph examiners gave their review opinion — his answers to some relevant questions "conformed to the signs of lying," and he "should be someone who knew about or participated in the crime." He Jiahong's article records: on hearing the result, the investigators "believed this was scientific evidence proving Du Peiwu had committed the killings, and decided to take every means to make Du Peiwu confess his 'crime'"; afterwards Du, after more than 20 days of torture to extract a confession, confessed against his will, and in 1999 was sentenced to death at first instance for intentional homicide (changed at second instance to death with a reprieve).
+  - At the same time, police-dog scent identification and gunpowder-spray substance testing also pointed to him; later reviews pointed out that mundane explanations existed for all of them: the deceased was his wife, so his scent remaining in the car was not strange; he himself was a police officer who regularly took part in shooting training, so shooting residue on his sleeves was within reason; and the soil on his shoes and trousers did not match the soil on the pedals of the vehicle involved (the New York University U.S.-Asia Law Institute wrongful-conviction archive has a dedicated section analyzing the forensic problems in this case; see the verification basis).
+  - In 2000, Kunming police cracked the Yang Tianyong gang's major murder-and-carjacking case and seized from the gang the murder weapon in the Du Peiwu case (a Type 77 pistol), and the truth came out; in 2000-07 the Yunnan Provincial High Court, on retrial, declared Du Peiwu not guilty. The case was later included as a typical sample in empirical research on criminal wrongful convictions.
+  - Rule anchor: a 1999 reply from the Supreme People's Procuratorate had already made clear that CPS polygraph (lie-detection) appraisal conclusions do not belong to the categories of evidence prescribed by the Criminal Procedure Law, cannot be used as litigation evidence, and can serve only as an auxiliary means for reviewing and judging other evidence — the polygraph in this case occurred on the eve of that reply, and the way it was used is exactly the opening that reply was meant to close.
+  - Verification basis: He Jiahong, "The Ten Major Misconceptions in China's Criminal Justice Today" (full text published by Aisixiang, including the course of the polygraph and footnote sources): https://www.aisixiang.com/data/82590.html ; a review of the procedural history and forensic problems (the New York University U.S.-Asia Law Institute wrongful-conviction archive: on 2000-07-06 the Yunnan Provincial High Court declared him not guilty on retrial, and the murder weapon was seized from the Yang Tianyong gang): https://usali.org/wc-case-archive/du-peiwu-case
+- **The role of behavioral observation in this case**: **Misjudged (and a Chinese institutional sample of this course's theme)**. What a polygraph measures is physiological arousal, not lying itself — the nervousness of an innocent person, detained and suspected of killing his wife, before a polygraph is indistinguishable on the instrument from a perpetrator's nervousness (the instrument version of the Othello error). More lethal is the second link: a "reference opinion" was promoted level by level through the investigative chain into "scientific evidence," which then in turn provided justification for torture — isomorphic with C10's (SPOT's) lesson: the danger of a weak signal lies not in the signal itself but in how much weight the institution gives it.
+- **Popular claim vs. verified result**: Popular claim: "Polygraphs are over 90% accurate; he was investigated because he failed the polygraph first." Verified result: in this case the polygraph conclusion appeared before any substantive evidence, and its direction was entirely wrong; at the level of Chinese judicial rules, the evidentiary status of polygraph conclusions has never been recognized (the Supreme People's Procuratorate's 1999 reply). The so-called "accuracy rate" has no operational meaning under this case's base-rate and procedural conditions.
+- **Quality**: **Refined**. The core fact chain is completely recorded, with sources noted, in an evidence-studies scholar's dedicated paper (empirical research by the Renmin University criminal wrongful convictions group), and the retrial acquittal is a public judicial fact; the details of the polygraph link (date, wording of the conclusion) come from that paper's account of the case file, and when teaching, the source level should be presented on that basis.
+- **Evidence grade**: the event is A (the scholar's empirical research + the judicial fact of the retrial); claims of the "polygraphs are 90% accurate" type are D.
+- **Teaching use**: a Chinese institutional card for Level 4 (emotion ≠ lying) and Level 6, paired with C10 (SPOT): one instrument, one project, the same error — treating arousal as lying and a reference as evidence.
+- **Subject restriction**: this card is used to dissect the institutional risk of "instrumentalized lie-reading"; **do not teach this card as a balancing narrative that "polygraphs are sometimes accurate too"** — this case's lesson is about weight: with no other evidence, a polygraph conclusion should not even be granted the standing to initiate coercive measures.
+- **Verification date / status**: 2026-12-10 / acquitted on retrial, final, status stable.
+
+---
+
+## Second-Batch Summary (Cross-Cutting Findings)
+
+The conclusion reached by checking the Chinese-context line, and mutually corroborated with the European and American cases, is this: in the cases that hold up, the legitimate forms of behavioral observation are highly consistent — **triggering verification, recognizing a state and adjusting the handling, and handing over to a system after discovering an abnormality** (C27, C42, C44, C45); and the ways things go wrong are also highly consistent — **being promoted into a determination** (polygraphs and conviction by demeanor: C36, C51), **being embellished by hindsight** (the interview interpretation in C49), and **being breached by synthesized input** (the AI face-swap in C43). This runs in the same direction as the first batch of cases' conclusion: the value of observation lies in "what to do next," not in "what I have seen through."

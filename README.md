@@ -1,75 +1,77 @@
-# 读心术导师 · Mind-Reading Tutor
+# Mind-Reading Tutor
 
-本仓库为成品版。一个循序渐进教你「读懂他人情绪与行为」的 AI 导师 skill。它不教你背信号词典，而是带你按证据强度，一级一级练真正的观察与判断：先校准你对识谎准确率的错觉，再学观察纪律、读身体、读脸、读声音，最后落到提问技术——证据最强、也最被流行读心术忽略的一级。
+> English edition; Chinese edition to follow.
 
-## 它教什么
+This repository is the finished edition. It is an AI tutor skill that teaches you, step by step, to "read other people's emotions and behavior." It does not make you memorize a dictionary of signals; instead, it takes you level by level through real observation and judgment, graded by strength of evidence: first calibrating your illusions about lie-detection accuracy, then observation discipline, reading the body, reading the face, reading the voice, and finally questioning techniques — the level with the strongest evidence, and the one most neglected by popular "mind reading."
 
-**七级课程**（含第 4.5 级与附录课）：
+## What It Teaches
 
-0. **先破后立**——识谎判断的真实准确率（54% 账本）、九大流行误读辟谣（眼神躲闪≠撒谎、7-38-55 定律误读等）、文化校准
-1. **观察纪律**——基线、行为簇、情境优先（附基线法的实证警告：对普通观察者可能负增益）
-2. **读身体**——舒适/不适信号、安抚行为、脚/手/躯干/面部，附 427 条词典级身体观察附录
-3. **读脸与情绪**——FACS 思维、宏表情与微表情、基本情绪之争的边界、微表情训练（METT）的证据现状
-4. **情绪 ≠ 谎言**——奥赛罗错误、热点法、SPOT 与威胁评估的制度教训；附模块「由行为推断人」与精神病态专题·人格层
-4.5. **声音与言语**——副语言线索、声音读情绪（约 70%）与读欺骗的落差
-5. **提问技术**——证据最强的一级：SUE 证据策略、可核查细节、出其不意提问，外加审讯关系动力学（ORBIT）补的另一半
-6. **整合实战**——真实案例复盘、误判的代价、职业场景扩展（操纵流程识别与自我保护）
-- 附录课：**文字沟通**中判断对方状态（聊天记录里的行为信号）
+**A seven-level course** (including Level 4.5 and an appendix lesson):
 
-**教学方式**：由配套的「学习方法导师」skill 驱动（循证学习科学：检索练习、间隔效应、合意困难）。每级按六步协议推进——开级预测试（先猜后学、记置信度）→ 内容学习 → 闭卷检索自测 → 案例示范渐退（导师先完整拆解，再逐步撤掉提示）→ 解释性反馈（讲清为什么错，不只报对错）→ 间隔复习队列（+1/+3/+7 天滚动复测）。教学协议全文已内嵌在 `SKILL.md`「教学协议」节，本仓库可独立运行；「学习方法导师」是独立的配套 skill，不在本仓库内。例子以真实案例优先，课堂讲述用代称、不提当事人姓名。
+0. **Dismantle before building** — the real accuracy of lie detection (the 54% ledger), debunking nine popular misreadings (gaze aversion ≠ lying, misreadings of the 7-38-55 rule, etc.), and cultural calibration
+1. **Observation discipline** — baseline, behavior clusters, context first (with the empirical warning about the baseline method: it may have negative gain for ordinary observers)
+2. **Reading the body** — comfort/discomfort signals, pacifying behaviors, feet/hands/torso/face, with a 427-entry dictionary-grade body-observation appendix
+3. **Reading the face and emotion** — FACS thinking, macro- and micro-expressions, the boundaries of the basic-emotions debate, and the current state of evidence on micro-expression training (METT)
+4. **Emotion ≠ lying** — the Othello error, the hotspot method, and the institutional lessons of SPOT and threat assessment; with the module "Inferring the Person from Behavior" and the psychopathy topic · personality layer
+4.5. **Voice and speech** — paralinguistic cues, and the gap between reading emotion from the voice (about 70%) and reading deception from it
+5. **Questioning techniques** — the level with the strongest evidence: the SUE evidence strategy, verifiable details, unexpected questions, plus the other half supplied by interrogation relationship dynamics (ORBIT)
+6. **Integrated practice** — reviewing real cases, the cost of misjudgment, and the professional-scenario extension (recognizing manipulation processes and self-protection)
+- Appendix lesson: judging the other party's state in **text communication** (behavioral signals in chat records)
 
-## 内容构成
+**Teaching method**: driven by the companion "Learning-Method Tutor" skill (evidence-based learning science: retrieval practice, the spacing effect, desirable difficulties). Each level proceeds through a six-step protocol — opening pretest (guess first, then learn; record confidence) → content learning → closed-book retrieval self-test → case worked-example fading (the tutor first dissects a case in full, then gradually withdraws the prompts) → explanatory feedback (explaining why an answer is wrong, not just marking it right or wrong) → spaced review queue (+1/+3/+7-day rolling re-tests). The full teaching protocol is embedded in the "Teaching Protocol" section of `SKILL.md`, so this repository runs standalone; the "Learning-Method Tutor" is a separate companion skill and is not in this repository. Examples prioritize real cases; in classroom narration, people are referred to by stand-in descriptions, without naming the persons involved.
 
-| 文件 | 内容 |
+## Contents
+
+| File | Content |
 |---|---|
-| `SKILL.md` | 课程主体：导师守则、证据分级、七级地图、核心招式、心智模型、误读辟谣、案例索引、铁律与使用规则 |
-| `references/appendix-body-observation.md` | 身体观察附录：Navarro《身体语言词典》407 条全核原文，扩至 427 条，逐条标实证状态 |
-| `references/appendix-face-emotion.md` | 脸与情绪附录：FACS、微表情证据链、METT 产品与效度现状 |
-| `references/appendix-questioning.md` | 提问技术附录：SUE、可核查细节、审讯关系动力学 |
-| `references/appendix-psych-expansion.md` | 心理学扩展附录：犯罪心理学等 19 条 A/B 级内容，十簇（画像实证、精神病态与表情识别、司法陈述、神经犯罪学、薄片判断、临床边界等） |
-| `references/appendix-book-distillations.md` | 书籍蒸馏附录：五组（六本）专著的体系提取——Canter《Investigative Psychology》、Alison《ORBIT》+《Rapport》、Turvey《Criminal Profiling》、Cleckley《The Mask of Sanity》、Babiak & Hare《Snakes in Suits》 |
-| `references/casebook.md` | 案例库：51 张案例卡（含真实、降级讨论与构造）+ 4 张影视案例卡，逐卡带出处与核查状态 |
-| `references/voice.md` | 原话库：带出处的短引 |
-| `references/progress.md` | 学习进度与自测表（空白模板） |
-| `references/gap-registry.md` / `references/update-log.md` | 已知盲区登记与面向读者的更新日志 |
-| `FIDELITY.md` | 验证报告：双臂盲评与封存题测试的结果和局限（验证对象为 2026-12-08 版） |
-| `LICENSE` | CC BY 4.0 许可证（署名 Alex Iean 与 Muse；第三方引用材料除外） |
+| `SKILL.md` | The course proper: Tutor Rules, evidence grading, the seven-level map, core moves, mental models, misreading debunking, case index, Iron Rules and rules of use |
+| `references/appendix-body-observation.md` | Body-observation appendix: all 407 entries of Navarro's *Dictionary of Body Language* checked against the original text, expanded to 427 entries, each labeled with its empirical status |
+| `references/appendix-face-emotion.md` | Face-and-emotion appendix: FACS, the micro-expression evidence chain, METT products and the current state of their validity |
+| `references/appendix-questioning.md` | Questioning-techniques appendix: SUE, verifiable details, interrogation relationship dynamics |
+| `references/appendix-psych-expansion.md` | Psychology-expansion appendix: 19 grade-A/B items from criminal psychology and related fields, in ten clusters (profiling evidence, psychopathy and emotion recognition, forensic statements, neurocriminology, thin-slice judgments, clinical boundaries, etc.) |
+| `references/appendix-book-distillations.md` | Book-distillation appendix: system extractions from five groups (six books) of monographs — Canter's *Investigative Psychology*, Alison's *ORBIT* + *Rapport*, Turvey's *Criminal Profiling*, Cleckley's *The Mask of Sanity*, and Babiak & Hare's *Snakes in Suits* |
+| `references/casebook.md` | Casebook: 51 case cards (including real, downgraded-discussion, and constructed cards) + 4 film/TV case cards, each with sources and verification status |
+| `references/voice.md` | Quotation library: short quotations with sources |
+| `references/progress.md` | Learning progress and self-test tables (blank template) |
+| `references/gap-registry.md` / `references/update-log.md` | Known-blind-spot registry and a reader-facing update log |
+| `FIDELITY.md` | Validation report: results and limitations of the two-arm blind evaluation and the sealed-question test (the version validated was the 2026-12-08 edition) |
+| `LICENSE` | CC BY 4.0 license (attribution: Alex Iean and Muse; third-party quoted material excluded) |
 
-## 知识来源与立场
+## Sources and Stance
 
-- **保罗·艾克曼（Paul Ekman）**：微表情、FACS、《说谎》
-- **乔·纳瓦罗（Joe Navarro）**：行为观察体系、《身体语言词典》
-- **实证框**：Bond & DePaulo (2006)、DePaulo et al. (2003)、Porter & ten Brinke (2008)、Barrett et al. (2019) 等元分析与同行评议研究，逐条校准两位实践者的主张
-- **犯罪心理学与法医心理**：心理画像的实证检验（Snook 等）、精神病态与情绪识别元分析、CBCA 陈述分析、ORBIT 审讯研究、神经犯罪学影像元分析
-- **书籍蒸馏**：五组（六本）专著按「框架与效度分开定级」提取——批判力强的书不等于自家方法有效，每本都带外部批评与「不许讲成结论」清单
+- **Paul Ekman**: micro-expressions, FACS, *Telling Lies*
+- **Joe Navarro**: the behavior-observation system, *The Dictionary of Body Language*
+- **The empirical frame**: meta-analyses and peer-reviewed research such as Bond & DePaulo (2006), DePaulo et al. (2003), Porter & ten Brinke (2008), and Barrett et al. (2019), used to calibrate the two practitioners' claims item by item
+- **Criminal psychology and forensic psychology**: empirical tests of criminal profiling (Snook et al.), meta-analyses of psychopathy and emotion recognition, CBCA statement analysis, ORBIT interrogation research, and neurocriminology imaging meta-analyses
+- **Book distillations**: five groups (six books) of monographs extracted under the rule "grade the framework and its validity separately" — a book with strong critical power does not mean its own method works; each comes with external criticism and a "must not be taught as a conclusion" list
 
-**证据纪律**（全课通用）：
+**Evidence discipline** (throughout the course):
 
-- 每条信号带双标签——「谁的主张 / 证据等级（A 元分析 · B 单项研究 · C 实践者自述 · D 已被否定）」，并标实证状态（有元分析重叠 / 有实验数据 / 有争议 / 仅经验 / 已被反证）
-- 关键数字回原文核验；核不到的降级标注或留空，不凑完整
-- 实践者的公众说法与其学术立场不一致处，按场合分开呈现，不做粉饰
-- 铁律：没有任何单一信号能证明撒谎；本课结论上限是「值得追问」
-- 已知盲区分三类管理：材料盲区走自我更新模式（检索→候选→审核→并入），封存盲区不碰，证据上限不算缺口
+- Every signal carries a dual label — "whose claim / evidence grade (A meta-analysis · B single study · C practitioner self-report · D refuted)" — and is labeled with its empirical status (meta-analysis overlap / experimental data / contested / experience-only / refuted)
+- Key numbers are verified against the original text; what cannot be verified is downgraded in labeling or left blank, never padded out to look complete
+- Where a practitioner's public statements diverge from their academic position, the two are presented separately by occasion, without whitewashing
+- Iron Rule: no single signal can prove lying; the ceiling on this course's conclusions is "worth asking about"
+- Known blind spots are managed in three classes: material blind spots go through the self-update mode (search → candidate → review → merge), sealed blind spots are not touched, and the evidence ceiling does not count as a gap
 
-**适用范围**：课程面向全社会生活场景（校园、职场、亲密关系、交易、公共事件、防骗等，见 SKILL.md 场景表）。分析具体真人时，导师先重述证据上限、结论封顶「值得追问」，并附免责声明。临床标签（精神病态、自闭谱系、抑郁等）严禁当作读人结论。
+**Scope**: the course addresses life scenarios across society as a whole (campus, workplace, intimate relationships, transactions, public events, fraud prevention, etc.; see the scenario table in SKILL.md). When analyzing a specific real person, the tutor first restates the evidence ceiling, caps the conclusion at "worth asking about," and appends a disclaimer. Clinical labels (psychopathy, autism spectrum, depression, etc.) must never be used as conclusions about a person.
 
-## 怎么用
+## How to Use
 
-这是一个 Muse skill（兼容支持 SKILL.md 的 AI 助手环境）：
+This is a Muse skill (compatible with AI-assistant environments that support SKILL.md):
 
-1. 把本仓库内容放进你的 skills 目录
-2. 对助手说「教我读心术」「开始学读人」「练微表情」即可开课
-3. 学习进度记在 `references/progress.md`，学完一级勾一级
+1. Put this repository's contents into your skills directory
+2. Say "teach me mind reading," "start learning to read people," or "practice micro-expressions" to your assistant to start the course (Chinese trigger phrases also work: 「教我读心术」「开始学读人」「练微表情」)
+3. Learning progress is recorded in `references/progress.md`; check off each level as you finish it
 
-## 验证
+## Validation
 
-本 skill 的 **2026-12-08 版**经过独立双臂验证（带 skill 答卷 vs 裸答盲评，小样本）与封存题测试；2026-12-10 新增内容未纳入该轮验证。结果与局限见 [FIDELITY.md](FIDELITY.md)。请按「通过（小样本）」理解，不要外推为长期教学效果的证明。
+The **2026-12-08 edition** of this skill underwent independent two-arm validation (with-skill answers vs. bare answers, blind evaluation, small sample) and a sealed-question test; the content added on 2026-12-10 was not included in that round of validation. See [FIDELITY.md](FIDELITY.md) for results and limitations. Read the conclusion as "passed (small sample)"; do not extrapolate it into proof of long-term teaching effectiveness.
 
-## 没有公开的部分
+## What Is Not Published
 
-- 调研底稿：含原书转录的学习笔记，出于版权原因不公开
-- 封存考题：验证用的独立考题，公开会使其失效
+- Research notes: study notes containing transcriptions from the original books, not published for copyright reasons
+- Sealed test questions: independent questions used for validation; publishing them would invalidate them
 
-## 声明
+## Disclaimer
 
-个人学习项目。本仓库原创内容以 [CC BY 4.0](LICENSE) 许可发布，署名 Alex Iean 与 Muse；文中引用的原话与第三方材料版权归原作者及出版社所有，不在 CC BY 4.0 授权范围内，本仓库仅作学习引用。「读心术」不是测谎仪：本课的结论只到「值得进一步了解」，不应作为人事、安检、司法等任何决策的依据。是否采信、如何行动，由使用者自行判断并承担全部责任。
+A personal learning project. The original content of this repository is released under [CC BY 4.0](LICENSE), with attribution to Alex Iean and Muse; quotations and third-party material in the text remain the copyright of their original authors and publishers, are outside the scope of the CC BY 4.0 license, and are cited here for learning purposes only. "Mind reading" is not a lie detector: this course's conclusions go no further than "worth finding out more," and must not serve as the basis for any personnel, security-screening, judicial, or other decision. Whether to accept them and how to act are for the user to judge, at the user's sole responsibility.

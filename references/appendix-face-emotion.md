@@ -1,504 +1,505 @@
-# 读脸与情绪操作附录（第 3 级配套）
+# Face-Reading and Emotion Operations Appendix (Companion to Level 3)
 
-> 定位：这是 SKILL.md 第 3 级（读脸与情绪·艾克曼体系）的**操作附录**——正课讲原则与边界，这里给照着练的分步操作、AU 白话词典和分级训练流程，小白照着做即可。与第 1、2 级的身体观察附录（`appendix-body-observation.md`）配套：那边练「看身体、标状态」，这边练「看脸、做描述」。
-> 材料来源：全部出自艾克曼公开著作与官方材料（艾克曼体系：FACS 基础与 AU 命名、EMFACS 情绪原型组合、微表情定义与时长口径、Mary 案例、真笑 AU6 区分）、同行评议批评与综述（批评与争议：Bond & DePaulo 2006、Porter & ten Brinke 2008、Barrett et al. 2019、Russell 方法学批评、奇才统计质疑）并经论文原文核验。**没有一条 AU、一个组合、一个数字是本附录新编的**；本课未收录的 AU 一律不补（见文末「留空/未覆盖清单」），数字一律以论文原文核验结论为准。
-> 标注约定：每条信号带**双标签**——主张来源（艾克曼体系 / 实证研究 / 批评方）＋证据等级（A–D，口径见 SKILL.md「证据分级规则」）；并带**实证状态**五档标注（图例见下）。艾克曼体系的主张与 Barrett 等批评**并列呈现，不替任何一方统一口径**。
-> **实证状态图例**（与证据等级并存）：证据等级标的是「这条主张是谁的、成色如何」，实证状态标的是「这条主张被独立验证到了什么程度」。五种状态——**有元分析重叠**：该说法在元分析里有对应结论且方向一致；**有实验数据**：有单项同行评议实验直接测过；**有争议**：有实证支持，也有权威反方；**仅经验**：只有体系内主张或实践者自述，未见独立验证——拿不准就标它；**已被反证/被批评**：有元分析、权威综述或统计质疑明确否定或点名批评。
-> **PEG 全局规则在本附录的落地**：凡艾克曼机构（Paul Ekman Group）官网、博客或其训练产品（METT/SETT 等）的**效能类主张**（训练效果、识别准确率、奇才人数等），一律按 **C 级** 处理并加注「来源方售卖相关训练产品」；其方法论自述（热点、基线定义等）同样注明来源属性，不冒充同行评议结论。
+> Positioning: This is the **operations appendix** to Level 3 of SKILL.md (Reading Faces and Emotions · The Ekman System) — the main lesson teaches principles and boundaries, while this appendix provides step-by-step practice routines, a plain-language AU dictionary, and a staged training process that a beginner can follow directly. It is paired with the Body Observation Appendix for Levels 1 and 2 (`appendix-body-observation.md`): that appendix trains "watch the body, mark the state," while this one trains "watch the face, make descriptions."
+> Sources of material: Everything comes from Ekman's published works and official materials (the Ekman system: FACS fundamentals and AU naming, EMFACS emotion prototype combinations, the definition and duration criteria for microexpressions, the Mary case, and the AU6 distinction for genuine smiles), peer-reviewed critiques and reviews (critiques and controversies: Bond & DePaulo 2006, Porter & ten Brinke 2008, Barrett et al. 2019, Russell's methodological critiques, and statistical challenges to the "wizard" claims), verified against the original papers. **Not a single AU, combination, or number in this appendix was newly invented here**; AUs not covered in this course are not supplemented at all (see the "Left Blank / Not Covered List" at the end), and all numbers follow the conclusions verified against the original papers.
+> Labeling convention: Every signal carries a **dual label** — claim source (the Ekman system / empirical research / the critics) + evidence grade (A–D, for the criteria see "Evidence Grading Rules" in SKILL.md); it also carries an **empirical status** label on a five-level scale (see legend below). Claims from the Ekman system and criticisms from Barrett and others are **presented side by side, without unifying the criteria on behalf of either side**.
+> **Empirical status legend** (coexisting with the evidence grade): The evidence grade indicates "whose claim this is and how sound it is," while empirical status indicates "to what extent this claim has been independently verified." The five statuses are — **meta-analysis overlap**: the claim has a corresponding conclusion in a meta-analysis in the same direction; **experimental data**: a single peer-reviewed experiment has directly measured it; **contested**: there is empirical support and also an authoritative opposing side; **experience-only**: only an in-system claim or practitioner self-report, with no independent verification seen — when in doubt, label it this way; **refuted/criticized**: a meta-analysis, authoritative review, or statistical challenge explicitly rejects it or criticizes it by name.
+> **How the PEG global rule applies in this appendix**: All **efficacy claims** (training effects, recognition accuracy rates, numbers of "wizards," etc.) from the Paul Ekman Group's official website, blog, or its training products (METT/SETT, etc.) are treated as **grade C** without exception and annotated "the source sells related training products"; its methodological self-descriptions (hotspot, baseline definitions, etc.) likewise note the source's nature and do not masquerade as peer-reviewed conclusions.
 
 ---
 
-## 一、使用说明：练的是「认表情、做描述」，不是识谎
+## I. How to Use This Appendix: What You Are Training Is "Recognizing Expressions and Making Descriptions," Not Detecting Lies
 
-先把上限钉死，再开始练。这一级全部训练只许产出两种能力：
+Nail down the ceiling first, then start practicing. All of the training at this level is allowed to produce only two abilities:
 
-- **认得出**：看到一张脸，能说出它出现了哪些肌肉动作（AU 描述），并能把整脸配置与艾克曼体系的情绪原型组合对上号，得到一个**关于情绪的假设**。
-- **分得开**：描述（肌肉动了什么）与解释（这可能是什么情绪、为什么）严格分栏，永不混写。
+- **Being able to recognize**: Seeing a face, you can say which muscle movements appeared (an AU description), and you can match the whole-face configuration to the Ekman system's emotion prototype combinations, yielding a **hypothesis about emotion**.
+- **Being able to separate**: Description (what the muscles did) and interpretation (what emotion this might be, and why) are kept in strictly separate columns and never written mixed together.
 
-这一级**不产出**、也永远不许产出：「他在撒谎」「她在装」「他心里有鬼」。理由不是态度问题，是数字问题——先看四块基石，每块都带核验等级：
+This level **does not produce**, and is never allowed to produce: "He is lying," "She is faking it," "He has a guilty conscience." The reason is not a matter of attitude but a matter of numbers — first look at four cornerstones, each with its verified grade:
 
-| 上限事实 | 数字与口径 | 来源与等级 |
+| Ceiling fact | Numbers and criteria | Source and grade |
 |---|---|---|
-| 普通人识谎总准确率约 54% | 206 篇文献、24,483 名判断者；真话判对 61%、**谎言判对仅 47%，低于机会水平**；加权总准确率 53.46%（论文原文核验记录：**全文核验**） | Bond & DePaulo (2006)，A 级 |
-| 微表情出现率极低 | 逐帧编码 697 个表情、104,550 帧：微表情只占全部表情的 **2%**，见于 21.95% 的被试，**只出现在上半脸或下半脸，全脸完整微表情为 0 个**；且诚实回应者身上同样出现（论文原文核验记录：**全文核验**） | Porter & ten Brinke (2008)，B 级 |
-| 练辨认 ≠ 能识谎 | METT 训练组在测谎任务上准确率 **46.3%**，假训练组 47.3%，无训练组与之无差异；贝叶斯分析强支持零假设（论文原文核验记录：**全文核验**；「约 21:1」的精确贝叶斯因子比值为二手转述，不作精确值引用） | Jordan et al. (2019)，B 级 |
-| 表情不是情绪的读数 | 审查 1,000+ 项已发表发现的共识综述：同一面部构型可表达不止一种情绪、也常常根本不传达情绪；愤怒时做出怒容（scowl）平均约 **25%** 的时间（综述/新闻稿记录；此 25% 为综述/新闻稿口径，写作时带「约」字，不作逐行原文核验值） | Barrett et al. (2019)，A 级综述 |
+| Ordinary people's overall lie-detection accuracy is about 54% | 206 studies, 24,483 judges; truths judged correctly 61%, **lies judged correctly only 47%, below chance level**; weighted overall accuracy 53.46% (original-paper verification record: **full-text verification**) | Bond & DePaulo (2006), grade A |
+| Microexpressions occur extremely rarely | Frame-by-frame coding of 697 expressions, 104,550 frames: microexpressions accounted for only **2%** of all expressions, seen in 21.95% of participants, **appearing only in the upper face or the lower face, with 0 full-face complete microexpressions**; and they also appeared in honest responders (original-paper verification record: **full-text verification**) | Porter & ten Brinke (2008), grade B |
+| Training in recognition ≠ ability to detect lies | The METT training group's accuracy on the lie-detection task was **46.3%**, the sham-training group 47.3%, and the no-training group did not differ from them; Bayesian analysis strongly supported the null hypothesis (original-paper verification record: **full-text verification**; the precise Bayes factor ratio of "about 21:1" is a second-hand retelling and is not cited as a precise value) | Jordan et al. (2019), grade B |
+| Expressions are not readouts of emotion | A consensus review examining 1,000+ published findings: the same facial configuration can express more than one emotion and often conveys no emotion at all; when angry, people scowl on average about **25%** of the time (review/press release record; this 25% is on the review/press release criteria, written with "about" and not treated as a line-by-line original-text verified value) | Barrett et al. (2019), grade A review |
 
-〔本节实证状态：有实验数据＋有元分析重叠——四块基石均为同行评议研究或综述，且已过论文原文核验或在同行评议批评与综述 中标明成色。〕
+[Empirical status of this section: experimental data + meta-analysis overlap — all four cornerstones are peer-reviewed studies or reviews, and have either passed original-paper verification or had their soundness marked in the peer-reviewed critiques and reviews.]
 
-再补两条艾克曼本人立场，与上面的数字同向（艾克曼公开著作与官方材料，艾克曼体系，学术文本面）：
+Two more points from Ekman's own position, in the same direction as the numbers above (Ekman's published works and official materials, the Ekman system, the scholarly-text side):
 
-- 「不存在任何单一、决定性的欺骗信号；没有任何肌肉抽动、面部表情或手势能绝对证明一个人在撒谎。」
-- 面部线索必须被声音、言语或身体的线索印证才许用；同一张脸内，单个线索须重复出现、最好再被另一类面部线索印证；信号**缺失**也不证明真话。
+- "There is no single, definitive signal of deceit; no muscle twitch, facial expression, or gesture can absolutely prove that a person is lying."
+- Facial cues may be used only when corroborated by vocal, verbal, or bodily cues; within the same face, a single cue must recur and ideally be corroborated by another type of facial cue; the **absence** of a signal does not prove truthfulness either.
 
-**本附录的产出物只有一个**：一张写满 AU 描述、情绪假设与替代解释的练习记录（模板见第九节）。它通向第 4 级「情绪 ≠ 谎言」的自检，和第 5 级「用提问核查」，不通向任何当场结论。
-
----
-
-## 二、训练前准备
-
-### 2.1 素材从哪来（先讲合法与合规，再讲好用）
-
-本课不提供题库，素材由师生自备（SKILL.md 局限节同此口径）。按下面的优先级取材：
-
-1. **自己的脸（首选，零风险）**：镜子练习与自拍定格——你对自己的脸有完全的使用权，且能亲身体会每个 AU 的肌肉感（第三节词典每条都配了镜子做法）。自拍素材只存本地、不外传。
-2. **公开访谈 / 公开演讲视频**：新闻发布会、公开访谈、脱口秀等公开发布的影像，仅作**个人学习定格分析**：只在本地播放、截图自用，不剪辑发布、不上传任何平台、不作商业用途、不对当事人做公开的真伪或人格判断。练习记录里当事人一律用代称（与 SKILL.md「讲述代称化」一致）。
-3. **影视剧截图/片段**：演员的表情是**表演**——它的用处是练 AU 描述与组合识别（肌肉配置通常清晰、夸张、好认），没用的地方是练「真假判断」：演员没有在对你撒谎，也没有真实情绪可验。记录表「素材类型」栏必须标明「表演素材」，结论只许到描述层。
-4. **熟人的照片/视频**：必须先征得本人同意（与第 4.5 级录音练习同一纪律）；不同意的、偷拍偷录的一律不用。用完按对方要求删除。
-5. **素材合规规则**：真实案件当事人、求助者、未成年人的影像不作练习素材；对真实个人可作个案分析，但结论封顶「值得追问」并附免责协议，不作测谎结论。
-
-### 2.2 定格图怎么截（操作步骤）
-
-1. 选一段表情变化明显的片段，先**正常速度看一遍**，只记「大概第几秒脸变了」，不暂停、不回放——这一遍模拟真实相处中的你。
-2. 第二遍用播放器的逐帧/慢放功能（0.25 倍速或逐帧键）回到变化点附近，截三张图：**变化前（基线脸）→ 峰值帧（表情最强的一帧）→ 变化后（恢复帧）**。三帧成组，缺基线帧的定格图不许单独解读（没有对照就没有「变化」，这是身体观察附录基线纪律在脸上的版本）。
-3. 每张图登记：来源（代称）、时间戳、素材类型（真实/表演）、情境一句话（当时在说什么话题）。**先登记情境，再开始描述**——情境是后面列替代解释的库存。
-4. 画质底线：脸部太小、严重压缩、翻拍模糊的帧直接弃用。先核查载体再解读信号（案例库 C19 的教训：病毒片段可能是翻拍/压缩产物）。
-
-### 2.3 练习环境与节奏
-
-- **地点与工具**：一面镜子（或手机前置摄像头预览）、定格图、第九节的双栏记录表。镜子练习时关掉美颜与滤镜——磨皮会抹掉 AU6 的眼角细纹和 AU9 的鼻梁皱纹，等于把教材涂掉。
-- **单次时长**：建议一次练 20–30 分钟、只练一个阶段（第七节），练完立刻做合上材料的检索自测（默写本阶段的 AU 或组合），不许靠重读讲义冒充复习（教学协议第 3 步）。
-- **观察者日志先行**：每次练习前先写一行自己的状态与先入之见（累不累、对素材里这个人的好恶、刚才被什么信息锚定），与第 0 级贯穿练习衔接；复盘时对照这一行。
-- **置信度标记**：每次写情绪假设时，在旁边标一个自评置信度（低/中/高）。专盯「最笃定的错」——标了高置信却对错的条目，当场搞懂并标记隔几天复测（教学协议第 5 步，hypercorrection）。
+**This appendix has exactly one output**: a practice record filled with AU descriptions, emotion hypotheses, and alternative explanations (template in Section IX). It leads to the Level 4 self-check, "Emotion ≠ Lying," and to Level 5, "Checking by Asking Questions," not to any on-the-spot conclusion.
 
 ---
 
-## 三、先学描述语言：FACS 思维与强度标尺
+## II. Preparation Before Training
 
-### 3.1 FACS 是什么、不是什么
+### 2.1 Where Materials Come From (Legality and Compliance First, Then Usefulness)
 
-- FACS（Facial Action Coding System，面部动作编码系统）是「一套全面、基于解剖学的、描述一切可见面部运动的系统」，把表情拆成单个肌肉运动成分，即动作单元（Action Units，AUs）（艾克曼公开著作与官方材料，艾克曼体系）。
-- **编号是任意的**：数字大小不表示强度、部位顺序或情绪类别；编码依据是「外观变化」，不是直接测肌肉电活动（艾克曼公开著作与官方材料）。所以 AU12 不比 AU6「更高级」，只是另一个动作。
-- **FACS 本身不含情绪标签**：它只描述「脸动了什么」；从 AU 组合推断情绪，要另借助 EMFACS/FACSAID 等解释性资源与语境（艾克曼公开著作与官方材料）。把某个 AU 直接等同于某种情绪或「说谎」，违背系统设计——这是本附录全部练习的第一纪律。
-- **门槛要诚实**：完整 FACS 自学手册通常需 50–100 小时（官网 FACS 专页口径；同一官网培训页另有「至少 100 小时」之说，两说并存，不调和，艾克曼公开著作与官方材料）；FACS Final Test 是其体系内的唯一熟练度标准。本附录教的是**小白版的 AU 描述习惯**（只覆盖第四节词典里的 AU、只用白话强度），不是 FACS 认证训练，练完不许自称「会 FACS 编码」。
-- 〔本条实证状态：仅经验——属体系自述与官网口径（C 级，PEG 来源）；FACS 作为研究测量工具的地位另有学术使用历史，但「学完多久、考过才算会」是体系内规定，不是实验结论。〕
+This course does not provide a question bank; materials are prepared by tutor and learner themselves (the same criteria as in the Limitations section of SKILL.md). Source materials in the following order of priority:
 
-### 3.2 强度标尺（小白简化版）
+1. **Your own face (first choice, zero risk)**: Mirror practice and selfie stills — you have complete rights to use your own face, and you can personally feel the muscle sensation of each AU (every entry in the Section III dictionary comes with a mirror routine). Selfie materials are stored only locally and not shared externally.
+2. **Public interview / public speech videos**: Publicly released footage such as press conferences, public interviews, and talk shows, used only for **personal-learning still-frame analysis**: played only locally, screenshots for personal use only, no edited publication, no uploading to any platform, no commercial use, and no public judgments about the person's truthfulness or personality. In practice records, the person is always referred to by a pseudonym (consistent with "Pseudonymization in Narration" in SKILL.md).
+3. **Film and TV stills/clips**: An actor's expression is a **performance** — its use is for practicing AU description and combination recognition (the muscle configurations are usually clear, exaggerated, and easy to recognize); where it is useless is for practicing "true/false judgments": the actor is not lying to you, and there is no real emotion to verify. The "Material type" column of the record form must be marked "performance material," and conclusions may go only as far as the description layer.
+4. **Photos/videos of acquaintances**: You must first obtain the person's own consent (the same discipline as the Level 4.5 recording exercise); material without consent, or secretly photographed/recorded, must never be used. Delete it after use as the other person requests.
+5. **Material compliance rules**: Images of parties to real cases, help-seekers, and minors are not to be used as practice materials; a real individual may be analyzed as a case, but the conclusion is capped at "worth asking about" with a disclaimer agreement attached, and no lie-detection conclusion may be drawn.
 
-艾克曼公开著作与官方材料：每个 AU 可在编号后加字母标强度——A 痕迹（Trace）／B 轻微（Slight）／C 明显（Marked or pronounced）／D 强烈（Severe or extreme）／E 最大（Maximum，该个体所能达到的上限）。另有侧别标记：R/L 表仅右/左侧出现。
+### 2.2 How to Capture Still Frames (Operating Steps)
 
-小白版用法（教学简化，非 FACS 原规定）：
+1. Choose a segment with obvious expression change and first **watch it once at normal speed**, noting only "roughly at which second the face changed," without pausing or replaying — this pass simulates you in real interaction.
+2. On the second pass, use the player's frame-by-frame/slow-motion function (0.25× speed or the frame-step key) to return to near the point of change and capture three images: **before the change (baseline face) → peak frame (the frame where the expression is strongest) → after the change (recovery frame)**. The three frames form a set; a still frame lacking a baseline frame must not be interpreted on its own (without a comparison there is no "change"; this is the face version of the baseline discipline in the Body Observation Appendix).
+3. Register each image: source (pseudonym), timestamp, material type (real/performance), and a one-sentence context (what topic was being discussed at the time). **Register the context first, then begin describing** — the context is your stockpile for listing alternative explanations later.
+4. Image-quality floor: frames where the face is too small, severely compressed, or blurred from re-recording are discarded outright. Check the carrier before interpreting the signal (the lesson of case card C19 in the case library: a viral clip may be a re-recorded/compressed artifact).
 
-- 描述时给每个 AU 加一个粗强度：**弱 / 中 / 强**，对应着 B / C / D 的大致位置即可；看到单侧出现的动作，额外注明「左侧」「右侧」——单侧信息在轻蔑与不对称判断里要用到（见第五节）。
-- A（痕迹级）对新手不可靠：觉得「好像动了一下又不确定」时，记「疑似，不计入」——没看清就当没发生，不许回放脑补（与身体观察附录「吐舌尖」条同一纪律）。
+### 2.3 Practice Environment and Rhythm
 
-### 3.3 三个近亲概念先分清（后面训练阶段反复用）
+- **Place and tools**: A mirror (or a phone front-camera preview), still frames, and the two-column record form in Section IX. During mirror practice, turn off beauty filters — skin smoothing erases the crow's feet of AU6 and the nose wrinkles of AU9, which is equivalent to wiping out the textbook.
+- **Session length**: It is recommended to practice 20–30 minutes at a time, on only one stage (Section VII), and immediately after finishing do a closed-book retrieval self-test (write out from memory the AUs or combinations of this stage); re-reading the handout must not be passed off as review (Step 3 of the teaching protocol).
+- **Observer log first**: Before each practice session, write one line about your own state and preconceptions (whether you are tired, your likes/dislikes toward the person in the material, what information just anchored you), connecting with the through-line exercise of Level 0; compare against this line when reviewing.
+- **Confidence marking**: Each time you write an emotion hypothesis, mark a self-rated confidence beside it (low/medium/high). Keep a special eye on "the most confident mistakes" — entries marked high-confidence that turn out wrong should be understood on the spot and marked for retesting a few days later (Step 5 of the teaching protocol, hypercorrection).
 
-| 名称 | 区别在哪 | 白话 | 出处 |
+---
+
+## III. First Learn the Descriptive Language: FACS Thinking and the Intensity Scale
+
+### 3.1 What FACS Is and Is Not
+
+- FACS (Facial Action Coding System) is "a comprehensive, anatomy-based system for describing all visible facial movement," breaking expressions down into individual muscle-movement components, namely Action Units (AUs) (Ekman's published works and official materials, the Ekman system).
+- **The numbering is arbitrary**: the size of the number does not indicate intensity, order of location, or emotion category; coding is based on "appearance changes," not on directly measuring muscle electrical activity (Ekman's published works and official materials). So AU12 is not "more advanced" than AU6; it is simply a different movement.
+- **FACS itself contains no emotion labels**: it only describes "what the face did"; inferring emotion from AU combinations requires additionally drawing on interpretive resources such as EMFACS/FACSAID and on context (Ekman's published works and official materials). Equating a given AU directly with a certain emotion or with "lying" violates the system's design — this is the first discipline of all practice in this appendix.
+- **Be honest about the threshold**: The complete FACS self-study manual usually takes 50–100 hours (the criteria on the official website's FACS page; another training page on the same official website says "at least 100 hours" — the two accounts coexist and are not reconciled, Ekman's published works and official materials); the FACS Final Test is the sole proficiency standard within its system. What this appendix teaches is a **beginner version of AU description habits** (covering only the AUs in the Section IV dictionary and using only plain-language intensity), not FACS certification training; after finishing, you must not claim to "be able to do FACS coding."
+- [Empirical status of this item: experience-only — this is in-system self-description and official-website criteria (grade C, PEG source); FACS's standing as a research measurement tool has its own history of scholarly use, but "how long it takes to learn and that you must pass the test to count as competent" are in-system rules, not experimental conclusions.]
+
+### 3.2 The Intensity Scale (Beginner Simplified Version)
+
+Ekman's published works and official materials: each AU can have a letter added after its number to mark intensity — A Trace / B Slight / C Marked or pronounced / D Severe or extreme / E Maximum (the upper limit that individual can reach). There are also laterality markers: R/L indicating appearance only on the right/left side.
+
+Beginner usage (a teaching simplification, not the original FACS rule):
+
+- When describing, give each AU a rough intensity: **weak / medium / strong**, roughly corresponding to the positions of B / C / D; when you see a movement appearing on one side only, additionally note "left side" or "right side" — unilateral information is needed for contempt and asymmetry judgments (see Section V).
+- A (trace level) is unreliable for beginners: when you feel "it seemed to move but I'm not sure," record "suspected, not counted" — if you didn't see it clearly, treat it as if it didn't happen; do not fill it in from replaying it in your head (the same discipline as the "tongue-tip protrusion" entry in the Body Observation Appendix).
+
+### 3.3 First Distinguish Three Closely Related Concepts (Used Repeatedly in Later Training Stages)
+
+| Name | Where the difference lies | In plain language | Source |
 |---|---|---|---|
-| 宏表情（macro） | 时长正常（多源转述为约 0.5–4 秒）、全脸完整配置 | 平时看到的所有正常表情 | 艾克曼公开著作与官方材料 |
-| 微表情（micro） | 时长极短（口径见第六节），或只剩被掐断/中和/掩饰后的**片段** | 一闪而过的漏网表情 | 艾克曼公开著作与官方材料 |
-| 微妙表情（subtle） | 区别在**强度/完整度**不在时长：只动一小部分脸，或全脸但幅度极小 | 情绪刚起步、很弱，或正被压着的「小号」表情；这是 SETT 的训练对象 | 艾克曼公开著作与官方材料 |
-| 被掐断的表情（squelched） | 表情进行中被本人察觉并**中途打断**、常随即换上另一表情 | 「刚要变脸又收回去」——术语是 squelched，**不是 squashed**；艾克曼公开著作与官方材料 的推测：时间压缩型微表情多属自我未察觉者，squelched 型属自我察觉并半途掐断者 | 艾克曼公开著作与官方材料 |
+| Macro-expression (macro) | Normal duration (reported by multiple sources as about 0.5–4 seconds), complete whole-face configuration | All the normal expressions you usually see | Ekman's published works and official materials |
+| Microexpression (micro) | Extremely short duration (criteria in Section VI), or only a **fragment** remaining after being cut off/neutralized/masked | A fleeting expression that slips through | Ekman's published works and official materials |
+| Subtle expression (subtle) | The difference lies in **intensity/completeness**, not duration: only a small part of the face moves, or the whole face but with extremely small amplitude | An emotion just starting, very weak, or being suppressed — a "small-size" expression; this is what SETT trains | Ekman's published works and official materials |
+| Squelched expression (squelched) | During an expression, the person notices it and **interrupts it midway**, often immediately switching to another expression | "Just about to change expression, then taking it back" — the term is squelched, **not squashed**; the conjecture in Ekman's published works and official materials: time-compressed microexpressions mostly belong to people unaware of themselves, while the squelched type belongs to people who are self-aware and cut it off halfway | Ekman's published works and official materials |
 
-〔本组实证状态：有争议——四者的定义属艾克曼体系（其原始界定 1969 年即已提出微表情两型）；其中微表情的**实际出现形态**受 Porter & ten Brinke (2008) 实验修正：真实数据里出现的只有半脸片段型，全脸完整型为 0（见第六节）。〕
-
----
-
-## 四、AU 白话词典
-
-> 收录范围：只收本课材料中实际出现的 AU——其中点名的 AU1、2、4、6、12，以及 EMFACS 情绪原型组合里用到的 AU5、7、9、14、15、17、20、23、26，共 **14 个**。本课未收录的 AU（如其他编号）一律不补，见文末留空清单。
-> 每条格式：**AU 编号与名称**（名称以艾克曼公开著作与官方材料的原文命名为准；现有材料只给组合、未单独命名的，按组合中描述的动作给白话名并注明）→ 长什么样（形态怎么认）→ 镜子前怎么自己做出来 → 易混提醒。
-> 统一实证状态说明：AU 是**描述单位**，不是「信号→含义」条目——给肌肉动作命名本身不需要、也没有「被验证」一说；需要标状态的是从 AU 到情绪的那一步推断，那一步的状态标在第五节每个组合上。本节每条末尾的标注，标的是该 AU 的核查成色。
-
-### 眉额组
-
-- **AU1 内眉上提**（原文命名：内眉上提＝额肌内侧部）〔成色：原文命名〕
-  - 怎么认：只有眉头（眉毛内侧端）往上提，眉尾基本不动；两侧眉头一起上提时，眉毛呈「八」字上半段，额头中央出现竖向或倒三角的细纹。
-  - 镜子做法：想象听到一个坏消息，只把眉头往上揪——用手指轻按住眉尾不让它动，再试着抬眉，能帮你找到「只动内侧」的感觉。
-  - 易混：和 AU2 的区别只在部位——眉尾动了就是混了 AU2；整条眉毛均匀抬高多半是 AU1+2 一起（惊讶、恐惧组合，见第五节）。
-
-- **AU2 外眉上提**（原文命名：外眉上提）〔成色：原文命名〕
-  - 怎么认：眉尾（眉毛外侧端）往上提，眉头基本不动，眉毛外侧呈上扬弧线。
-  - 镜子做法：对着镜子做「挑眉」的后半截——只挑眉尾。做不出来很正常，这个动作很多人无法单独完成，做不出就在词典里记「自体体验缺失」，观察别人时放慢逐帧看。
-  - 易混：日常单独出现的 AU2 较少（此句为观察经验提示，非本课结论，标**教学提示**）；它在原型组合里总是与 AU1 成对出现（惊讶 1+2、恐惧 1+2+4）。
-
-- **AU4 眉毛降低**（原文命名：眉毛降低）〔成色：原文命名〕
-  - 怎么认：眉毛整体往下压、同时往中间靠拢，眉心挤出竖纹（「川」字纹），上眼睑被眉毛压低。它是「皱眉」的主动作。
-  - 镜子做法：对着镜子生气，或者假装看清一张写满小字的纸——眉毛下压靠拢就是 AU4。两种做法做出的 AU4 一模一样，这正是 Barrett 边界的活教材：同一动作，一个来自愤怒、一个来自用力看（见第九节替代解释清单）。
-  - 易混：AU4 常与 AU1 同时出现（悲伤 1+4、恐惧 1+2+4）：眉头一边上提一边被往下拉，呈拧着的「八字＋川字」混合形，别漏记其中任何一个。
-
-### 眼部组
-
-- **AU5 上眼睑上提**（白话名；艾克曼公开著作与官方材料 组合中以「5B」形式出现，未单独命名；身体观察附录 8.2 对应描述为「眼睛睁大、上眼睑上提」）〔成色：组合内出现〕
-  - 怎么认：上眼睑往上抬，露出更多眼白（尤其虹膜上方），眼睛显得「睁大了」。
-  - 镜子做法：突然盯住镜子里自己的眼睛并睁大——注意是眼睑上抬，不是眉毛上抬（用手轻按眉毛再睁眼，可以把两者分开）。
-  - 易混：与 AU1+2 的「眉毛抬高」是两回事：眉毛动而眼睑不动，是惊讶不完整；眼睑绷紧收窄则是 AU7，方向相反。
-
-- **AU6 脸颊上提**（原文命名：脸颊上提/眼轮匝肌；原文明确为眼轮匝肌外侧部 orbicularis oculi pars lateralis）〔成色：原文命名〕
-  - 怎么认：脸颊往上顶，眼睛下方的肉堆起来，眼角挤出细纹（鱼尾纹方向），下眼睑上推、眼睛变弯。这是全词典最重要的一条——真笑的关键零件（见 5.3 节）。
-  - 镜子做法：想一件真好笑的事笑出来，看眼角纹与颊部上顶；再做一个「只动嘴」的礼貌笑对比——后者脸颊不动。自己做不出强 AU6 也正常，重点是认得出两者差别。
-  - 易混：眯眼（AU7 方向的眼睑收紧）也会挤出一点眼角纹，区别在脸颊：AU6 时颊部整体上提、眼下堆肉，AU7 时颊部不动、只是眼睑收紧。
-
-- **AU7 眼睑收紧**（白话名；艾克曼公开著作与官方材料 组合中出现，未单独命名；身体观察附录 8.2 对应描述为「瞪视、眼睑绷紧」）〔成色：组合内出现〕
-  - 怎么认：上下眼睑绷紧收窄，眼裂变小但视线集中，呈「瞪视」感；下眼睑出现一条绷紧的线。
-  - 镜子做法：假装迎着强风看远处，或对着镜子「瞪」一眼——眼睑收紧就是 AU7。注意别同时皱眉（那是混入 AU4）。
-  - 易混：近视眯眼、强光眯眼的外观与 AU7 高度相似——先排除视力与光线，再谈组合（愤怒、恐惧组合里才用它）。
-
-### 鼻颊组
-
-- **AU9 鼻部皱起**（白话名；艾克曼公开著作与官方材料 厌恶组合 9+15+17 中出现，未单独命名；身体观察附录 8.2 对应描述为「皱鼻、鼻梁起皱」）〔成色：组合内出现〕
-  - 怎么认：鼻梁上部皱起横纹，上唇被往上牵动，鼻翼上提——整张脸像闻到臭味时鼻子那一块的反应。
-  - 镜子做法：想象闻到变质牛奶，鼻子先动——就是它。也可以对着镜子做「兔子鼻」快速皱两下找感觉。
-  - 易混：打喷嚏前、鼻子痒时也会皱鼻；单凭 AU9 不许下任何结论，它只在厌恶组合里才有体系内含义。
-
-### 唇颌组
-
-- **AU12 唇角上拉**（原文命名：唇角上拉）〔成色：原文命名〕
-  - 怎么认：嘴角往斜上方（朝向耳朵方向）拉起，脸颊随之上移，法令纹加深。它是「笑」的嘴部主动作。
-  - 镜子做法：正常笑一下，嘴角的轨迹是斜上而非横向——横向拉向耳朵的是另一种笑法（纳瓦罗体系对「假笑」的描述之一，见 5.3 节，两家说法并列）。
-  - 易混：单侧出现的 AU12 是轻蔑组合的一半（见 AU14 与第五节）；双侧 AU12 无 AU6 时，只是「嘴在笑」，不许直接记「愉悦」。
-
-- **AU14 收紧肌收紧**（白话名按组合描述；艾克曼公开著作与官方材料 轻蔑组合记为 R12A+R14A，未给中文名；艾克曼公开著作与官方材料 对轻蔑面孔的描述为「单侧唇角收紧并上提，unilateral lip corner tighten and raise」）〔成色：组合内出现〕
-  - 怎么认：一侧嘴角被收紧、微微上提，同侧脸颊出现一个小酒窝样的凹陷，嘴角像被一根线斜着拽住。
-  - 镜子做法：做一个「不屑」的表情，只动一边嘴角——收紧感就是 AU14。很多人只能做动一侧，做不出的一侧记下来，这本身就是「不对称很常见」的自体证据。
-  - 易混：单侧面部习惯、嚼食未咽、牙不适都会造成单侧嘴角异常——轻蔑是七组合里替代解释最多的一条（见第五节）。
-
-- **AU15 唇角下拉**（白话名；艾克曼公开著作与官方材料 悲伤 1+4+15、厌恶 9+15+17 中出现，未单独命名；身体观察附录 8.2 对应描述为「唇角下拉」）〔成色：组合内出现〕
-  - 怎么认：嘴角往下坠，嘴呈倒 U 形，下唇可被微微顶出。
-  - 镜子做法：做委屈脸，嘴角下坠就是 AU15；松开后对比中性脸，记住下坠的幅度感。
-  - 易混：有些人中性脸时嘴角天生下垂（身体观察附录第三节「表情基线」同此警告）——没有基线帧对照，不许把天生下垂记成 AU15 事件。
-
-- **AU17 下巴上推**（白话名；艾克曼公开著作与官方材料 厌恶组合中出现，未单独命名；身体观察附录 8.2 对应描述为「下巴上推、下唇顶起」）〔成色：组合内出现〕
-  - 怎么认：下巴的皮肤被往上推挤出皱褶（下巴呈「核桃纹」），下唇被顶起上翻。
-  - 镜子做法：做「要哭忍住」的下半脸，或用力把下唇往上顶——下巴起皱就是 AU17。
-  - 易混：抿嘴忍哭、忍笑时都可能带 AU17；它在词典里的体系内位置只在厌恶组合，单独出现时只记描述。
-
-- **AU20 唇部横向拉紧**（白话名；艾克曼公开著作与官方材料 恐惧组合中出现，未单独命名；身体观察附录 8.2 对应描述为「嘴唇横向拉紧」）〔成色：组合内出现〕
-  - 怎么认：嘴唇被横向拉长绷紧，嘴角往两侧平移，唇部变薄，呈一条紧绷的横线。
-  - 镜子做法：想象突然被吓一跳、嘴来不及张开先横向绷住——或对着镜子发「咦——」的长音看嘴形，接近但注意恐惧组合里它不伴随笑意。
-  - 易混：忍痛、憋气用力时嘴也会横向绷紧；AU20 极少单独解读，只在恐惧组合中计数。
-
-- **AU23 唇部收紧**（白话名；艾克曼公开著作与官方材料 愤怒组合 4+5+7+23 中出现，未单独命名；身体观察附录 8.2 对应描述为「嘴唇收紧抿成线」）〔成色：组合内出现〕
-  - 怎么认：双唇收紧、互相压迫，唇红部分变窄甚至像「抿成一条线」，唇周肌肉绷紧。
-  - 镜子做法：生气忍住不说话，抿紧嘴唇——就是 AU23。与 AU20 的区别：AU23 是**收紧变窄**，AU20 是**横向拉长**，镜子前各做一次对比记牢。
-  - 易混：唇压缩（身体观察附录的纳瓦罗条目）描述的正是近似动作——同一动作，两家体系：纳瓦罗读作压力安抚（C 级），艾克曼体系里它只是愤怒组合的一个零件。两家并列，不合并。
-
-- **AU26 下巴下落**（白话名；艾克曼公开著作与官方材料 惊讶、恐惧组合中出现，未单独命名；身体观察附录 8.2 对应描述为「下巴掉下来、嘴微微张开」）〔成色：组合内出现〕
-  - 怎么认：下颌松落，上下唇分开、嘴微微张开，牙齿可微露；是「下巴掉了」的字面样子。
-  - 镜子做法：做吃惊状放松下巴让它掉下来——注意是**松落**不是主动大张嘴；主动张大是另一回事，强度记法不同。
-  - 易混：打哈欠、发呆走神、鼻塞用嘴呼吸都会让下巴下落；脱离惊讶/恐惧的组合语境时，它什么都不表示。
-
-> 词典使用纪律：描述一张脸时，只许用本词典的 AU 写事实栏；词典里没有的动作，写白话形态描述（如「左眼角抽动了一下」）并标「无对应 AU（本课未覆盖）」，**不许自创编号**。
+[Empirical status of this set: contested — the definitions of the four belong to the Ekman system (its original delineation already proposed the two types of microexpression in 1969); among them, the **actual form in which microexpressions appear** was experimentally revised by Porter & ten Brinke (2008): in real data only the half-face fragment type appears, and the full-face complete type is 0 (see Section VI).]
 
 ---
 
-## 五、七种基本情绪的整脸组合识别
+## IV. Plain-Language AU Dictionary
 
-### 5.1 组合表（EMFACS 原型，以艾克曼公开著作与官方材料 为准）
+> Scope of coverage: Only AUs actually appearing in this course's materials are included — the named AU1, 2, 4, 6, 12, and AU5, 7, 9, 14, 15, 17, 20, 23, 26 used in the EMFACS emotion prototype combinations, **14 in total**. AUs not covered in this course (such as other numbers) are not supplemented at all; see the left-blank list at the end.
 
-读脸的正确单位是**组合**，不是单个动作。下表是 EMFACS/FACSAID 传统表里的情绪原型组合（艾克曼公开著作与官方材料）：
+> Format of each entry: **AU number and name** (names follow the original naming in Ekman's published works and official materials; where the existing materials give only a combination without naming it separately, a plain-language name is given based on the movement described in the combination and noted as such) → what it looks like (how to recognize the form) → how to produce it yourself in front of a mirror → confusion warnings.
+> Unified empirical status note: An AU is a **descriptive unit**, not a "signal → meaning" entry — naming a muscle movement itself does not need, and does not admit of, "being verified"; what needs a status label is the inferential step from AU to emotion, and the status of that step is labeled on each combination in Section V. The label at the end of each entry in this section indicates how well that AU has been checked.
 
-| 情绪 | 原型组合（AU） | 整脸长什么样（镜子可比划） |
+### Brow and Forehead Group
+
+- **AU1 Inner Brow Raise** (original naming: inner brow raise = medial part of the frontalis muscle) [soundness: original naming]
+  - How to recognize it: Only the inner brow (the medial end of the eyebrow) rises, while the tail of the brow barely moves; when both inner brows rise together, the brows form an inverted-V / shallow roof shape, and vertical or inverted-triangular fine lines appear in the center of the forehead.
+  - Mirror routine: Imagine hearing bad news and pull only the inner brows upward — lightly press the brow tails with your fingers so they cannot move, then try to raise the brows; this helps you find the feeling of "moving only the inner part."
+  - Easy to confuse: The difference from AU2 lies only in location — if the brow tail moved, AU2 is mixed in; the whole brow raised evenly is most likely AU1+2 together (the surprise and fear combinations, see Section V).
+
+- **AU2 Outer Brow Raise** (original naming: outer brow raise) [soundness: original naming]
+  - How to recognize it: The brow tail (the lateral end of the eyebrow) rises, the inner brow barely moves, and the outer part of the brow forms an upward arc.
+  - Mirror routine: In front of the mirror, do the second half of "raising an eyebrow" — raise only the brow tail. It is normal if you cannot do it; many people cannot perform this movement in isolation. If you cannot, record "no first-person experience" in the dictionary and watch others frame by frame in slow motion.
+  - Easy to confuse: AU2 appearing alone in daily life is relatively uncommon (this sentence is an observational-experience tip, not a conclusion of this course, labeled a **teaching tip**); in the prototype combinations it always appears paired with AU1 (surprise 1+2, fear 1+2+4).
+
+- **AU4 Brow Lowerer** (original naming: brow lowerer) [soundness: original naming]
+  - How to recognize it: The brows as a whole press downward and simultaneously draw toward the center, squeezing vertical lines between them (three-vertical-lines pattern), and the upper eyelids are pressed down by the brows. It is the main movement of "frowning."
+  - Mirror routine: Get angry in front of the mirror, or pretend to make out a sheet of paper covered in small print — brows pressing down and drawing together is AU4. The AU4 produced by the two routines is identical, and this is precisely a living teaching example of the Barrett boundary: the same movement, one arising from anger and one from straining to see (see the alternative-explanation list in Section IX).
+  - Easy to confuse: AU4 often appears together with AU1 (sadness 1+4, fear 1+2+4): the inner brow is raised on the one hand and pulled downward on the other, forming a twisted mixture of "inverted-V shape + vertical lines"; do not fail to record either one.
+
+### Eye Group
+
+- **AU5 Upper Lid Raise** (plain-language name; appears in the form "5B" in combinations in Ekman's published works and official materials, not named separately; the corresponding description in Section 8.2 of the Body Observation Appendix is "eyes widen, upper eyelid raised") [soundness: appears within a combination]
+  - How to recognize it: The upper eyelid lifts, exposing more of the white of the eye (especially above the iris), and the eyes look "widened."
+  - Mirror routine: Suddenly fix your gaze on your own eyes in the mirror and widen them — note that it is the eyelid lifting, not the brow lifting (lightly pressing the brow and then opening the eyes wide can separate the two).
+  - Easy to confuse: This is a different matter from the "brows raised" of AU1+2: brows moving while eyelids do not is incomplete surprise; eyelids tensing and narrowing is AU7, in the opposite direction.
+
+- **AU6 Cheek Raise** (original naming: cheek raise / orbicularis oculi; the original text specifies the lateral part of the orbicularis oculi, orbicularis oculi pars lateralis) [soundness: original naming]
+  - How to recognize it: The cheeks push upward, the flesh below the eyes piles up, fine lines are squeezed out at the eye corners (in the crow's-feet direction), the lower eyelid pushes up, and the eyes become curved. This is the most important entry in the entire dictionary — the key component of a genuine smile (see Section 5.3).
+  - Mirror routine: Think of something genuinely funny and smile, watching the eye-corner lines and the cheeks pushing up; then make a "mouth-only" polite smile for comparison — in the latter, the cheeks do not move. It is normal if you cannot produce a strong AU6 yourself; the point is to be able to recognize the difference between the two.
+  - Easy to confuse: Squinting (eyelid tightening in the AU7 direction) also squeezes out some eye-corner lines; the difference lies in the cheeks: with AU6 the cheek as a whole rises and flesh piles up below the eye, whereas with AU7 the cheek does not move and only the eyelid tightens.
+
+- **AU7 Lid Tightener** (plain-language name; appears in combinations in Ekman's published works and official materials, not named separately; the corresponding description in Section 8.2 of the Body Observation Appendix is "staring, eyelids tensed") [soundness: appears within a combination]
+  - How to recognize it: The upper and lower eyelids tense and narrow, the eye opening becomes smaller but the gaze is concentrated, giving a "staring" impression; a tensed line appears on the lower eyelid.
+  - Mirror routine: Pretend to look into the distance against a strong wind, or "glare" once at the mirror — eyelid tightening is AU7. Take care not to frown at the same time (that mixes in AU4).
+  - Easy to confuse: The appearance of myopic squinting and squinting in strong light is highly similar to AU7 — first rule out vision and lighting, then talk about combinations (it is used only in the anger and fear combinations).
+
+### Nose and Cheek Group
+
+- **AU9 Nose Wrinkler** (plain-language name; appears in the disgust combination 9+15+17 in Ekman's published works and official materials, not named separately; the corresponding description in Section 8.2 of the Body Observation Appendix is "nose wrinkled, bridge of the nose creased") [soundness: appears within a combination]
+  - How to recognize it: Horizontal lines wrinkle across the upper bridge of the nose, the upper lip is pulled upward, and the nostril wings rise — the reaction of the nose region when the whole face smells something foul.
+  - Mirror routine: Imagine smelling spoiled milk, with the nose moving first — that is it. You can also do a "bunny nose" in front of the mirror, wrinkling quickly twice to find the feeling.
+  - Easy to confuse: The nose also wrinkles before sneezing and when the nose itches; no conclusion may be drawn from AU9 alone — it has in-system meaning only within the disgust combination.
+
+### Lip and Jaw Group
+
+- **AU12 Lip Corner Puller** (original naming: lip corner puller) [soundness: original naming]
+  - How to recognize it: The mouth corners pull diagonally upward (toward the ears), the cheeks move up with them, and the nasolabial folds deepen. It is the main mouth movement of "smiling."
+  - Mirror routine: Smile normally; the trajectory of the mouth corners is diagonal-upward rather than horizontal — pulling horizontally toward the ears is a different way of smiling (one of the Navarro system's descriptions of a "false smile," see Section 5.3; the two accounts are presented side by side).
+  - Easy to confuse: AU12 appearing on one side is half of the contempt combination (see AU14 and Section V); bilateral AU12 without AU6 is only "the mouth is smiling" and must not be recorded directly as "enjoyment."
+
+- **AU14 Buccinator Tightening** (plain-language name based on the combination description; the contempt combination in Ekman's published works and official materials is recorded as R12A+R14A, with no Chinese name given; the description of the contempt face in Ekman's published works and official materials is "unilateral lip corner tighten and raise") [soundness: appears within a combination]
+  - How to recognize it: One mouth corner is tightened and slightly raised, a small dimple-like depression appears in the cheek on the same side, and the mouth corner looks as if pulled diagonally by a string.
+  - Mirror routine: Make a "disdainful" expression, moving only one mouth corner — the tightening sensation is AU14. Many people can move only one side; record the side you cannot do — this itself is first-person evidence that "asymmetry is common."
+  - Easy to confuse: Unilateral facial habits, unswallowed food being chewed, and tooth discomfort can all cause unilateral mouth-corner anomalies — contempt is the one of the seven combinations with the most alternative explanations (see Section V).
+
+- **AU15 Lip Corner Depressor** (plain-language name; appears in sadness 1+4+15 and disgust 9+15+17 in Ekman's published works and official materials, not named separately; the corresponding description in Section 8.2 of the Body Observation Appendix is "lip corners pulled down") [soundness: appears within a combination]
+  - How to recognize it: The mouth corners droop downward, the mouth forms an inverted U, and the lower lip may be slightly pushed out.
+  - Mirror routine: Make an aggrieved face; mouth corners drooping is AU15. After releasing, compare with a neutral face and remember the sense of the droop's amplitude.
+  - Easy to confuse: Some people's mouth corners naturally droop in a neutral face (the same warning as "expression baseline" in Section III of the Body Observation Appendix) — without a baseline-frame comparison, natural drooping must not be recorded as an AU15 event.
+
+- **AU17 Chin Raiser** (plain-language name; appears in the disgust combination in Ekman's published works and official materials, not named separately; the corresponding description in Section 8.2 of the Body Observation Appendix is "chin pushed up, lower lip raised") [soundness: appears within a combination]
+  - How to recognize it: The skin of the chin is pushed upward into wrinkles (the chin takes on a "walnut texture"), and the lower lip is pushed up and everted.
+  - Mirror routine: Make the lower half of an "about to cry but holding it back" face, or forcefully push the lower lip upward — the chin wrinkling is AU17.
+  - Easy to confuse: AU17 may accompany pressing the lips together to hold back tears or laughter; its in-system position in the dictionary is only in the disgust combination, and when it appears alone, record only the description.
+
+- **AU20 Lip Stretcher** (plain-language name; appears in the fear combination in Ekman's published works and official materials, not named separately; the corresponding description in Section 8.2 of the Body Observation Appendix is "lips stretched horizontally tight") [soundness: appears within a combination]
+  - How to recognize it: The lips are stretched horizontally long and taut, the mouth corners shift sideways, the lips become thinner, forming a taut horizontal line.
+  - Mirror routine: Imagine being suddenly startled, the mouth not yet able to open and first stretching horizontally taut — or make a long "ee—" sound in front of the mirror and watch the mouth shape; it is close, but note that in the fear combination it is not accompanied by any hint of a smile.
+  - Easy to confuse: The mouth also stretches horizontally taut when enduring pain or straining while holding one's breath; AU20 is almost never interpreted alone and counts only within the fear combination.
+
+- **AU23 Lip Tightener** (plain-language name; appears in the anger combination 4+5+7+23 in Ekman's published works and official materials, not named separately; the corresponding description in Section 8.2 of the Body Observation Appendix is "lips tightened and pressed into a line") [soundness: appears within a combination]
+  - How to recognize it: The two lips tighten and press against each other, the red part of the lips narrows and may even look "pressed into a single line," and the muscles around the lips tense.
+  - Mirror routine: Angry and holding back from speaking, press the lips tightly together — that is AU23. The difference from AU20: AU23 is **tightening and narrowing**, AU20 is **horizontal lengthening**; do each once in front of the mirror and compare to memorize them.
+  - Easy to confuse: Lip compression (the Navarro entry in the Body Observation Appendix) describes precisely a similar movement — the same movement, two systems: Navarro reads it as stress pacification (grade C), while in the Ekman system it is merely one component of the anger combination. The two are presented side by side, not merged.
+
+- **AU26 Jaw Drop** (plain-language name; appears in the surprise and fear combinations in Ekman's published works and official materials, not named separately; the corresponding description in Section 8.2 of the Body Observation Appendix is "jaw drops, mouth slightly open") [soundness: appears within a combination]
+  - How to recognize it: The lower jaw slackens and drops, the upper and lower lips part and the mouth opens slightly, and the teeth may be slightly exposed; it is the literal appearance of "the jaw dropped."
+  - Mirror routine: Make a surprised face, relax the jaw and let it drop — note that it is a **slack drop**, not actively opening the mouth wide; actively opening wide is a different matter, recorded with a different intensity.
+  - Easy to confuse: Yawning, spacing out, and breathing through the mouth due to a blocked nose all make the jaw drop; outside the combination context of surprise/fear, it indicates nothing.
+
+> Dictionary use discipline: When describing a face, only the AUs in this dictionary may be used in the facts column; for movements not in the dictionary, write a plain-language description of the form (e.g., "the left eye corner twitched once") and mark it "no corresponding AU (not covered in this course)"; **inventing numbers is not allowed**.
+
+---
+
+## V. Recognizing Whole-Face Combinations of the Seven Basic Emotions
+
+### 5.1 Combination Table (EMFACS Prototypes, Following Ekman's Published Works and Official Materials)
+
+The correct unit for reading a face is the **combination**, not a single movement. The table below gives the emotion prototype combinations in the traditional EMFACS/FACSAID table (Ekman's published works and official materials):
+
+| Emotion | Prototype combination (AU) | What the whole face looks like (can be mimed in a mirror) |
 |---|---|---|
-| 愉悦 enjoyment | 6+12 | 眼睛和嘴一起笑：脸颊上提、眼角出纹＋嘴角斜上拉 |
-| 悲伤 sadness | 1+4+15 | 眉头呈八字又拧着、嘴角往下坠 |
-| 惊讶 surprise | 1+2+5B+26 | 全打开：眉毛整体抬高、眼睛睁大、下巴掉下来 |
-| 恐惧 fear | 1+2+4+5+7+20+26 | 眉毛拧成一团地抬着、眼睑绷紧、嘴横向拉紧、可伴下巴下落 |
-| 愤怒 anger | 4+5+7+23 | 眉压眼、眼瞪人、嘴抿紧成线 |
-| 厌恶 disgust | 9+15+17 | 像闻到臭味：皱鼻、唇角下拉、下唇被下巴顶起，整张脸往中间缩 |
-| 轻蔑 contempt | R12A+R14A（单侧） | 一边嘴角收紧上提，像单边冷笑；七种里唯一天生不对称的组合 |
+| Enjoyment | 6+12 | Eyes and mouth smiling together: cheeks raised, lines at the eye corners + mouth corners pulled diagonally up |
+| Sadness | 1+4+15 | Inner brows in an eight shape and twisted, mouth corners drooping down |
+| Surprise | 1+2+5B+26 | Everything opens: brows raised as a whole, eyes widened, jaw dropped |
+| Fear | 1+2+4+5+7+20+26 | Brows raised while twisted into a knot, eyelids tensed, mouth stretched horizontally tight, possibly accompanied by jaw drop |
+| Anger | 4+5+7+23 | Brows pressing on the eyes, eyes glaring, mouth pressed tight into a line |
+| Disgust | 9+15+17 | As if smelling something foul: nose wrinkled, lip corners pulled down, lower lip pushed up by the chin, the whole face contracting toward the center |
+| Contempt | R12A+R14A (unilateral) | One mouth corner tightened and raised, like a one-sided cold sneer; the only one of the seven that is inherently asymmetrical |
 
-补充坐标（艾克曼公开著作与官方材料）：官网现行 Universal Emotions 清单即此七种；轻蔑是 1986 年加入的——Ekman & Friesen (1986) 报告其单侧面孔在十种文化中识别率约 **75%**（双侧版本仅 36%、上唇上提仅 19%），被试均为有大众媒体接触的大学生，作者自陈此局限。而 2016 年他为 Atlas 项目调查 248 位情绪科学家，**超过 70% 认为证据确凿的只有五种**：enjoyment、anger、fear、sadness、disgust（surprise 共识度明显低，contempt 约 34%）——这不是他删改清单，而是学界共识度的报告；官网七种清单至今未改。两张单子并列，引用时必须注明用的是哪张。
+Supplementary coordinates (Ekman's published works and official materials): The current Universal Emotions list on the official website is exactly these seven; contempt was added in 1986 — Ekman & Friesen (1986) reported that its unilateral face was recognized at about **75%** across ten cultures (the bilateral version only 36%, upper-lip raise only 19%), with all participants being university students with mass-media exposure, a limitation the authors themselves noted. In 2016, in his survey of 248 emotion scientists for the Atlas project, **over 70% held that the evidence was conclusive for only five**: enjoyment, anger, fear, sadness, and disgust (consensus on surprise was markedly lower, and contempt about 34%) — this is not him revising the list, but a report on the degree of consensus in the field; the official website's seven-item list remains unchanged to this day. The two lists are presented side by side, and when citing, you must state which list you are using.
 
-〔本组统一实证状态：**有争议**。支持侧：艾克曼体系有跨文化识别研究的历史（1971 年 Fore 族研究确立六种、1986 年轻蔑十文化 75%）；批评侧：Russell (1994) 指出支持普遍性的研究受强制选择格式、被试内设计、预选摆拍照片等方法特征影响，改变这些特征后支持性结果减弱或消失（同行评议批评与综述，原文摘要核验）；Barrett et al. (2019) 审查 1,000+ 项发现后认为「常见看法」（表情与情绪一对一）未获支持，表达与情绪是多对多映射（同行评议批评与综述）。艾克曼阵营的当代官方版本（Ekman & Cordaro 2011）已从「单一原型」退到「家族」表述——每个情绪词指一个相关状态的家族、反应预编程但受经验塑造——但未让渡离散性与进化预设（同行评议批评与综述）。本附录不替任何一方统一口径。〕
+[Unified empirical status of this set: **contested**. Supporting side: the Ekman system has a history of cross-cultural recognition research (the 1971 Fore study established six, and contempt reached 75% across ten cultures in 1986); critical side: Russell (1994) pointed out that studies supporting universality are affected by methodological features such as forced-choice formats, within-subject designs, and preselected posed photographs, and that supportive results weaken or disappear when these features are changed (peer-reviewed critiques and reviews, verified against the original abstract); Barrett et al. (2019), after reviewing 1,000+ findings, held that the "common view" (a one-to-one correspondence between expressions and emotions) is not supported, and that expression and emotion form a many-to-many mapping (peer-reviewed critiques and reviews). The contemporary official version from the Ekman camp (Ekman & Cordaro 2011) has retreated from a "single prototype" to a "family" formulation — each emotion word refers to a family of related states, with reactions preprogrammed but shaped by experience — but has not conceded discreteness or the evolutionary presupposition (peer-reviewed critiques and reviews). This appendix does not unify the criteria on behalf of any side.]
 
-### 5.2 整脸识别五步（每次练习都走完，不许跳步）
+### 5.2 Five Steps for Whole-Face Recognition (Complete Them Every Practice, No Skipping Steps)
 
-1. **分三区扫**：按上区（眉额：AU1/2/4）→ 中区（眼颊鼻：AU5/6/7/9）→ 下区（唇颌：AU12/14/15/17/20/23/26）的顺序逐区看，只记 AU，不想情绪词。
-2. **凑组合**：把记下的 AU 串成一组，与 5.1 表逐行比对：完全对上某行 / 差一个 AU / 对不上任何行——三种结果都如实记，不许为了凑组合而「脑补」没看到的 AU。
-3. **查强度与侧别**：每个 AU 的强度是否够得上「看得清」而非痕迹级？有没有单侧动作（尤其唇角）？痕迹级与单侧都要在记录里单独标注。
-4. **给假设（不是结论）**：写成句式——「整脸配置与艾克曼体系的 X 原型组合（对上/差一项），据此提出情绪假设：X（置信度：低/中/高）」。差一项以上时，假设自动降一档置信度。
-5. **列替代解释**：从第九节的替代解释清单里至少挑两条写下来（生理、情境、文化、个体基线、表演/摆拍）。列不满两条，这张图不许进入任何判断，只许停在描述。
+1. **Scan in three zones**: In the order upper zone (brow and forehead: AU1/2/4) → middle zone (eyes, cheeks, nose: AU5/6/7/9) → lower zone (lips and jaw: AU12/14/15/17/20/23/26), look zone by zone, recording only AUs and not thinking of emotion words.
+2. **Assemble the combination**: String the recorded AUs into a set and compare row by row against the table in 5.1: exactly matching a row / one AU short / matching no row — record all three outcomes truthfully; do not "fill in" an AU you did not see in order to complete a combination.
+3. **Check intensity and laterality**: Is each AU's intensity enough to be "clearly visible" rather than trace-level? Are there unilateral movements (especially at the lip corners)? Both trace-level and unilateral movements must be marked separately in the record.
+4. **Give a hypothesis (not a conclusion)**: Write it in the sentence pattern — "The whole-face configuration (matches / is one item short of) the X prototype combination in the Ekman system; on this basis, the emotion hypothesis is: X (confidence: low/medium/high)." When it is more than one item short, the hypothesis automatically drops one confidence level.
+5. **List alternative explanations**: Pick at least two from the alternative-explanation list in Section IX and write them down (physiological, situational, cultural, individual baseline, performance/posing). If you cannot list two, the image must not enter any judgment and may remain only at the description level.
 
-### 5.3 真笑与社交笑：区别与边界
+### 5.3 Genuine Smiles and Social Smiles: The Distinction and Its Boundaries
 
-- **体系内区别点**（艾克曼体系，艾克曼公开著作与官方材料）：愉悦真笑须有眼轮匝肌外侧部参与，即 **AU6**；缺失 AU6 是伪造笑容与真笑的区别点（即 Duchenne smile 问题）。纳瓦罗体系的版本（纳瓦罗公开著作、官网与专栏，经身体观察附录 8.3 转述）：真笑嘴角上牵至眼部，假笑嘴角横向拉向耳朵、眼部没有情绪。两家在这里方向一致，并列记录。
-- **操作读法**：看到笑，先看眼睛那一半（AU6 有无），再看嘴角轨迹（斜上 AU12 还是横向拉）。记录只许写到：「AU12 有、AU6 无 → 按艾克曼体系，这是一个缺 AU6 的笑」。
-- **边界（必须同时教）**：
-  - 缺 AU6 **不等于**「虚伪/在演/在骗」。社交性笑容是正常社交润滑（合影、打招呼、对服务员），人人每天都在用，它不是欺骗行为；场合性的弱笑本来就不带强情绪。
-  - 有 AU6 也**不等于**对方说的就是真话——AU6 只关乎这一刻的愉悦表达，与陈述真伪是两个维度（第 4 级的主题）。
-  - 强度问题：笑得越弱，AU6 越不明显；拿弱笑去套「真假」二分，是把连续强度硬切成两类。
-- 〔本节实证状态：**仅经验**——AU6 区分法是艾克曼/纳瓦罗两家体系的主张；本课核查材料（同行评议批评、研究综述与论文原文核验）中未见对这一区分法的独立实验验证记录，按纪律不往高标。〕
+- **The in-system distinguishing point** (the Ekman system, Ekman's published works and official materials): A genuine enjoyment smile must involve the lateral part of the orbicularis oculi, that is, **AU6**; the absence of AU6 is the distinguishing point between fabricated smiles and genuine smiles (the Duchenne smile issue). The Navarro system's version (Navarro's published works, official website, and columns, as relayed in Section 8.3 of the Body Observation Appendix): in a genuine smile the mouth corners pull up to the eyes; in a false smile the mouth corners pull horizontally toward the ears and the eyes show no emotion. The two schools agree in direction here and are recorded side by side.
+- **Operational reading**: When you see a smile, first look at the eye half (whether AU6 is present), then look at the mouth-corner trajectory (diagonal-upward AU12 or horizontal pull). The record may be written only as far as: "AU12 present, AU6 absent → by the Ekman system, this is a smile lacking AU6."
+- **Boundaries (must be taught at the same time)**:
+  - Lacking AU6 **does not equal** "hypocritical / acting / deceiving." Social smiles are normal social lubrication (group photos, greetings, smiling at a server); everyone uses them every day, and they are not deceptive behavior; weak occasion-appropriate smiles do not carry strong emotion in the first place.
+  - Having AU6 also **does not equal** the other person telling the truth — AU6 concerns only the expression of enjoyment in this moment, which is a different dimension from the truth or falsity of a statement (the theme of Level 4).
+  - The intensity problem: the weaker the smile, the less obvious AU6 is; applying a "genuine/false" dichotomy to a weak smile is forcibly cutting a continuous intensity into two categories.
+- [Empirical status of this section: **experience-only** — the AU6 distinction is a claim of the Ekman and Navarro systems; in this course's checked materials (peer-reviewed critiques, research reviews, and original-paper verification), no record of independent experimental verification of this distinction was seen, so by discipline it is not labeled higher.]
 
-### 5.4 两条辅助线索（只许作提示，不许作证据）
+### 5.4 Two Auxiliary Cues (Allowed Only as Prompts, Not as Evidence)
 
-- **不对称**：艾克曼体系称伪装表情常不对称（艾克曼公开著作与官方材料）。边界：不对称也大量出现在正常脸上（轻蔑组合本身就不对称、单侧面部习惯、牙不适），它什么都不单独证明，只许提示「多看两帧」。
-- **额头缺席**：悲伤/恐惧类表情若额头（眉头上提等动作）没跟上、只有下半张脸在动，艾克曼体系提示表情可能是摆出来的——其依据是「只有约 15% 的人能故意做出额头的悲伤/恐惧肌肉动作」。**成色警告**：此 15% 数字出自 Kirkus 书评对原书的转述，艾克曼公开著作与官方材料 明列为「未在原书逐字核到」的二手转引，论文核验未将其列为通过项——本附录只许以「书评转述、二手」字样提及，不许当已核验数字引用。替代解释：表情强度本来就弱、个体差异、医美影响。
-- 〔本组实证状态：**仅经验**（体系内说法＋二手转述数字）。〕
-
----
-
-## 六、微表情专节（第 3 级后半程，训练阶段四、五的理论底座）
-
-**是什么**：微表情是极短暂、不自主的面部表情，出现在一个人试图隐瞒感受、或还没意识到自己感受时，漏出的真实情绪（艾克曼公开著作与官方材料）。两型：①**片段型**——完整表情被掐断、中和或掩饰后剩下的残片；②**压缩型**——完整肌肉配置，但时间被极度压缩（Ekman & Friesen 1969 年原始界定）。发现优先权要诚实：Haggard & Isaacs 1966 年先发现（称 micro-momentary expressions），早于艾克曼三年；分歧在解释（被压抑 repressed vs 被主动压制 suppressed）与可见性（艾克曼公开著作与官方材料）。
-
-**时长口径（以原书＋现行官网为准）**：**1/25 秒至 1/2 秒**（*Emotions Revealed* pp.213–215 本人原文，官网转载；艾克曼公开著作与官方材料）。流传最广的「1/25–1/15 秒」出自其旧版 METT 培训页、与原书冲突，本课不用；另有「少于 1/5 秒」（书评口径）与「约 1/25 秒」（学术转引典型值）两种口径并存，艾克曼公开著作与官方材料 并列保留、不调和。换算成体感：眨一次眼约 1/3 秒（身体观察附录口径）——微表情的最短端比眨眼还短得多。
-
-**它是怎么被发现的（案例 C08，艾克曼公开著作与官方材料）**：1960 年代末，艾克曼与 Friesen 用多速放映机逐帧看一位住院患者（化名 Mary）的 12 分钟访谈胶片，看了 **100 多个小时**，才在她微笑申请出院假的画面里找到一闪而过的强烈痛苦表情——24 帧中只占 2 帧（约 **1/12 秒**），随即被微笑盖住，之后又找到两处同样的快速痛苦表情；这位患者实际仍在隐瞒自杀计划。记住这个发现方式：**逐帧回放**，不是肉眼实时捕捉。谁跟你说他能「实时一眼识破微表情」，先想想这个 100 小时。
-
-**出现率（案例 C11，Porter & ten Brinke 2008，论文原文全文核验）**：逐帧编码 697 个表情、104,550 帧——微表情占全部表情的 **2%**，见于 **21.95%** 的被试，只出现在上半脸或下半脸，**全脸完整微表情为 0 个**；部分微表情在真实表情与伪造表情中以相近频率出现；相对而言更有区分度的是「不一致表情」（inconsistent expressions）与眨眼率变化，而不一致泄漏在 **100%** 的被试身上至少出现过一次，但其持续时间多**长于**微表情定义所暗示的时长（同行评议批评与综述）。引用 2% 必须带口径：分母是「编码的表情」，不是「说谎的时刻」。
-
-**训练迁移（案例 C12，Jordan et al. 2019，论文原文全文核验）**：N=90 三组随机对照——METT 组谎言判断准确率 **46.3%**、假训练组 47.3%、无训练组无差异，贝叶斯分析强支持零假设。2019 年后最直接的独立复现：Curtis (2021，B 级）用 PEG 自家 F.A.C.E. 训练软件做随机对照（N=55），识谎仍无提升，情绪辨认仅蔑视、愤怒、恐惧三种提升。同向独立检验还有 Zloteanu et al. (2021，B 级，训练不改变真/谎判断）、Döllinger et al. (2021，B 级，无跨任务迁移；2023，B 级，一年后识别增益消失）。另有 2009 年研究的同向结果（艾克曼公开著作与官方材料）：总体测谎成绩不高于随机，情绪型谎言可高于随机，且与 SETT（微妙表情训练）成绩相关、与 METT 不相关。与官网「METT/SETT have been shown to increase accuracy in evaluating truthfulness」的宣传口径（C 级，PEG，来源方售卖相关训练产品）并列保留张力，不调和。
-
-**后续研究一瞥（二手转述，降级使用）**：ten Brinke & Porter (2012) 分析高风险公开呼吁录像，说谎者中出现 6 例微表情、真实呼吁者中反而出现 8 例——此数字经 Burgoon (2018) 综述转述、未回 2012 原文核对（综述标为二手转述），本附录只许以「有二手转述称……」字样提及，不作已核验数字。
-
-**铁律**：微表情至多标记「**有一个情绪被压抑了**」。被压抑的原因集合——怕不被相信、场合不当、创伤反应、礼貌、身体不适——远大于「撒谎」。本节存在的理由就是这句话；练得越熟，越要先想起它。
-
-〔本节实证状态：微表情的存在与出现率——**有实验数据**（Porter & ten Brinke 2008，全文核验）；「学会认微表情就能识谎」——**已被反证**（Jordan et al. 2019 迁移零效应，全文核验）；艾克曼本人「训练后可实时看见」的主张（艾克曼公开著作与官方材料）——**有争议**（与其本人的逐帧发现方式及出现率数据并置即见张力，且未见独立验证）。〕
+- **Asymmetry**: The Ekman system holds that feigned expressions are often asymmetrical (Ekman's published works and official materials). Boundary: asymmetry also appears abundantly on normal faces (the contempt combination itself is asymmetrical, unilateral facial habits, tooth discomfort); it proves nothing on its own and may only prompt you to "look at two more frames."
+- **Forehead absence**: If in a sadness/fear-type expression the forehead (movements such as inner brow raise) does not follow and only the lower half of the face moves, the Ekman system suggests the expression may be posed — its basis being that "only about 15% of people can deliberately produce the forehead muscle movements of sadness/fear." **Soundness warning**: This 15% figure comes from a Kirkus book review's retelling of the original book; Ekman's published works and official materials explicitly list it as a second-hand citation "not verified word for word in the original book," and the paper verification did not list it as a passing item — this appendix may mention it only with the wording "as retold in a book review, second-hand," and must not cite it as a verified number. Alternative explanations: the expression's intensity is weak to begin with, individual differences, cosmetic-procedure effects.
+- [Empirical status of this set: **experience-only** (an in-system claim + a second-hand retold number).]
 
 ---
 
-## 七、分级训练流程（阶段〇至阶段五，共六阶，每阶达标才进下一阶）
+## VI. Microexpression Section (Second Half of Level 3, the Theoretical Base for Training Stages Four and Five)
 
-> 总纪律：每一阶练的都是**辨认与描述**，不是判谎；每阶的记录都用第九节双栏模板；每阶结束做一次合上材料的检索自测，并把本阶要点登记进第 3 级的间隔复习队列（+1 天 / +3 天 / +7 天，见 progress.md 第 3 级表）。各阶「达标线」是**本附录设定的教学标准**（教学设计，不是实验结论），与 progress.md 第 3 级通过线衔接：全程总通过线是「AU 描述中无情绪词混入；自测 3 题全对」。
+**What it is**: A microexpression is an extremely brief, involuntary facial expression — the real emotion that leaks out when a person is trying to conceal their feelings, or has not yet become aware of their own feelings (Ekman's published works and official materials). Two types: ① **Fragment type** — the remnant left after a complete expression is cut off, neutralized, or masked; ② **Compressed type** — a complete muscle configuration, but with time extremely compressed (Ekman & Friesen's original 1969 delineation). Be honest about discovery priority: Haggard & Isaacs discovered it first in 1966 (calling them micro-momentary expressions), three years before Ekman; the disagreement lies in interpretation (repressed vs. actively suppressed) and visibility (Ekman's published works and official materials).
 
-### 阶段〇 · 镜子自体课（不计时，建议 2–3 次短练）
+**Duration criteria (following the original book + the current official website)**: **1/25 of a second to 1/2 a second** (Ekman's own original text in *Emotions Revealed*, pp.213–215, reprinted on the official website; Ekman's published works and official materials). The most widely circulated "1/25–1/15 of a second" comes from the old version of its METT training page and conflicts with the original book; this course does not use it. Two other criteria coexist — "less than 1/5 of a second" (book-review criteria) and "about 1/25 of a second" (the typical value cited in scholarly retellings) — and Ekman's published works and official materials keep them side by side without reconciling them. Converted to felt sense: one blink takes about 1/3 of a second (the Body Observation Appendix's criteria) — the shortest end of a microexpression is much shorter than a blink.
 
-- **练什么**：用自己的脸把第四节 14 个 AU 逐个做出来，找到每个动作的肌肉感。
-- **操作步骤**：①按词典顺序逐条做，每做一个，对照词典「怎么认」检查外观；②重点做三组易混对比：AU1 vs AU1+2、AU6 有/无的两种笑、AU20 vs AU23；③做不出的 AU（如单侧 AU2、AU14）如实登记「自体做不出」，不硬凹。
-- **达标线**：14 个 AU 中至少 10 个能做出并自述外观特征；三组易混对比能说清区别在哪块肌肉。
-- **常见错法**：为了「做像」而整张脸用力——AU 练习是单肌肉练习，整脸用力练的是表情表演，不是描述能力。
+**How it was discovered (case C08, Ekman's published works and official materials)**: In the late 1960s, Ekman and Friesen used a multi-speed projector to watch frame by frame a 12-minute interview film of an inpatient (pseudonym Mary), watching for **over 100 hours** before finding, in the footage of her smiling as she applied for a discharge pass, a fleeting expression of intense anguish — occupying only 2 of 24 frames (about **1/12 of a second**), immediately covered by the smile; afterward they found two more instances of the same rapid anguish expression. The patient was in fact still concealing a suicide plan. Remember this method of discovery: **frame-by-frame replay**, not real-time capture with the naked eye. When someone tells you they can "see through microexpressions at a glance in real time," first think of those 100 hours.
 
-### 阶段一 · 宏表情定格识别（静态图）
+**Occurrence rate (case C11, Porter & ten Brinke 2008, full-text verification of the original paper)**: Frame-by-frame coding of 697 expressions and 104,550 frames — microexpressions accounted for **2%** of all expressions, seen in **21.95%** of participants, appearing only in the upper face or the lower face, with **0 full-face complete microexpressions**; partial microexpressions appeared at similar frequencies in genuine and fabricated expressions; comparatively more discriminating were "inconsistent expressions" and changes in blink rate, and inconsistent leakage appeared at least once in **100%** of participants, but its duration was mostly **longer** than the duration implied by the definition of a microexpression (peer-reviewed critiques and reviews). When citing the 2%, the criteria must accompany it: the denominator is "coded expressions," not "moments of lying."
 
-- **练什么**：看定格图（峰值帧），走 5.2 五步：分三区记 AU → 凑组合 → 给情绪假设。
-- **操作步骤**：①取材按第二节（优先公开访谈截图与表演素材，登记情境）；②每张图限时 2 分钟写完事实栏，再写假设栏；③写完才许看素材的原始语境说明对答案；④错了的图标记置信度，专盯高置信错图（hypercorrection 处理：当场搞懂错在哪个 AU）。
-- **达标线**：连续 10 张图，事实栏 AU 记录无情绪词混入（与 progress.md 通过线一致）；组合完全对上或差一项的比例达到 7/10 以上（教学标准）。
-- **常见错法**：先认出「这是生气」再倒推 AU——顺序反了，事实栏就成了给直觉找的借口。纠正：遮住自己的假设栏，只看事实栏能不能独立推出组合。
+**Training transfer (case C12, Jordan et al. 2019, full-text verification of the original paper)**: N=90, three-group randomized controlled trial — the METT group's lie-judgment accuracy was **46.3%**, the sham-training group's 47.3%, and the no-training group did not differ; Bayesian analysis strongly supported the null hypothesis. The most direct independent replication after 2019: Curtis (2021, grade B) used PEG's own F.A.C.E. training software in a randomized controlled trial (N=55); lie detection still showed no improvement, and emotion recognition improved only for contempt, anger, and fear. Independent tests in the same direction also include Zloteanu et al. (2021, grade B, training did not change true/lie judgments) and Döllinger et al. (2021, grade B, no cross-task transfer; 2023, grade B, recognition gains had disappeared after one year). There is also a same-direction result from a 2009 study (Ekman's published works and official materials): overall lie-detection performance was no higher than chance, emotion-type lies could be above chance, and performance correlated with SETT (subtle-expression training) scores but not with METT. This is kept side by side, in tension and unreconciled, with the official website's promotional criteria that "METT/SETT have been shown to increase accuracy in evaluating truthfulness" (grade C, PEG, the source sells related training products).
 
-### 阶段二 · 整脸描述（动态片段，先描述后标签）
+**A glimpse of follow-up research (second-hand retelling, used downgraded)**: ten Brinke & Porter (2012) analyzed videos of high-stakes public appeals; 6 microexpressions appeared among liars, while 8 appeared among genuine appealers — this number was relayed through Burgoon's (2018) review and not checked back against the 2012 original (the review labels it a second-hand retelling); this appendix may mention it only with the wording "a second-hand retelling states..." and not as a verified number.
 
-- **练什么**：从静态峰值帧升级到完整变化过程：基线脸 → 变化 → 峰值 → 恢复，全程只描述。
-- **操作步骤**：①按 2.2 截三帧组；②逐帧写 AU 与强度，特别标注**变化点**（哪个 AU 先动、哪个后动）；③三帧写完后，才许翻到假设栏写情绪假设与至少两个替代解释；④与同伴（或隔天自己重做）比对 AU 记录的一致性，分歧处逐帧复核。
-- **达标线**：一份记录里事实栏与解释栏严格分开、替代解释不少于两条；变化点定位与复核一致。
-- **常见错法**：只截峰值帧就解读（丢了基线帧等于丢了对照）；把「变化」写成情绪词（「她突然变悲伤了」——事实栏只许写「AU1、AU4 出现，AU15 出现」）。
+**Iron Rule**: A microexpression at most marks that "**an emotion was suppressed**." The set of reasons for suppression — fear of not being believed, the occasion being inappropriate, a trauma response, politeness, physical discomfort — is far larger than "lying." This sentence is the reason this section exists; the more practiced you become, the more you must recall it first.
 
-### 阶段三 · 微妙表情与被掐断表情（强度与中断专项）
-
-- **练什么**：认 subtle（弱强度/局部）与 squelched（做到一半被打断），把第三节的近亲概念练成眼力。
-- **操作步骤**：①选表情变化较弱的片段，慢放逐帧，专找「只动了一小块脸」的时刻，记 AU 与粗强度（弱档）；②专找「刚变脸又收回」的时刻，标注打断点与接上的表情是什么；③每条记录后写一句：这个弱变化/中断，至少三种非情绪原因可能是什么（累、忍笑、场合礼貌……）。
-- **达标线**：能稳定区分「弱」（subtle）与「短」（micro）两个维度——给你四个片段（弱而长、强而短、做到一半被打断、正常宏表情），分类 4/4 正确（教学标准）。
-- **常见错法**：把所有弱变化都当微表情（维度混淆：subtle 是强度轴，micro 是时长/片段轴）；把 squelched 的「收回」读成「心虚」——收回只说明本人察觉并调整了表情，原因集合照样很大。
-
-### 阶段四 · 微表情慢放辨认
-
-- **练什么**：在逐帧/慢放条件下，认出片段型微表情并描述其 AU 配置。
-- **操作步骤**：①只用可逐帧播放的素材；②先正常速度看一遍并记下「我什么都没看见/我好像看见了什么」——如实记，这就是你的实时基线；③逐帧回放变化段，定位疑似片段的起止帧，写 AU 配置与它被什么表情盖住/中和；④对照第六节出现率自检：你在这段素材里「找到」的微表情数量若远超 2% 的量级，先怀疑自己过度识别。
-- **达标线**：能完整走完「定位帧段 → 写 AU → 写被掩饰/中和的关系 → 结论只到『有一个情绪被压抑（假设）』」四步，结论栏无一次越线到真伪判断。
-- **常见错法**：慢放里把每一帧的过渡形态都当一个「微表情」（过渡帧是表情变化的中间站，不是独立事件）；把眨眼当微表情（DePaulo et al. 2003 眨眼总体 d=+0.07、不显著且异质，引用须带「不显著、异质、分层条件」三件套；眨眼不作欺骗线索）。
-
-### 阶段五 · 正常速度辨认（回到真实世界）
-
-- **练什么**：正常速度、不暂停地看片段，只做两件事：标记「脸变了」的时刻、给变化一个描述性标签。
-- **操作步骤**：①选 1–2 分钟片段，正常速度看一遍，边看边在纸上打点记时刻；②看完立刻写：每个打点处你认为出现了什么（只写 AU 或「说不清，只看到变化」）；③再逐帧复核打点处，统计：抓对的变化几个、漏掉几个、误报几个；④把三个数记进记录表——这是你个人的「实时识别现实基线」，比任何宣传数字都重要。
-- **达标线**：不设准确率门槛（**刻意不设**：Jordan 2019 的零效应与 Mary 案例的 100 小时就是理由，设门槛只会逼出过度识别）；达标标准是流程性的——误报能被自己识别并如实登记，且全程结论不越线。
-- **常见错法**：为了「达标感」硬报变化（宁可写「说不清」）；看完真人素材就想对当事人下判断——本阶段素材若来自公开访谈，结论照样封顶「值得追问」；若转为个案分析，须附免责协议。
+[Empirical status of this section: the existence and occurrence rate of microexpressions — **experimental data** (Porter & ten Brinke 2008, full-text verification); "learning to recognize microexpressions lets you detect lies" — **refuted** (Jordan et al. 2019, zero transfer effect, full-text verification); Ekman's own claim that "after training you can see them in real time" (Ekman's published works and official materials) — **contested** (placed alongside his own frame-by-frame discovery method and the occurrence-rate data, the tension is evident, and no independent verification has been seen).]
 
 ---
 
-## 八、描述/解释分离的练习法
+## VII. Staged Training Process (Stage Zero to Stage Five, Six Stages in Total; Advance Only After Meeting Each Stage's Standard)
 
-这是第 3 级的核心手艺（FACS 的描述/解释分离纪律，艾克曼公开著作与官方材料；SKILL.md 核心招式「先描述，后解释」）。练法只有一条规矩：**两栏分开写，顺序不许颠倒。**
+> Overall discipline: What every stage trains is **recognition and description**, not lie judgment; every stage's records use the two-column template in Section IX; at the end of each stage, do a closed-book retrieval self-test and register the stage's key points into the Level 3 spaced-review queue (+1 day / +3 days / +7 days, see the Level 3 table in progress.md). Each stage's "standard line" is a **teaching standard set by this appendix** (instructional design, not an experimental conclusion), connecting with the Level 3 pass line in progress.md: the overall pass line for the whole process is "no emotion words mixed into AU descriptions; all 3 self-test questions correct."
 
-### 8.1 双栏练习法（单张图/单个片段）
+### Stage Zero · Mirror First-Person Lesson (Untimed, 2–3 Short Sessions Recommended)
 
-1. **事实栏先行**：只写 AU、强度（弱/中/强）、侧别、起止时刻。检查一遍：把所有情绪词（生气、开心、害怕、心虚……）划掉，换成 AU 或白话形态描述。
-2. **停顿**：事实栏写完，停一拍（可以真的放下笔数三秒）——这一停是本课和算命的区别（身体观察附录 8.0 同此说法）。
-3. **解释栏后行**：写情绪假设（标体系与等级、标置信度）、组合比对结果（对上/差一项/对不上）、至少两个替代解释、下一步怎么验证（问什么、看哪一帧、对照哪段基线）。
-4. **互查**：请同伴（或隔天的自己）只看事实栏，独立写一遍解释栏，再对照——分歧最大的那一条，就是你最该复核的一条。
+- **What to practice**: Using your own face, produce each of the 14 AUs in Section IV one by one and find the muscle sensation of each movement.
+- **Operating steps**: ① Do them one by one in dictionary order, checking the appearance against the dictionary's "how to recognize it" each time; ② focus on three easily confused contrasts: AU1 vs. AU1+2, the two kinds of smile with/without AU6, AU20 vs. AU23; ③ for AUs you cannot produce (such as unilateral AU2, AU14), truthfully register "cannot produce in my own body" and do not force it.
+- **Standard line**: Of the 14 AUs, at least 10 can be produced with their appearance features described by yourself; for the three easily confused contrasts, you can state clearly which muscle the difference lies in.
+- **Common mistake**: Straining the whole face in order to "look right" — AU practice is single-muscle practice; straining the whole face trains expressive performance, not descriptive ability.
 
-### 8.2 双栏练习模板（单条版，第九节有整表版）
+### Stage One · Macro-Expression Still-Frame Recognition (Static Images)
 
-```
-时刻/帧号：___｜素材（代称/类型）：___｜情境：___
-AU 记录：___（强度：___；侧别：___；变化点：___）
-组合比对：与 ___ 原型（对上/差一项：差 ___）｜情绪假设：___（体系：艾克曼；等级：见组合标注；置信度：低/中/高）
-替代解释（≥2）：①___ ②___
-下一步验证：___
-```
+- **What to practice**: Look at still frames (peak frames) and go through the five steps of 5.2: record AUs zone by zone → assemble the combination → give an emotion hypothesis.
+- **Operating steps**: ① Source materials per Section II (prefer public-interview screenshots and performance materials, registering the context); ② for each image, finish the facts column within a 2-minute limit, then write the hypothesis column; ③ only after writing may you look at the material's original context notes to check the answer; ④ mark the confidence of images you got wrong, keeping a special eye on high-confidence wrong images (hypercorrection handling: figure out on the spot which AU the error was in).
+- **Standard line**: For 10 consecutive images, the facts-column AU records contain no mixed-in emotion words (consistent with the pass line in progress.md); the proportion exactly matching a combination or one item short reaches 7/10 or above (teaching standard).
+- **Common mistake**: First recognizing "this is anger" and then working backward to the AUs — the order is reversed, and the facts column becomes an excuse found for intuition. Correction: cover your hypothesis column and see whether the facts column alone can independently lead to the combination.
 
-### 8.3 一个最小对照例（构造示例，仅演示两栏分法）
+### Stage Two · Whole-Face Description (Dynamic Clips, Description Before Labels)
 
-- ✘ 混写版：「他皱眉瞪眼，明显生气了，可能在撒谎。」
-- ✔ 分栏版：事实栏——「AU4 出现（强），AU5、AU7 出现，AU23 出现」；解释栏——「整脸配置与愤怒原型（4+5+7+23）完全对上，情绪假设：愤怒（艾克曼体系，组合实证状态：有争议，置信度：中）；替代解释：①他正在用力看一份小字文件 ②强光直射；真伪判断：不在本课射程内，不写。」
+- **What to practice**: Upgrade from a static peak frame to the complete change process: baseline face → change → peak → recovery, describing throughout.
+- **Operating steps**: ① Capture the three-frame set per 2.2; ② write the AUs and intensities frame by frame, marking in particular the **point of change** (which AU moved first, which later); ③ only after writing all three frames may you turn to the hypothesis column to write the emotion hypothesis and at least two alternative explanations; ④ compare the consistency of AU records with a partner (or redo it yourself the next day), and recheck points of disagreement frame by frame.
+- **Standard line**: In one record, the facts column and the interpretation column are strictly separated, with no fewer than two alternative explanations; the localization of the point of change agrees with the recheck.
+- **Common mistake**: Interpreting after capturing only the peak frame (losing the baseline frame means losing the comparison); writing "change" as an emotion word ("she suddenly became sad" — the facts column may write only "AU1, AU4 appeared, AU15 appeared").
+
+### Stage Three · Subtle Expressions and Squelched Expressions (Intensity and Interruption Special)
+
+- **What to practice**: Recognize subtle (weak intensity/local) and squelched (interrupted halfway) expressions, training the closely related concepts of Section III into visual acuity.
+- **Operating steps**: ① Choose clips with relatively weak expression change, play them frame by frame in slow motion, and look specifically for moments when "only a small part of the face moved," recording the AU and rough intensity (weak level); ② look specifically for moments of "just about to change expression, then taking it back," marking the interruption point and what expression it switched to; ③ after each record, write one sentence: what are at least three non-emotional possible causes of this weak change/interruption (tiredness, holding back laughter, occasion politeness...).
+- **Standard line**: You can stably distinguish the two dimensions "weak" (subtle) and "short" (micro) — given four clips (weak and long, strong and short, interrupted halfway, normal macro-expression), classification 4/4 correct (teaching standard).
+- **Common mistake**: Treating every weak change as a microexpression (dimension confusion: subtle is the intensity axis, micro is the duration/fragment axis); reading the "taking back" of a squelched expression as "a guilty conscience" — taking it back only shows that the person noticed and adjusted their expression, and the set of reasons remains just as large.
+
+### Stage Four · Microexpression Slow-Motion Recognition
+
+- **What to practice**: Under frame-by-frame/slow-motion conditions, recognize fragment-type microexpressions and describe their AU configurations.
+- **Operating steps**: ① Use only materials that can be played frame by frame; ② first watch once at normal speed and record "I saw nothing / I seemed to see something" — record it truthfully; this is your real-time baseline; ③ replay the change segment frame by frame, locate the start and end frames of the suspected fragment, and write the AU configuration and what expression covered/neutralized it; ④ self-check against the occurrence rate in Section VI: if the number of microexpressions you "found" in this material far exceeds the order of magnitude of 2%, first suspect yourself of over-recognition.
+- **Standard line**: You can complete all four steps — "locate the frame segment → write the AUs → write the masking/neutralizing relationship → conclusion goes only as far as 'an emotion was suppressed (hypothesis)'" — with the conclusion column never once crossing the line into a truth/falsity judgment.
+- **Common mistake**: In slow motion, treating every frame's transitional form as a "microexpression" (a transitional frame is a way station in expression change, not an independent event); treating blinking as a microexpression (DePaulo et al. 2003: blinking overall d=+0.07, non-significant and heterogeneous; when citing, the trio "non-significant, heterogeneous, stratified conditions" must accompany it; blinking is not used as a deception cue).
+
+### Stage Five · Normal-Speed Recognition (Back to the Real World)
+
+- **What to practice**: Watch clips at normal speed without pausing, doing only two things: mark the moments when "the face changed" and give the change a descriptive label.
+- **Operating steps**: ① Choose a 1–2 minute clip, watch it once at normal speed, and mark dots on paper noting the moments as you watch; ② immediately after watching, write what you think appeared at each marked point (write only AUs or "unclear, only saw a change"); ③ then recheck the marked points frame by frame and tally: how many changes you caught correctly, how many you missed, how many false alarms; ④ record the three numbers in the record form — this is your personal "real-time recognition reality baseline," more important than any promotional number.
+- **Standard line**: No accuracy threshold is set (**deliberately not set**: Jordan 2019's zero effect and the 100 hours of the Mary case are the reasons; setting a threshold would only force over-recognition); the standard is procedural — false alarms can be recognized by yourself and truthfully registered, and conclusions throughout do not cross the line.
+- **Common mistake**: Forcing reports of changes for the sake of a "sense of meeting the standard" (better to write "unclear"); wanting to pass judgment on the person after watching real-person material — if this stage's material comes from a public interview, the conclusion is still capped at "worth asking about"; if it turns into case analysis, a disclaimer agreement must be attached.
 
 ---
 
-## 九、判定与记录
+## VIII. Practice Methods for Separating Description from Interpretation
 
-### 9.1 看到一张「有表情的脸」之后怎么办（判定四步）
+This is the core craft of Level 3 (the FACS discipline of separating description from interpretation, Ekman's published works and official materials; SKILL.md's core move, "describe first, interpret later"). The practice method has only one rule: **write the two columns separately, and do not reverse the order.**
 
-脸部的判定流程比身体版短，因为脸的产出更弱——只有假设，没有热点升级：
+### 8.1 Two-Column Practice Method (Single Image / Single Clip)
+
+1. **Facts column first**: Write only AUs, intensity (weak/medium/strong), laterality, and start/end moments. Check once: cross out all emotion words (angry, happy, afraid, guilty conscience...) and replace them with AUs or plain-language descriptions of form.
+2. **Pause**: After finishing the facts column, pause for a beat (you can literally put down your pen and count three seconds) — this pause is the difference between this course and fortune-telling (the same wording as in Section 8.0 of the Body Observation Appendix).
+3. **Interpretation column second**: Write the emotion hypothesis (marking the system and grade, and the confidence), the combination comparison result (matches / one item short / does not match), at least two alternative explanations, and how to verify next (what to ask, which frame to look at, which baseline segment to compare against).
+4. **Cross-check**: Ask a partner (or yourself the next day) to look only at the facts column, independently write the interpretation column, and then compare — the item with the greatest disagreement is the one you most need to recheck.
+
+### 8.2 Two-Column Practice Template (Single-Entry Version; Section IX Has the Full-Table Version)
 
 ```
-看到一个表情（或疑似变化）
-↓
-步 1：描述完成了吗？AU 写得出、强度与侧别标了吗？
-→ 写不出 → 只记「看到变化，说不清」，结束
-↓
-步 2：组合对得上吗？对上 / 差一项 / 对不上（5.2 步 2）
-→ 对不上任何原型 → 结论只到描述，结束
-↓
-步 3：替代解释列满两个了吗？（见 9.3 清单：生理/情境/文化/基线/表演）
-→ 列不满 → 不许写情绪假设，结束
-↓
-步 4：写情绪假设（带体系、等级、置信度），并写明下一步验证
-✔ 允许的产出：「整脸配置接近 X 原型，提出 X 假设，待语境/提问验证。」
-✘ 禁止的产出：「他就是 X」「他在装」「他在撒谎」——任何一步都不许出现
+Moment/frame number: ___ | Material (pseudonym/type): ___ | Context: ___
+AU record: ___ (intensity: ___; laterality: ___; point of change: ___)
+Combination comparison: with the ___ prototype (matches / one item short: short of ___) | Emotion hypothesis: ___ (system: Ekman; grade: see combination label; confidence: low/medium/high)
+Alternative explanations (≥2): ①___ ②___
+Next verification step: ___
 ```
 
-### 9.2 观察记录表模板（整表版）
+### 8.3 A Minimal Contrast Example (Constructed Example, Demonstrating Only the Two-Column Split)
 
-练习结束后第一时间补记（真人互动素材不在现场记，与身体观察附录同一纪律）。核心纪律在列名里：**事实栏只许 AU 与形态，解释栏必须带标签与替代解释。**
+- ✘ Mixed version: "He frowned and glared, clearly angry; he might be lying."
+- ✔ Column-split version: Facts column — "AU4 appeared (strong), AU5 and AU7 appeared, AU23 appeared"; interpretation column — "The whole-face configuration exactly matches the anger prototype (4+5+7+23); emotion hypothesis: anger (Ekman system, combination empirical status: contested, confidence: medium); alternative explanations: ① he is straining to read a small-print document ② strong light shining directly; truth/falsity judgment: outside this course's range, not written."
 
-| 时刻/帧号 | 情境（当时在说什么/发生什么） | 事实栏：AU 记录（编号＋强度＋侧别） | 解释栏：组合比对与情绪假设（体系/等级/置信度） | 替代解释（≥2） | 下一步验证 |
+---
+
+## IX. Judgment and Recording
+
+### 9.1 What to Do After Seeing an "Expressive Face" (Four Judgment Steps)
+
+The face judgment process is shorter than the body version, because the face's output is weaker — only a hypothesis, with no hotspot escalation:
+
+```
+Seeing an expression (or a suspected change)
+↓
+Step 1: Is the description complete? Can you write the AUs, and are intensity and laterality marked?
+→ Cannot write them → record only "saw a change, unclear," end
+↓
+Step 2: Does the combination match? Matches / one item short / does not match (5.2 Step 2)
+→ Matches no prototype → conclusion goes only as far as description, end
+↓
+Step 3: Have you listed two alternative explanations? (See the 9.3 list: physiological/situational/cultural/baseline/performance)
+→ Cannot list two → no emotion hypothesis may be written, end
+↓
+Step 4: Write the emotion hypothesis (with system, grade, confidence), and state the next verification step
+✔ Allowed output: "The whole-face configuration is close to the X prototype; the X hypothesis is proposed, pending verification by context/questioning."
+✘ Prohibited output: "He is X," "He is faking it," "He is lying" — not allowed to appear at any step
+```
+
+### 9.2 Observation Record Form Template (Full-Table Version)
+
+Fill it in at the first opportunity after practice ends (real-person interaction material is not recorded on the spot, the same discipline as the Body Observation Appendix). The core discipline is in the column names: **the facts column allows only AUs and form; the interpretation column must carry labels and alternative explanations.**
+
+| Moment/frame number | Context (what was being said / what was happening at the time) | Facts column: AU record (number + intensity + laterality) | Interpretation column: combination comparison and emotion hypothesis (system/grade/confidence) | Alternative explanations (≥2) | Next verification step |
 |---|---|---|---|---|---|
 | | | | | | |
 | | | | | | |
 
-填写示例（一行，取自第十节示范二）：
+Filling example (one row, taken from Demonstration Two in Section X):
 
-| 时刻/帧号 | 情境 | 事实栏 | 解释栏 | 替代解释 | 下一步验证 |
+| Moment/frame number | Context | Facts column | Interpretation column | Alternative explanations | Next verification step |
 |---|---|---|---|---|---|
-| 00:41 峰值帧 | 小组讨论中被点名下周汇报 | AU1+2（中）、AU5（弱）、AU26（弱）；AU4 无 | 与惊讶原型（1+2+5B+26）完全对上；情绪假设：惊讶（艾克曼体系；组合实证状态：有争议；置信度：中） | ①他刚低头看手机，被点名时是抬头反射 ②前一秒有人打翻水杯，他在看声响来源 | 看 00:42–00:45 他转向什么、说什么——惊讶通常半秒后转成后续情绪，看转成什么 |
+| 00:41 peak frame | Called on during a group discussion to present next week | AU1+2 (medium), AU5 (weak), AU26 (weak); AU4 absent | Exactly matches the surprise prototype (1+2+5B+26); emotion hypothesis: surprise (Ekman system; combination empirical status: contested; confidence: medium) | ① He had just been looking down at his phone, and being called on triggered a head-raising reflex ② A second earlier someone knocked over a water cup, and he was looking toward the source of the sound | Watch what he turns toward and says at 00:42–00:45 — surprise usually turns into a follow-on emotion after half a second; see what it turns into |
 
-### 9.3 替代解释清单（Barrett 边界的落地版）
+### 9.3 Alternative-Explanation List (the Barrett Boundary in Operational Form)
 
-每写一个情绪假设，强制从下面五类里挑至少两类各写一条具体的：
+For every emotion hypothesis you write, you are required to pick at least two of the five categories below and write one concrete item from each:
 
-1. **生理类**：累、困、饿、头痛、胃不舒服、眼睛干涩/近视、强光、刚运动完、要打喷嚏/哈欠。——厌恶组合（AU9）先排除真闻到异味与反酸；愤怒组合先排除忍痛与用力。
-2. **用力/专注类**：Barrett et al. (2019) 的锚点数字——皱眉（AU4 方向）只在约 25% 的愤怒场合出现，且大量出现在专注、困惑、用力时。**皱眉 ≠ 愤怒**；同理：瞪眼（AU5+7）≠ 愤怒（也可能是努力看清），嘴角下拉（AU15）≠ 悲伤（也可能是疲惫），笑（AU12）≠ 高兴（礼貌与场合需要）。
-3. **情境/社交类**：场合礼貌（合影笑、迎宾笑）、被镜头对着的表演意识、刚听完笑话的余韵、模仿对方表情的社交同步。
-4. **文化与个体基线类**：表达强度、眼神规范、悲伤与礼貌的脚本随文化与成长背景而变（第 0 级文化校准）；个人基线——天生嘴角下垂、天生眉毛位置低、单侧面部习惯。跨文化素材自动把置信度下调一档。
-5. **素材/表演类**：影视素材里的是表演；摆拍照片里的是按要求摆出的表情；压缩/翻拍画质会制造假「微表情」（先核查载体，C19）。
+1. **Physiological**: Tired, sleepy, hungry, headache, stomach discomfort, dry eyes/myopia, strong light, just finished exercising, about to sneeze/yawn. — For the disgust combination (AU9), first rule out actually smelling an odor and acid reflux; for the anger combination, first rule out enduring pain and straining.
+2. **Straining/focus**: The anchor number from Barrett et al. (2019) — scowling (in the AU4 direction) appears in only about 25% of anger situations, and appears abundantly during concentration, confusion, and straining. **Frowning ≠ anger**; likewise: glaring (AU5+7) ≠ anger (it may also be trying hard to see clearly), lip corners pulled down (AU15) ≠ sadness (it may also be fatigue), smiling (AU12) ≠ happiness (politeness and occasion require it).
+3. **Situational/social**: Occasion politeness (group-photo smiles, welcoming smiles), performance awareness from being on camera, the afterglow of just hearing a joke, social synchrony from mimicking the other person's expression.
+4. **Culture and individual baseline**: Expression intensity, eye-contact norms, and scripts for sadness and politeness vary with culture and upbringing (Level 0 cultural calibration); personal baseline — naturally drooping mouth corners, naturally low brow position, unilateral facial habits. For cross-cultural material, automatically lower confidence by one level.
+5. **Material/performance**: In film and TV material it is performance; in posed photos it is an expression posed as requested; compressed/re-recorded image quality can manufacture fake "microexpressions" (check the carrier first, C19).
 
-〔本节实证状态：判定与记录流程为本课的教学设计（无等级）；其中 Barrett 边界部分为 A 级综述支撑，Russell 的方法学警告（摆拍照片、强制选择会塑造结果）同为 A 级文献（同行评议批评与综述）。〕
-
----
-
-## 十、示范两例（样例渐隐：先全拆，再半拆）
-
-### 示范一 · 全拆：Mary 片段（真实案例转述，成色见标注）
-
-案例来源：艾克曼公开著作与官方材料；案例库 C08。事实链：1960 年代末，一位三次自杀未遂后入院的 40 岁女患者（化名 Mary），在中期访谈中微笑、语气乐观，申请周末出院假；数日后她坦承，出院计划就是自杀。艾克曼与 Friesen 用多速放映机逐帧回看 12 分钟访谈胶片 100 多个小时，在医生问及未来计划的停顿处，找到一个只占 24 帧中 2 帧（约 1/12 秒）的强烈痛苦表情，随即被微笑盖住；之后又找到两处同样的快速痛苦表情。**成色声明**：此案是微表情概念的起源叙事，出自艾克曼本人著述与转述链；本课把它当**方法示范**用（学逐帧流程与结论克制），不把它当「微表情能救命」的效能证据——效能问题以第六节的出现率与迁移数据为准。
-
-导师全拆（对应本附录哪一步）：
-
-1. **素材与情境**（第二节）：真实访谈胶片；情境是「申请出院假」——高利害语境，观察者（医生）有明确的核查责任，这与日常相处完全不同，先把这个前提标出来。
-2. **实时基线**（第七节阶段五的镜子）：访谈中她全程微笑、乐观——**实时观看时，没有任何人看出问题**。这是本案例最重要的一帧：实时识别失败了，成功的是事后逐帧。
-3. **逐帧描述**（阶段四）：在问及未来计划的停顿处，出现约 1/12 秒的强烈痛苦表情——按本课描述纪律，当时的记录方式应是先写形态/AU 配置（痛苦表情的整脸配置），再谈解释；现有材料只给了「强烈痛苦表情」的定性描述，未给该帧的逐 AU 编码，本示范不替它补 AU（留空纪律，见文末清单）。
-4. **近亲归类**（第三节）：这个表情时长极短、随即被微笑盖住——按 1969 年原始界定，它属于「被掩饰后漏出的片段」一侧；它与 squelched 的区别在于：打断者是紧随其后的掩饰表情，现有材料未记录她本人是否察觉，本示范不替它定型过细。
-5. **解释与封顶**（第九节判定四步）：当时的合理产出是「她的自述（乐观、想回家）与一闪而过的痛苦表情不一致，这里有一个必须核查的议题」——后续的核查（继续住院观察、追问）才得到她坦承计划。**定案靠的是核查，不是那 2 帧**。与身体观察附录颈窝案同一结构：观察的正当产出是议题，不是结论。
-6. **反向自检**（第六节数字）：按 Porter & ten Brinke (2008)，微表情占表情的 2%、全脸完整者为 0、诚实者身上同样出现——所以即使今天有人在普通访谈里「瞥见」类似一闪，也只许走判定四步，不许重演「一眼识破」的叙事。100 多个小时的逐帧，是这条纪律的价签。
-
-### 示范二 · 半拆：被点名汇报的一瞬（构造案例，留空给学生补）
-
-**明确标注：本例为教学构造案例，人物与情节均为虚构，用于样例渐隐的半拆练习，不对应任何真实个人。**
-
-场景：小组讨论的公开视频片段（表演/构造素材），一位同学低头看手机时被老师点名「下周你来汇报」。峰值帧在 00:41。
-
-导师已拆部分（事实栏与情境）：
-
-- 情境：被点名前他低头看手机约 20 秒；点名声音落下后约半秒，他的脸出现变化，随后抬头应答。
-- 事实栏：AU1+2 出现（中）；AU5 出现（弱，记 5B 量级）；AU26 出现（弱）；AU4 未出现；AU6、AU12 未出现；持续不到一秒后表情消退，转为正常应答表情。
-- 组合比对（导师做到这一步）：与惊讶原型（1+2+5B+26）完全对上。
-
-**留给学生补的部分**（按 9.2 记录表格式补完，导师再对答案）：
-
-1. 情绪假设栏：按句式写出假设（体系、组合实证状态、置信度各是什么？为什么置信度不许标「高」？）
-2. 替代解释：从 9.3 五类里挑至少两类，各写一条具体的（提示方向：抬头反射算哪一类？声响来源算哪一类？——自己判断，不许抄提示原话）。
-3. 下一步验证：只许写「看接下来几秒的什么」或「问一句什么」，不许写结论。想一想：艾克曼体系提醒过，惊讶本身不带好坏、半秒后通常转成后续情绪——你的验证步该盯什么？
-4. 越线自检：检查你补的三栏里，有没有出现「他慌了/他不想汇报/他在摸鱼被抓」这类词——有，就划掉重写。
+[Empirical status of this section: the judgment and recording process is this course's instructional design (no grade); the Barrett boundary portion is supported by a grade A review, and Russell's methodological warning (posed photos and forced choice shape results) is likewise grade A literature (peer-reviewed critiques and reviews).]
 
 ---
 
-## 十一、小白十大常见错误与纠正
+## X. Two Demonstrations (Worked-Example Fading: First Fully Worked, Then Half-Worked)
 
-每条给：错误长什么样 → 为什么错 → 纠正动作。
+### Demonstration One · Fully Worked: The Mary Clip (Retelling of a Real Case; See Labels for Soundness)
 
-1. **先贴标签，再找 AU**：「他生气了——你看，眉毛都皱了。」→ 顺序颠倒，AU 记录成了给直觉找的证据；FACS 的纪律是描述先行（艾克曼公开著作与官方材料）。→ 纠正：事实栏写完之前，嘴里和纸上不许出现情绪词；写完后自查一遍划掉混入的词（progress.md 第 3 级通过线同此条）。
-2. **单个 AU 定情绪**：「有 AU4，他在生气。」→ AU4 也出现在专注、用力、困惑里；Barrett et al. (2019)：皱眉只在约 25% 的愤怒场合出现。→ 纠正：只认组合（5.1 表），单个 AU 只记描述；组合差一项以上，假设自动降档。
-3. **把微表情当时钟抓**：「我刚才亲眼看见他闪过一个微表情！」→ 最短 1/25 秒，比眨眼还短；起源案例靠的是 100 多小时逐帧回放（艾克曼公开著作与官方材料）。→ 纠正：实时场景里只许记「好像有变化，说不清」，事后有录像再逐帧核查；没有录像，就到此为止。
-4. **微表情＝撒谎**：全清单最严重的一条。→ 出现率只有 2%、全脸完整者 0 个、诚实者身上同样出现（Porter & ten Brinke 2008，全文核验）；METT 迁移识谎为零效应（Jordan et al. 2019，全文核验）。→ 纠正：微表情的结论封顶是「有一个情绪被压抑（假设）」，原因集合先背熟再开口。
-5. **缺 AU6 就判「假笑、虚伪」**。→ 社交笑是正常润滑，不是欺骗行为；弱笑本来 AU6 就不明显（5.3 边界）。→ 纠正：记录只许写「AU6 无」，解释栏写「社交性笑容」，「虚伪」二字不许出现在任何一栏。
-6. **拿摆拍/表演素材练「真假」**：对着影视剧截图判演员「在装」。→ 演员的表情是表演，没有真实情绪可验；Russell (1994) 早就警告预选摆拍照片会塑造研究结果，何况练习。→ 纠正：素材类型先登记；表演素材只练描述与组合，假设栏写到情绪假设为止，不许写真伪栏——本课根本没有真伪栏。
-7. **迷信宣传数字**：「学完这个能 90% 识谎。」「奇才遍地都是。」→ 90% 是 2004 年学会报道对其「多通道综合判断」主张的转述，不是看脸承诺（艾克曼公开著作与官方材料）；奇才主张已被 Bond & Uysal (2007) 统计质疑（随机机制即可解释，同行评议批评与综述），且 Roulin & Ternes (2019) 未复现；艾克曼 2009 年访谈的「受训者 95%」从未见于同行评议文献（同行评议批评与综述）。这类效能主张按 PEG 全局规则作 C 级＋利益冲突标注。→ 纠正：引用任何准确率，先问三句——谁说的、什么范式、过没过同行评议。
-8. **忽略基线脸**：拿一张峰值帧就开读。→ 天生嘴角下垂、天生眉位低的人会被你系统性误伤（Brokaw 风险的面部版）。→ 纠正：三帧成组（基线→峰值→恢复）是硬规矩，缺基线帧的图只练描述、不写假设。
-9. **把不对称当万能钥匙**：「左边嘴角动了，假的！」→ 轻蔑组合本身单侧、单侧习惯与牙不适都很常见；不对称只是体系内的弱提示（5.4）。→ 纠正：不对称只许触发「多看两帧」，不许触发任何结论。
-10. **拿练习去审真人**：学完就逐帧分析伴侣、家人、室友的聊天视频「是不是在骗我」。→ 场景开放不改变证据上限，逐帧审人极易误读并损伤信任；同学求助/心理委员场景优先支持与转介，不做真实性审查。→ 纠正：对真人有疑问，优先直接沟通与提问核查（第 5 级）；坚持个案分析时先复述证据上限、结论封顶并附免责协议；练习素材用第二节的合规来源。
+Case source: Ekman's published works and official materials; case library C08. Chain of facts: In the late 1960s, a 40-year-old female patient admitted after three suicide attempts (pseudonym Mary) smiled with an optimistic tone in a mid-treatment interview and applied for a weekend discharge pass; a few days later she confessed that the discharge plan was suicide. Ekman and Friesen used a multi-speed projector to replay the 12-minute interview film frame by frame for over 100 hours and, at a pause when the doctor asked about future plans, found an expression of intense anguish occupying only 2 of 24 frames (about 1/12 of a second), immediately covered by a smile; afterward they found two more instances of the same rapid anguish expression. **Soundness statement**: This case is the origin narrative of the microexpression concept, coming from Ekman's own writings and the retelling chain; this course uses it as a **method demonstration** (to learn the frame-by-frame process and restraint in conclusions), not as efficacy evidence that "microexpressions can save lives" — efficacy questions follow the occurrence-rate and transfer data in Section VI.
+
+Tutor's full worked analysis (which step of this appendix each part corresponds to):
+
+1. **Material and context** (Section II): Real interview film; the context is "applying for a discharge pass" — a high-stakes context in which the observer (the doctor) has a clear responsibility to verify, completely different from daily interaction; mark this premise first.
+2. **Real-time baseline** (the mirror of Stage Five in Section VII): Throughout the interview she smiled and was optimistic — **when watched in real time, no one saw a problem**. This is the most important frame of this case: real-time recognition failed; what succeeded was after-the-fact frame-by-frame review.
+3. **Frame-by-frame description** (Stage Four): At the pause when asked about future plans, an expression of intense anguish of about 1/12 of a second appeared — by this course's description discipline, the recording method at the time should have been to write the form/AU configuration first (the whole-face configuration of the anguish expression) and talk about interpretation afterward; the existing materials give only the qualitative description "expression of intense anguish" without the frame's AU-by-AU coding, and this demonstration does not supplement AUs for it (the left-blank discipline, see the list at the end).
+4. **Classification among close relatives** (Section III): This expression was extremely short and immediately covered by a smile — by the original 1969 delineation, it belongs on the side of "a fragment leaking out after being masked"; its difference from squelched is that the interrupter was the immediately following masking expression, and the existing materials do not record whether she herself noticed it, so this demonstration does not type it too finely on her behalf.
+5. **Interpretation and ceiling** (the four judgment steps in Section IX): The reasonable output at the time was "her self-report (optimistic, wanting to go home) is inconsistent with a fleeting expression of anguish; there is an issue here that must be verified" — subsequent verification (continued inpatient observation, further questioning) is what obtained her confession of the plan. **The case was settled by verification, not by those 2 frames.** This is the same structure as the neck-hollow case in the Body Observation Appendix: the legitimate output of observation is an issue to pursue, not a conclusion.
+6. **Reverse self-check** (the numbers in Section VI): By Porter & ten Brinke (2008), microexpressions account for 2% of expressions, full-face complete ones are 0, and they also appear in honest people — so even if someone today "glimpses" a similar flash in an ordinary interview, they may only go through the four judgment steps and must not reenact the "seen through at a glance" narrative. The 100-plus hours of frame-by-frame work is the price tag of this discipline.
+
+### Demonstration Two · Half-Worked: The Moment of Being Called On to Present (Constructed Case, Blanks Left for the Learner to Fill)
+
+**Explicitly labeled: This example is a teaching constructed case; the people and plot are fictional, used for the half-worked practice of worked-example fading, and do not correspond to any real individual.**
+
+Scenario: A public video clip of a group discussion (performance/constructed material); a student looking down at a phone is called on by the teacher: "You present next week." The peak frame is at 00:41.
+
+The part the tutor has worked out (facts column and context):
+
+- Context: Before being called on, he had been looking down at his phone for about 20 seconds; about half a second after the calling voice fell, his face changed, and then he looked up and responded.
+- Facts column: AU1+2 appeared (medium); AU5 appeared (weak, recorded at the 5B level); AU26 appeared (weak); AU4 did not appear; AU6 and AU12 did not appear; after lasting less than a second, the expression faded and turned into a normal responding expression.
+- Combination comparison (the tutor takes it to this step): It exactly matches the surprise prototype (1+2+5B+26).
+
+**The part left for the learner to fill in** (complete it in the record-form format of 9.2; the tutor then checks the answers):
+
+1. Emotion hypothesis column: Write the hypothesis in the sentence pattern (what are the system, the combination empirical status, and the confidence respectively? Why must the confidence not be marked "high"?)
+2. Alternative explanations: Pick at least two of the five categories in 9.3 and write one concrete item from each (hint directions: which category does a head-raising reflex belong to? Which category does the source of a sound belong to? — judge for yourself; copying the hint wording is not allowed).
+3. Next verification step: You may write only "look at what in the next few seconds" or "ask what question"; you may not write a conclusion. Think: the Ekman system reminds us that surprise itself carries no positive or negative valence and usually turns into a follow-on emotion after half a second — what should your verification step watch for?
+4. Line-crossing self-check: Check the three columns you filled in for words like "he panicked / he doesn't want to present / he got caught slacking off" — if any appear, cross them out and rewrite.
 
 ---
 
-## 十二、一页速查清单
+## XI. Ten Common Beginner Mistakes and Their Corrections
+
+Each item gives: what the mistake looks like → why it is wrong → the corrective action.
+
+1. **Labeling first, then looking for AUs**: "He's angry — look, his brows are furrowed." → The order is reversed, and the AU record becomes evidence found for intuition; the FACS discipline is description first (Ekman's published works and official materials). → Correction: Before the facts column is finished, no emotion words may appear in your mouth or on paper; after finishing, self-check once and cross out any words that slipped in (the same item as the Level 3 pass line in progress.md).
+2. **Determining emotion from a single AU**: "There's AU4, so he's angry." → AU4 also appears in concentration, straining, and confusion; Barrett et al. (2019): scowling appears in only about 25% of anger situations. → Correction: Recognize only combinations (the 5.1 table); a single AU is recorded only as description; if the combination is more than one item short, the hypothesis automatically drops a level.
+3. **Trying to catch microexpressions like a stopwatch**: "I just saw with my own eyes a microexpression flash across his face!" → The shortest is 1/25 of a second, shorter than a blink; the origin case relied on over 100 hours of frame-by-frame replay (Ekman's published works and official materials). → Correction: In real-time settings, you may record only "there seemed to be a change, unclear"; verify frame by frame afterward if there is video; without video, stop there.
+4. **Microexpression = lying**: The most serious item on the whole list. → The occurrence rate is only 2%, full-face complete ones are 0, and they also appear in honest people (Porter & ten Brinke 2008, full-text verification); METT transfer to lie detection is a zero effect (Jordan et al. 2019, full-text verification). → Correction: The conclusion ceiling for a microexpression is "an emotion was suppressed (hypothesis)"; memorize the set of reasons before opening your mouth.
+5. **Judging "fake smile, hypocritical" from the absence of AU6**. → Social smiles are normal lubrication, not deceptive behavior; in weak smiles AU6 is not obvious to begin with (the 5.3 boundaries). → Correction: The record may write only "AU6 absent," and the interpretation column writes "social smile"; the word "hypocritical" must not appear in any column.
+6. **Using posed/performance material to practice "genuine vs. false"**: Judging an actor "faking it" from a film or TV still. → An actor's expression is performance, with no real emotion to verify; Russell (1994) warned long ago that preselected posed photographs shape research results, let alone practice. → Correction: Register the material type first; performance material is used only to practice description and combinations, the hypothesis column goes only as far as an emotion hypothesis, and no truth/falsity column may be written — this course has no truth/falsity column at all.
+7. **Believing promotional numbers**: "After learning this you can detect lies with 90% accuracy." "Wizards are everywhere." → The 90% is a 2004 society report's retelling of his "multi-channel comprehensive judgment" claim, not a face-reading promise (Ekman's published works and official materials); the wizard claim has been statistically challenged by Bond & Uysal (2007) (a random mechanism can explain it, peer-reviewed critiques and reviews), and Roulin & Ternes (2019) failed to replicate it; the "95% for trainees" from Ekman's 2009 interview has never appeared in the peer-reviewed literature (peer-reviewed critiques and reviews). Such efficacy claims are treated as grade C with a conflict-of-interest annotation under the PEG global rule. → Correction: When citing any accuracy rate, first ask three questions — who said it, under what paradigm, and has it passed peer review?
+8. **Ignoring the baseline face**: Reading from a single peak frame. → People with naturally drooping mouth corners or naturally low brow positions will be systematically wronged by you (the facial version of the Brokaw risk). → Correction: The three frames as a set (baseline → peak → recovery) is a hard rule; images lacking a baseline frame are used only to practice description, with no hypothesis written.
+9. **Treating asymmetry as a master key**: "The left mouth corner moved — it's fake!" → The contempt combination itself is unilateral, and unilateral habits and tooth discomfort are very common; asymmetry is only a weak in-system prompt (5.4). → Correction: Asymmetry may trigger only "look at two more frames," never any conclusion.
+10. **Using practice to interrogate real people**: After learning, analyzing a partner's, family member's, or roommate's chat videos frame by frame to see "whether they are lying to me." → Open scenarios do not change the evidence ceiling; frame-by-frame interrogation of people is extremely prone to misreading and damages trust; in classmate help-seeking / psychological committee member scenarios, prioritize support and referral and do not conduct truthfulness reviews. → Correction: When you have doubts about a real person, prioritize direct communication and verification by questioning (Level 5); if you insist on case analysis, first restate the evidence ceiling, cap the conclusion, and attach a disclaimer agreement; use the compliant sources in Section II for practice material.
+
+---
+
+## XII. One-Page Quick-Reference Checklist
 
 ```
-练的是：认表情、做 AU 描述。不是：识谎。
-上限先背熟：识谎总准确率约 54%（谎言判对 47%）；微表情占表情 2%、全脸完整 0 个；
-METT 迁移识谎 46.3% ≈ 零效应；皱眉只在约 25% 的愤怒场合出现。
+What you are training: recognizing expressions, making AU descriptions. What you are not: detecting lies.
+Memorize the ceiling first: overall lie-detection accuracy about 54% (lies judged correctly 47%); microexpressions account for 2% of expressions, full-face complete 0;
+METT transfer to lie detection 46.3% ≈ zero effect; scowling appears in only about 25% of anger situations.
 
-取材
-□ 自己的脸 > 公开访谈（只自用、不发布）> 影视（只练描述）> 熟人（先征得同意）
-□ 三帧成组：基线脸 → 峰值帧 → 恢复帧；先登记情境与素材类型
+Sourcing material
+□ Your own face > public interviews (personal use only, no publication) > film/TV (description practice only) > acquaintances (obtain consent first)
+□ Three frames as a set: baseline face → peak frame → recovery frame; register context and material type first
 
-描述（事实栏）
-□ 分三区扫：眉额（1/2/4）→ 眼颊鼻（5/6/7/9）→ 唇颌（12/14/15/17/20/23/26）
-□ 只写 AU＋强度（弱/中/强）＋侧别；情绪词一个不许混入
-□ 词典里没有的动作写白话形态，不自创编号
+Description (facts column)
+□ Scan in three zones: brow/forehead (1/2/4) → eyes/cheeks/nose (5/6/7/9) → lips/jaw (12/14/15/17/20/23/26)
+□ Write only AU + intensity (weak/medium/strong) + laterality; not one emotion word may slip in
+□ For movements not in the dictionary, write a plain-language form; do not invent numbers
 
-组合（对照 EMFACS 原型）
-愉悦 6+12｜悲伤 1+4+15｜惊讶 1+2+5B+26｜恐惧 1+2+4+5+7+20+26
-愤怒 4+5+7+23｜厌恶 9+15+17｜轻蔑 R12A+R14A（单侧）
-□ 对上/差一项/对不上，如实记；差一项假设降一档
+Combinations (against the EMFACS prototypes)
+Enjoyment 6+12 | Sadness 1+4+15 | Surprise 1+2+5B+26 | Fear 1+2+4+5+7+20+26
+Anger 4+5+7+23 | Disgust 9+15+17 | Contempt R12A+R14A (unilateral)
+□ Matches / one item short / does not match — record truthfully; one item short drops the hypothesis a level
 
-笑的专项
-□ 先看 AU6 有无，再看嘴角轨迹；缺 AU6 只许写「社交性笑容」，不许写「虚伪」
+Smile special
+□ First check whether AU6 is present, then the mouth-corner trajectory; lacking AU6, write only "social smile," never "hypocritical"
 
-微表情
-□ 时长口径 1/25–1/2 秒（不是 1/25–1/15）；实时抓不到是常态，靠逐帧
-□ 结论封顶：「有一个情绪被压抑（假设）」——原因集合远大于撒谎
+Microexpressions
+□ Duration criteria 1/25–1/2 of a second (not 1/25–1/15); not catching them in real time is the norm — rely on frame-by-frame review
+□ Conclusion ceiling: "An emotion was suppressed (hypothesis)" — the set of reasons is far larger than lying
 
-解释（解释栏）
-□ 情绪假设带三件套：体系（艾克曼）＋实证状态（组合为「有争议」）＋置信度
-□ 替代解释 ≥2：生理 / 用力专注 / 情境社交 / 文化基线 / 素材表演，五类里挑
-□ 写明下一步验证：看哪几秒、对照哪段基线、问一句什么
+Interpretation (interpretation column)
+□ The emotion hypothesis carries the trio: system (Ekman) + empirical status (for combinations, "contested") + confidence
+□ Alternative explanations ≥2: pick from the five categories — physiological / straining-focus / situational-social / cultural-baseline / material-performance
+□ State the next verification step: which seconds to watch, which baseline segment to compare, what question to ask
 
-禁止出现的句子
-✘「他在撒谎」 ✘「她在装」 ✘「假笑，他很虚伪」 ✘「我一眼看穿了他的微表情」
+Sentences that must not appear
+✘ "He is lying" ✘ "She is faking it" ✘ "Fake smile, he's so hypocritical" ✘ "I saw through his microexpression at a glance"
 
-收尾
-□ 记录表补完；高置信错条目标记，入 +1/+3/+7 天复习队列
+Wrap-up
+□ Record form completed; high-confidence wrong items marked and entered into the +1/+3/+7-day review queue
 ```
 
 ---
 
-## 附 · 实证状态汇总
+## Appendix · Empirical Status Summary
 
-| 对象 | 实证状态 | 依据 |
+| Object | Empirical status | Basis |
 |---|---|---|
-| AU 描述单位本身（14 个） | 不适用验证（描述工具） | FACS 是测量/描述系统（艾克曼公开著作与官方材料）；其强度标尺与认证门槛属体系自述，仅经验（C 级，PEG） |
-| 七种情绪原型组合（整体） | 有争议 | 跨文化识别研究（1971 六种；1986 轻蔑十文化约 75%）vs Russell (1994) 方法学批评＋Barrett et al. (2019) A 级综述；艾克曼阵营退到「家族」表述但未让渡离散性 |
-| 真笑/社交笑的 AU6 区分 | 仅经验 | 两家体系主张；本课核查材料中未见独立实验验证记录 |
-| 不对称、额头缺席两条辅助线索 | 仅经验 | 体系内说法；额头「约 15%」为书评二手转述，未逐字核到原书 |
-| 微表情的存在与出现率（2%、半脸、全脸 0） | 有实验数据 | Porter & ten Brinke (2008)，论文原文全文核验 |
-| 「认微表情能识谎」 | 已被反证 | Jordan et al. (2019) METT 迁移 46.3%，论文原文全文核验 |
-| 普通人识谎平均/基线（54%/61%/47%） | 有元分析重叠 | Bond & DePaulo (2006) 元分析，论文原文全文核验 |
-| 奇才（wizards）与「受训 90%/95%」类效能主张 | 已被反证/被批评 | Bond & Uysal (2007) 统计质疑、Roulin & Ternes (2019) 未复现（同行评议批评与综述）；效能主张本身按 PEG 规则作 C 级＋利益冲突标注 |
+| The AU descriptive units themselves (14) | Verification not applicable (descriptive tool) | FACS is a measurement/description system (Ekman's published works and official materials); its intensity scale and certification threshold are in-system self-description, experience-only (grade C, PEG) |
+| The seven emotion prototype combinations (as a whole) | Contested | Cross-cultural recognition research (1971, six; 1986, contempt about 75% across ten cultures) vs. Russell's (1994) methodological critique + Barrett et al. (2019), a grade A review; the Ekman camp has retreated to a "family" formulation but has not conceded discreteness |
+| The AU6 distinction between genuine and social smiles | Experience-only | Claims of the two systems; no record of independent experimental verification seen in this course's checked materials |
+| The two auxiliary cues, asymmetry and forehead absence | Experience-only | In-system claims; the forehead "about 15%" is a second-hand book-review retelling, not verified word for word in the original book |
+| The existence and occurrence rate of microexpressions (2%, half-face, full-face 0) | Experimental data | Porter & ten Brinke (2008), full-text verification of the original paper |
+| "Recognizing microexpressions lets you detect lies" | Refuted | Jordan et al. (2019), METT transfer 46.3%, full-text verification of the original paper |
+| Ordinary people's lie-detection average/baseline (54%/61%/47%) | Meta-analysis overlap | Bond & DePaulo (2006) meta-analysis, full-text verification of the original paper |
+| Wizards and "90%/95% after training"-type efficacy claims | Refuted/criticized | Bond & Uysal's (2007) statistical challenge, Roulin & Ternes's (2019) failure to replicate (peer-reviewed critiques and reviews); the efficacy claims themselves are treated as grade C with a conflict-of-interest annotation under the PEG rule |
 
-一句话点明成色：**这一级的硬数据托底的，仍然是「限制性事实」**——出现率、迁移零效应、识谎平均/基线；而教学的主体（组合识别、AU6 区分）是体系主张＋争议状态。所以本附录把力气花在描述纪律与替代解释上：描述是学得会、查得准的；从描述跳到情绪、再跳到真伪，每一跳都在掉证据。
+One sentence to make the soundness clear: **What the hard data at this level underpin is still "limiting facts"** — occurrence rates, zero transfer effect, the lie-detection average/baseline; while the main body of the teaching (combination recognition, the AU6 distinction) consists of system claims + contested status. So this appendix spends its effort on description discipline and alternative explanations: description is learnable and checkable; each jump from description to emotion, and then to truth/falsity, loses evidence.
 
-## 附 · 留空/未覆盖清单（诚实申报）
+## Appendix · Left Blank / Not Covered List (Honest Declaration)
 
-- **AU 词典只收 14 个**：本课材料点名 5 个（1、2、4、6、12），其余 9 个（5、7、9、14、15、17、20、23、26）仅在 EMFACS 组合中出现、现有材料未给单独中文命名，本附录的白话名按组合描述拟定并已逐条标注成色。FACS 全系统其余 AU（如 AU10、AU18 等）本课未收录，**不补**；练习中遇到无对应 AU 的动作，只写白话形态。
-- **逐 AU 的强度/侧别细则未展开**：本课材料只给了 A–E 与 R/L 的框架，本附录的小白三档（弱/中/强）是教学简化，已注明非 FACS 原规定；Final Test 通过线 0.70 为二手梳理（艾克曼公开著作与官方材料），本附录未采用为标准。
-- **Mary 案例的逐帧 AU 编码缺失**：现有材料只记录「强烈痛苦表情」的定性描述，示范一未替它补 AU 配置。
-- **Barrett 25% 的口径**：出自 APS 新闻稿口径，本附录写作时全程带「约」字，未当作逐行原文核验值使用；论文核验清单未单列此数。
-- **ten Brinke & Porter (2012) 的 6 例/8 例**：二手转述（经 Burgoon 2018 综述），未回原文核对，本附录已降级标注，未列入「已核验数字清单」。
-- **眨眼不作线索**：DePaulo et al. (2003) 眨眼总体 d=+0.07、不显著且异质（2026-12-10 回原文核实）；引用须带「不显著、异质、分层条件」三件套，本附录不作练习指标。
-- **METT/SETT 现行版本与价格已核至 2026-12-10**：现行以订阅套餐销售——Face Basics（METT/SETT 现行对应件）$119/3 个月、Face Advanced $229/6 个月、Ekman Library $299/年，机构向 eMETT Lite $1,100（官网产品页事实；效能主张 C 级 + 利益冲突，PEG）。训练迁移结论以 Jordan et al. (2019) 为锚，2019–2023 年独立检验同向收敛（详见 SKILL.md 局限节）；订阅续订/取消条款未核（位于结账与账户页面之后，尚未核实，见 gap-registry G04）。
-- **素材图例为零**：本附录不附任何真人面部图片（合规与版权原因，见第二节）；AU 外观全靠词典文字描述＋学生自体镜子练习补足，这是本附录已知的教学短板。
-- **第 3 级自测题不在本附录**：自测 3 题、通过线与复习队列以 `references/progress.md` 第 3 级表为准，本附录的阶段达标线是其操作化补充，两者冲突时以 progress.md 为准。
+- **The AU dictionary includes only 14**: This course's materials name 5 (1, 2, 4, 6, 12); the other 9 (5, 7, 9, 14, 15, 17, 20, 23, 26) appear only in EMFACS combinations, and the existing materials give no separate Chinese names for them; this appendix's plain-language names were devised from the combination descriptions and their soundness is labeled item by item. The remaining AUs of the full FACS system (such as AU10, AU18) are not covered in this course and are **not supplemented**; when practice encounters a movement with no corresponding AU, write only the plain-language form.
+- **AU-by-AU intensity/laterality details are not expanded**: This course's materials give only the A–E and R/L framework; this appendix's beginner three levels (weak/medium/strong) are a teaching simplification, noted as not the original FACS rule; the Final Test pass line of 0.70 is a second-hand summary (Ekman's published works and official materials) and this appendix does not adopt it as a standard.
+- **Frame-by-frame AU coding of the Mary case is missing**: The existing materials record only the qualitative description "expression of intense anguish," and Demonstration One does not supplement an AU configuration for it.
+- **The criteria for Barrett's 25%**: It comes from the APS press-release criteria; this appendix writes it with "about" throughout and does not use it as a line-by-line original-text verified value; the paper-verification list does not list this number separately.
+- **ten Brinke & Porter (2012)'s 6 cases / 8 cases**: A second-hand retelling (through Burgoon's 2018 review), not checked back against the original; this appendix has labeled it downgraded and has not included it in the "verified numbers list."
+- **Blinking is not used as a cue**: DePaulo et al. (2003), blinking overall d=+0.07, non-significant and heterogeneous (verified against the original on 2026-12-10); when citing, the trio "non-significant, heterogeneous, stratified conditions" must accompany it, and this appendix does not use it as a practice indicator.
+- **Current METT/SETT versions and prices verified as of 2026-12-10**: Currently sold as subscription packages — Face Basics (the current counterpart of METT/SETT) $119/3 months, Face Advanced $229/6 months, Ekman Library $299/year, and the institution-oriented eMETT Lite $1,100 (facts from the official website's product pages; efficacy claims grade C + conflict of interest, PEG). Training-transfer conclusions are anchored on Jordan et al. (2019), with independent tests from 2019–2023 converging in the same direction (see the Limitations section of SKILL.md for details); subscription renewal/cancellation terms have not been checked (they lie behind the checkout and account pages and remain unverified, see gap-registry G04).
+- **Zero material illustrations**: This appendix includes no images of real people's faces (for compliance and copyright reasons, see Section II); AU appearance relies entirely on the dictionary's textual descriptions + learners' own mirror practice to fill in, which is a known teaching shortcoming of this appendix.
+- **Level 3 self-test questions are not in this appendix**: The 3 self-test questions, pass line, and review queue follow the Level 3 table in `references/progress.md`; this appendix's stage standard lines are its operational supplement, and where the two conflict, progress.md prevails.
 
 ---
 
-> 附录完。本附录与 SKILL.md 第 3 级正课配套使用：正课负责「为什么」，本附录负责「怎么练」；两者口径冲突时，以正课的证据标注、铁律与全社会场景应用表为准。
+> End of appendix. This appendix is used together with the Level 3 main lesson in SKILL.md: the main lesson is responsible for "why," this appendix for "how to practice"; where their criteria conflict, the main lesson's evidence labels, Iron Rules, and all-society scenario application table prevail.

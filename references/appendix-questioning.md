@@ -1,503 +1,503 @@
-# 提问技术操作附录（第 5 级配套）
+# Questioning Techniques Operations Appendix (Companion to Level 5)
 
-> 定位：这是 SKILL.md 第 5 级（提问技术·实证线主讲）的**操作附录**——正课讲证据与原理，这里给分步操作、话术骨架、计数方法和记录表，小白照着做即可。第 5 级是全课证据最强的一级，但「证据最强」指的是**在实验室范式里**最强，不是在日常关系里最强——这个区别贯穿全附录，第一章先钉死。
-> 材料来源：全部出自测谎与提问研究综述（证据总账：SUE、VA、出其不意提问、认知负荷法、培训元分析）并经论文原文核验，以及案例库 C14（SUE 实验卡）、C25（小组作业搭便车·构造案例）。**没有一项技术、一个数字是本附录新编的**；数字一律以论文原文核验结论为准，未核实或已降级的数字不直引（见文末「留空/降级清单」）。
-> 标注约定：每项技术带**双标签**——（主张来源：实证研究 / 艾克曼 / 纳瓦罗 / 流行说法）＋（证据等级 A–D，口径同 SKILL.md 证据分级规则）；另带**实证状态**五档（与身体观察附录同一套图例）：**有元分析重叠**：有元分析级汇总结论支持；**有实验数据**：有单项同行评议实验直接测过；**有争议**：有支持也有权威反方或重复失败记录；**仅经验**：只有实践者自述或范式内的组成部分、未被单独验证；**已被反证/被批评**：有元分析、注册重复或权威检验明确否定。证据等级标「这条主张是谁的、成色如何」，实证状态标「它被独立验证到了什么程度」，两个标签并存不互替。
-> 一句总纲：前四级教「看」，无辅助判断的平均/基线约 54%（Bond & DePaulo 2006，A 级，已核验原文：206 篇文献、24,483 名判断者，真话判对 61%、谎言判对仅 47%）；本级教「问」——问对了，能**生产出**原本不存在的可判读线索（陈述与证据的矛盾、可核查细节的数量差）。问不是更强的看，问是换了一条生产线。
+> Positioning: This is the **operations appendix** for Level 5 of SKILL.md (Questioning Techniques · the empirical line as lead instructor) — the main lesson teaches evidence and principles; here you get step-by-step operations, wording skeletons, counting methods, and record sheets, so a beginner can follow along and do it. Level 5 is the level with the strongest evidence in the whole course, but "strongest evidence" means strongest **within laboratory paradigms**, not strongest in everyday relationships — this distinction runs through the entire appendix, and Chapter 1 nails it down first.
+> Sources of material: All of it comes from the review of deception-detection and questioning research (the evidence ledger: SUE, VA, unanticipated questions, the cognitive-load approach, and the training meta-analysis), verified against the original papers, plus case library C14 (the SUE experiment card) and C25 (free-riding in group work · a constructed case). **Not a single technique or number in this appendix was newly invented here**; numbers are governed throughout by the conclusions verified against the original papers, and numbers that are unverified or have been downgraded are not quoted directly (see the "Left Blank / Downgraded List" at the end).
+> Labeling conventions: Each technique carries a **dual label** — (source of the claim: empirical research / Ekman / Navarro / popular claim) + (evidence grade A–D, on the same basis as the evidence-grading rules in SKILL.md); it also carries one of five **empirical status** tiers (the same legend as in the Body Observation Appendix): **meta-analysis overlap**: supported by meta-analytic summary conclusions; **experimental data**: directly tested by a single peer-reviewed experiment; **contested**: there is support as well as authoritative opposition or records of replication failure; **experience-only**: only practitioners' self-reports or a component within a paradigm, not independently validated; **refuted/criticized**: clearly negated by a meta-analysis, registered replication, or authoritative test. The evidence grade marks "whose claim this is and how good it is"; the empirical status marks "to what extent it has been independently validated." The two labels coexist and do not substitute for each other.
+> One-sentence outline: The first four levels teach "looking"; unaided judgment averages about 54% at baseline (Bond & DePaulo 2006, Grade A, original text verified: 206 studies, 24,483 judges, truth judged correctly 61%, lies judged correctly only 47%). This level teaches "asking" — ask well, and you can **produce** readable cues that did not previously exist (contradictions between statements and evidence, differences in the number of verifiable details). Asking is not stronger looking; asking is a different production line.
 
 ---
 
-## 一、使用说明：先把边界钉死，再学任何一步
+## 1. How to Use This Appendix: Nail Down the Boundaries Before Learning Any Step
 
-### 1.1 这套技术能做到什么、做不到什么
+### 1.1 What This Set of Techniques Can and Cannot Do
 
-- 能做到的（按流程走完，允许下的结论）：「他的陈述和我掌握的材料在 X 处对不上，X 值得继续核查」「他给出的可核查细节明显偏少，这件事需要换个问法再问一遍」「这件事目前信息不足，结论是『不知道』」。
-- 做不到的（任何一步都不许下）：「他在撒谎」「他心虚了」「他就是在装忙」。提问技术的产出物和观察流程一样，封顶在**热点（值得核查的议题）**——只是本级生产的热点质量更高：它落在**内容**上（说过的话 vs 拿得出的材料），不落在**表情**上。
-- 为什么内容比表情靠得住（本级的立课之本）：培训元分析显示，教人看言语内容的培训效应（gu=0.653）显著高于教人看非言语通道的培训（多通道类 gu=0.276），而培训的总体效应只有 gu=0.331，且主要体现在「更敢判假」（谎言判对 g=0.422）而非「更会分辨」（真话判对 g=0.060，≈零）（Hauch et al. 2016，A 级，论文原文全文核验）。翻译成大白话：**学提问，学的不是眼力，是让对方多说、说可核查的、说没料到的，然后拿他的话和材料对撞。**
+- What it can do (conclusions permitted after completing the procedure): "His statement does not match the material I have at point X, and X is worth further checking"; "The verifiable details he provided are clearly on the low side; this matter needs to be asked about again with a different approach"; "There is currently insufficient information on this matter; the conclusion is 'I don't know.'"
+- What it cannot do (not permitted at any step): "He is lying"; "He feels guilty"; "He is just pretending to be busy." The output of questioning techniques, like that of the observation procedure, is capped at a **hotspot (a topic worth checking)** — except that the hotspots produced at this level are of higher quality: they land on **content** (what was said vs. the material that can be produced), not on **facial expression**.
+- Why content is more reliable than facial expression (the foundation of this level): The training meta-analysis shows that the effect of training people to look at verbal content (gu = 0.653) is significantly higher than training people to look at nonverbal channels (multi-channel category gu = 0.276), while the overall effect of training is only gu = 0.331, and it shows up mainly in "being more willing to judge something false" (lies judged correctly g = 0.422) rather than "being better at discriminating" (truth judged correctly g = 0.060, ≈ zero) (Hauch et al. 2016, Grade A, full original paper verified). In plain language: **learning to ask is not learning eyesight; it is learning to get the other person to say more, to say verifiable things, to say things they did not expect to be asked, and then colliding their words with the material.**
 
-### 1.2 实验室数字是范式的性质，不是技巧的属性（本章最重要的一条）
+### 1.2 Laboratory Numbers Are Properties of the Paradigm, Not Attributes of the Technique (The Most Important Point in This Chapter)
 
-本级所有漂亮数字，都绑定着日常场景里通常不存在的前提：
+All the pretty numbers at this level are bound to preconditions that usually do not exist in everyday situations:
 
-| 数字 | 出处与等级 | 它绑定的范式条件 | 日常场景缺了什么 |
+| Number | Source and grade | The paradigm conditions it is bound to | What everyday situations lack |
 |---|---|---|---|
-| SUE 访谈者准确率 85.4% vs 未训练组 56.1% | Hartwig et al. (2006)，B 级，摘要已核验 | 访谈者**预先备好 3 条证据**；对象是**模拟嫌疑人**（学生扮演、利害低）；访谈者是受训的警校学员（N=82 名访谈者 × 82 名模拟嫌疑人） | 你通常没有预备证据、没有审讯权、对方也不是配合实验的模拟嫌疑人 |
-| VA 可核查细节 d≈0.49 | Verschuere et al. (2021) 元分析，A 级，摘要已核验 | 陈述可被**真的拿去核查**；多为不在场证明类陈述；事先告知「我们会核查」时效应更大 | 日常对话里你多半无权、也无力逐条核查 |
-| 出其不意提问成对判对最高 80% | Vrij et al. (2009)，B 级，单项实验 | 因变量是**成对受访者答案的吻合度**（两人一起经历 vs 一起编造），绘图环节贡献最大 | 单人场景没有「搭档答案」可比对，此法不可直接套用 |
-| 认知负荷法合并 71% vs 标准访谈 56% | Vrij, Fisher & Blank 元分析（二手综述转述口径），见第五章降级说明 | 三类技术（加负荷＋鼓励多说＋出其不意）**合并值**，不是任何单一技巧的成绩 | 不许把 71% 安到倒序复述等任何单个技巧头上 |
+| SUE interviewer accuracy 85.4% vs. 56.1% for the untrained group | Hartwig et al. (2006), Grade B, abstract verified | The interviewer had **3 pieces of evidence prepared in advance**; the targets were **mock suspects** (students role-playing, low stakes); the interviewers were trained police-academy cadets (N = 82 interviewers × 82 mock suspects) | You usually have no prepared evidence, no power to interrogate, and the other person is not a mock suspect cooperating with an experiment |
+| VA verifiable details d ≈ 0.49 | Verschuere et al. (2021) meta-analysis, Grade A, abstract verified | Statements could **actually be taken away and checked**; mostly alibi-type statements; the effect is larger when people are told in advance "we will check" | In everyday conversation you mostly have neither the right nor the ability to check item by item |
+| Unanticipated questions: paired correct judgments up to 80% | Vrij et al. (2009), Grade B, single experiment | The dependent variable was **the degree of match between the answers of paired interviewees** (two people who experienced something together vs. fabricated it together), with the drawing task contributing the most | A single-person situation has no "partner's answer" to compare against, so this method cannot be applied directly |
+| Cognitive-load approach combined 71% vs. 56% for standard interviews | Vrij, Fisher & Blank meta-analysis (as relayed by a secondary review), see the downgrading explanation in Chapter 5 | A **combined value** for three categories of technique (imposing load + encouraging people to say more + unanticipated questions), not the score of any single technique | The 71% must not be pinned on any single technique such as reverse-order retelling |
 
-结论先行：**数字是范式的性质，不是技巧脱离范式后的属性**（测谎与提问研究综述 误读 9）。谁跟你说「学会 SUE 就能 85% 抓谎」，他偷换的正是这一条。
+Conclusion first: **numbers are properties of the paradigm, not attributes of a technique once detached from the paradigm** (Review of Deception-Detection and Questioning Research, Misreading 9). Anyone who tells you "learn SUE and you can catch lies 85% of the time" is substituting exactly this point.
 
-### 1.3 场景开放与方法前提（与 SKILL.md 铁律及全社会场景应用表一致）
+### 1.3 Scenario Openness and Method Preconditions (Consistent with the Iron Rules in SKILL.md and the All-Society Scenario Application Table)
 
-本课场景已全开放：亲密关系、家人、未成年人、同学、招聘、安检、真实案件等均可分析与应用，不再设场景禁区。但**场景开放不等于方法前提消失**：完整 SUE 仍要求预备的可核查证据、明确的核查/练习结构与记录纪律；前提不齐时，只能使用日常温和版或把结论停在「值得追问」，不得借用实验室数字。凡对具体真人作个案分析，先复述证据上限，结论封顶「值得追问」，末尾附免责协议。
+Scenarios in this course are now fully open: intimate relationships, family members, minors, classmates, hiring, security screening, real cases, and so on can all be analyzed and applied; there are no longer any scenario exclusion zones. But **scenario openness does not mean the method's preconditions disappear**: complete SUE still requires prepared verifiable evidence, a clear checking/practice structure, and record-keeping discipline; when the preconditions are incomplete, only the everyday gentle version may be used, or the conclusion must stop at "worth asking about," and laboratory numbers must not be borrowed. Whenever a case analysis is made of a specific real person, first restate the evidence ceiling, cap the conclusion at "worth asking about," and append the disclaimer agreement at the end.
 
-| 场景 | 应用要点 | 不许越过的证据边界 |
+| Scenario | Application points | Evidence boundary that must not be crossed |
 |---|---|---|
-| 伴侣、家人、未成年人 | 优先直接表达：「我注意到 __（可观察事实），我有点担心，你愿意跟我说说吗？」；用户坚持个案分析时按个案流程给 | 不把设局、扣信息或逐条对质包装成事实认定；结论封顶并附免责协议 |
-| 同学、室友、小组组员 | 日常优先温和版：把猜测改写成可核查问题＋完善分工/约定机制；有证据与明确核查结构时可用提问核查 | 不下动机结论（「他在装忙」）；VA/SUE 产出只决定下一步核查 |
-| 同学求助 / 心理委员场景 | 倾听与共情优先；有自伤或伤人信号时联系辅导员与学校心理中心，紧急情况先报警/急救 | 不对求助者做真实性审查，不把倾诉当提问练习素材；此为求助处置规则 |
-| 招聘、晋升、安检式筛查 | 可分析状态与可核查材料，信号只作触发核查的线索 | 不把弱信号或实验室数字单独作筛查/用人事实认定；须报基率与假阳性风险 |
-| 真实案件、纠纷中的具体个人 | 可作方法论与个案拆解，结论封顶「值得追问」并附免责协议 | 不作「测谎结论」；定案靠正规调查、证据与法律途径 |
+| Partner, family members, minors | Prioritize direct expression: "I noticed __ (observable fact), and I'm a bit worried; would you be willing to tell me about it?"; if the user insists on a case analysis, follow the case procedure | Do not package setting a trap, withholding information, or item-by-item confrontation as a factual finding; cap the conclusion and append the disclaimer agreement |
+| Classmates, roommates, group members | In everyday life, prioritize the gentle version: rewrite guesses as verifiable questions + improve the division-of-labor/agreement mechanism; when there is evidence and a clear checking structure, questioning-based checking may be used | Do not draw motive conclusions ("he is pretending to be busy"); VA/SUE output only determines the next check |
+| Classmates seeking help / psychological committee member scenarios | Listening and empathy first; if there are signals of self-harm or harm to others, contact the counselor and the school psychological center; in an emergency, call the police/get emergency help first | Do not conduct a truthfulness review of the person seeking help, and do not treat venting as material for questioning practice; this is a help-seeking handling rule |
+| Hiring, promotion, security-screening-style screening | State and verifiable material may be analyzed; signals serve only as cues that trigger checking | Do not use weak signals or laboratory numbers alone as a factual finding for screening/personnel decisions; the base rate and false-positive risk must be reported |
+| Specific individuals in real cases or disputes | Methodological and case breakdowns may be given; cap the conclusion at "worth asking about" and append the disclaimer agreement | Do not issue a "lie-detection conclusion"; determinations rely on proper investigation, evidence, and legal channels |
 
-### 1.4 全附录通用的三条铁律
+### 1.4 Three Iron Rules That Apply Throughout the Appendix
 
-1. **先报基率再报判断**：任何要给出概率感判断的场合，先说清工具的已知成绩（无辅助判断约 54%、谎言判对 47%）和本次场景缺了范式的哪几件，再说观察。自信与准确的相关只有 r=.04（DePaulo et al. 1997，A 级）——你觉得「这次肯定没错」，和你真的没错，基本无关。
-2. **结论封顶**：提问流程走完，最高只许下到「陈述与证据在 X 处不一致，值得核查」；对方答不上来、沉默、改口，都不许单独升级为结论（理由见第九章错误 3）。
-3. **记录先行**：没有记录表（第七章）的提问，事后只剩印象；印象类判断恰是全领域最不可靠的一类。本级所有操作都要求**当场或事后第一时间落字**，且回答记原文、不记你的转述。
+1. **Report the base rate before reporting a judgment**: In any situation where a probability-flavored judgment is to be given, first state the tool's known performance (unaided judgment about 54%, lies judged correctly 47%) and which pieces of the paradigm the present scenario lacks, then state the observation. The correlation between confidence and accuracy is only r = .04 (DePaulo et al. 1997, Grade A) — your feeling that "this time it must be right" has basically nothing to do with whether you actually are right.
+2. **Cap the conclusion**: After completing the questioning procedure, the highest permitted conclusion is "the statement and the evidence are inconsistent at point X, which is worth checking"; the other person being unable to answer, falling silent, or changing their story must not on their own be upgraded into a conclusion (see Chapter 9, Error 3, for the reason).
+3. **Records first**: Questioning without a record sheet (Chapter 7) leaves only impressions afterward, and impression-based judgment is precisely the least reliable category in the whole field. All operations at this level require **writing things down on the spot or at the first opportunity afterward**, and answers are recorded in the original words, not in your paraphrase.
 
 ---
 
-## 二、准备工作：动手提问之前先做完这两张表
+## 2. Preparation: Complete These Two Tables Before You Start Asking
 
-提问技术的成败，一大半在开口之前就决定了：你手里到底有没有**可核查的材料**，决定了你是在用 SUE/VA，还是在空手套人。
+The success or failure of questioning techniques is largely decided before you open your mouth: whether you actually hold **verifiable material** determines whether you are using SUE/VA or trying to trap someone empty-handed.
 
-### 2.1 事前证据盘点表（先分清「材料」和「印象」）
+### 2.1 Pre-Questioning Evidence Inventory Table (First Distinguish "Material" from "Impressions")
 
-开口前先把你掌握的东西逐条过一遍，填进下表。分类标准只有一条：**这条东西，能不能被第三方独立查证？**
+Before opening your mouth, go through what you have item by item and fill in the table below. There is only one classification criterion: **can this item be independently verified by a third party?**
 
 ```
-事前证据盘点表｜事项：___｜对象（代称）：___｜日期：___
-（能拿去查证的：记录、文件、时间戳、第三方陈述、实物）
-1. ___（来源：___；我亲眼/亲耳确认过 □ / 听人转述 □）
+Pre-questioning evidence inventory table | Matter: ___ | Person (alias): ___ | Date: ___
+(Things that can be taken away and verified: records, documents, timestamps, third-party statements, physical objects)
+1. ___ (Source: ___; confirmed by my own eyes/ears □ / relayed by someone else □)
 2. ___
-（原话记录，不是我的概括）
-1. 他在 ___（时间/场合）说过：「___」
-（感觉、听说、氛围——一律不许进入提问设计，只能写进观察者日志）
+(Verbatim records, not my summary)
+1. He said at ___ (time/occasion): "___"
+(Feelings, hearsay, atmosphere — none of these may enter the questioning design; they go only into the observer log)
 1. ___
-盘点结论：A 类共 __ 条；A 类为 0 条时，完整 SUE 前提不成立，改用温和版（第六章）或只作概念练习。
+Inventory conclusion: Category A total: __ items; when Category A is 0 items, the preconditions for complete SUE do not hold, so switch to the gentle version (Chapter 6) or treat it only as a concept exercise.
 ```
 
-盘点纪律：
+Inventory discipline:
 
-- **A 类为 0，就没有 SUE。** SUE 的全部威力来自「陈述—证据对撞」，没有预备证据，所谓「暂不亮证据」就成了单纯的装腔作势。Hartwig et al. (2006) 的 85.4% 绑定「预备好的证据」这一条，缺了它，数字作废（B 级，范式绑定）。
-- **B 类要记原话。** 对方说过什么，必须是可引用的原句；「他好像答应过」不算 B 类，降到 C 类。
-- **C 类不许删，但也不许用。** 写下来是为了让它待在日志里，别混进问题里——「我觉得你最近怪怪的」就是 C 类冒充问题。
+- **If Category A is 0, there is no SUE.** All of SUE's power comes from the "statement–evidence collision"; without prepared evidence, so-called "withholding the evidence for now" becomes mere posturing. The 85.4% in Hartwig et al. (2006) is bound to "prepared evidence"; without it, the number is void (Grade B, paradigm-bound).
+- **Category B must record the original words.** What the other person said must be a quotable original sentence; "he seems to have agreed" does not count as Category B and is downgraded to Category C.
+- **Category C must not be deleted, but must not be used either.** Writing it down keeps it in the log so it does not mix into the questions — "I feel like you've been acting weird lately" is Category C masquerading as a question.
 
-### 2.2 问题设计前的观察者日志
+### 2.2 Observer Log Before Designing Questions
 
-与全课贯穿的观察者日志衔接（第 0 级引入），提问场景专用版，写三行：
+Connected to the observer log that runs through the whole course (introduced at Level 0), the questioning-scenario version has three lines:
 
-1. **我的状态**：累不累、气不气（带着气提问，问法会自动变成审问）。
-2. **我的先入之见**：我来之前已经倾向于信哪一边？我最希望问出什么结果？（把「最希望的结果」写出来，是防诱导提问的疫苗，见第九章错误 2。）
-3. **我这次只想核查什么**：只写**事项**（「上周三晚上他到底在不在实验室」），不写**动机**（「他是不是在骗我」）。核查对象写成动机的，先改写成事项；改不出来则暂停提问，先回第一章核对证据边界。
+1. **My state**: Am I tired, am I angry (asking while angry automatically turns the questioning into an interrogation).
+2. **My preconceptions**: Which side was I already leaning toward believing before I came? What result do I most hope to get from asking? (Writing down "the result I most hope for" is the vaccine against leading questions; see Chapter 9, Error 2.)
+3. **What I want to check this time, and only that**: Write only the **matter** ("whether he was actually in the lab last Wednesday evening"), not the **motive** ("whether he is lying to me"). If the object of checking is written as a motive, first rewrite it as a matter; if it cannot be rewritten, pause the questioning and go back to Chapter 1 to check the evidence boundaries.
 
-### 2.3 场景分流：先决定用哪一版
+### 2.3 Scenario Triage: First Decide Which Version to Use
 
 ```
-我要处理的事 →
-├─ 求助中的同学 → 倾听、支持与转介优先，不做真实性审查（见 1.3）
-├─ 伴侣/家人/未成年人/同学日常争议 → 优先直接表达与温和版；作个案分析时走证据上限→日志提示→拆解→免责流程
-├─ 有预备证据与明确核查/练习结构 → 可走 SUE/VA 完整流程（第三、四章），结论仍封顶
-└─ 正式调查/纠纷 → 可作方法论拆解；定案走正规程序与法律途径
+The matter I need to handle →
+├─ A classmate seeking help → listening, support, and referral first; no truthfulness review (see 1.3)
+├─ Partner/family/minor/classmate everyday dispute → prioritize direct expression and the gentle version; for a case analysis, follow the evidence ceiling → log prompt → breakdown → disclaimer procedure
+├─ Prepared evidence and a clear checking/practice structure → the complete SUE/VA procedure may be followed (Chapters 3 and 4); the conclusion is still capped
+└─ Formal investigation/dispute → a methodological breakdown may be given; determinations go through proper procedures and legal channels
 ```
 
 ---
 
-## 三、SUE 分步操作（策略性使用证据，Strategic Use of Evidence）
+## 3. SUE Step-by-Step Operations (Strategic Use of Evidence)
 
-> 技术标签：**SUE 策略性使用证据**——主张来源：实证研究（Hartwig、Granhag 等的执法访谈研究线）｜证据等级：**B 级**（单项随机实验，范式明确）｜实证状态：**有实验数据**（Hartwig et al. 2006 单项实验直接测过；未见大规模独立重复与现场验证，状态不往上标）。
-> 核心数字（论文摘要核验）：受 SUE 训练的访谈者总准确率 **85.4%**，未训练组 **56.1%**；拆分值——训练组真话判对 85.0% / 谎言判对 85.7%，未训练组 57.1% / 55.0%（拆分值经综述转引，未回原文结果表逐格核对，引用时保留此注）。样本：82 名警校学员访谈 82 名模拟嫌疑人。机制证据：被训练组访谈的说谎者，其陈述与证据的矛盾显著更多——**技术生产出了原本不存在的诊断性线索**，不是访谈者眼力变好了。
-> 前置小证据：仅「晚披露证据 vs 早披露证据」这一项改变，旁观判断者的谎言判对也有差别（Hartwig et al. 2005，研究综述口径）——SUE 的骨架就是「披露时机」这一件事，其余都是围绕它的纪律。
+> Technique label: **SUE, Strategic Use of Evidence** — source of claim: empirical research (the law-enforcement interviewing research line of Hartwig, Granhag, and others) | Evidence grade: **Grade B** (a single randomized experiment, with a clear paradigm) | Empirical status: **experimental data** (directly tested in the single experiment of Hartwig et al. 2006; no large-scale independent replication or field validation has been seen, so the status is not marked any higher).
+> Core numbers (verified against the paper abstract): Interviewers trained in SUE achieved overall accuracy of **85.4%**, versus **56.1%** for the untrained group; split values — the trained group judged truth correctly 85.0% / lies correctly 85.7%, the untrained group 57.1% / 55.0% (the split values are quoted via a review and were not checked cell by cell against the results table in the original text; retain this note when citing them). Sample: 82 police-academy cadets interviewed 82 mock suspects. Mechanism evidence: liars interviewed by the trained group showed significantly more contradictions between their statements and the evidence — **the technique produced diagnostic cues that did not previously exist**; it was not that the interviewers' eyesight improved.
+> Prior small piece of evidence: Changing only "late disclosure of evidence vs. early disclosure of evidence" also made a difference to bystander judges' correct judgments of lies (Hartwig et al. 2005, as reported in the research review) — the skeleton of SUE is this one thing, "timing of disclosure," and everything else is discipline built around it.
 
-### 步骤 0 · 前提核对（缺一即停）
+### Step 0 · Precondition Check (If Any One Is Missing, Stop)
 
-动手前逐项打勾，任何一项为「否」，SUE 流程不成立，退回温和版或正规程序：
+Check each item before starting; if any item is "no," the SUE procedure does not hold, and you fall back to the gentle version or proper procedures:
 
-- □ 我手里有 A 类可核查材料（2.1 盘点表），且不少于 1 条与核心事项直接相关
-- □ 场景允许核查（练习、复现，或有权核查的正式场合）——日常关系通常缺此前提；前提不齐时退回温和版
-- □ 我已写完观察者日志（2.2），核查对象写的是事项、不是动机
-- □ 我清楚本次结论封顶：「陈述与证据是否一致」，不是「他是不是在撒谎」
+- □ I hold Category A verifiable material (the inventory table in 2.1), and at least 1 item is directly related to the core matter
+- □ The scenario permits checking (practice, re-enactment, or a formal occasion where I have the right to check) — everyday relationships usually lack this precondition; when the preconditions are incomplete, fall back to the gentle version
+- □ I have finished writing the observer log (2.2), and the object of checking is written as a matter, not a motive
+- □ I am clear that the conclusion this time is capped at "whether the statement and the evidence are consistent," not "whether he is lying"
 
-### 步骤 1 · 自由陈述：先让他完整说一遍
+### Step 1 · Free Statement: First Let Him Tell It in Full
 
-**目的**：在不给任何提示的情况下，拿到对方**自发的、完整的**版本。后面所有对撞，都以这一版为基准——他先说满了，后面才没法根据你的证据反向修补陈述。
+**Purpose**: Without giving any prompts, obtain the other person's **spontaneous, complete** version. All later collisions take this version as the baseline — only if he says it in full first can he not later patch his statement backward to fit your evidence.
 
-**开场白模板**（练习/正式场合版；语气平稳，不带预设）：
+**Opening script template** (practice/formal-occasion version; steady tone, no presuppositions):
 
-> 「我想把 __（事项）从头理一遍。你先完整说一遍你记得的经过——从 __（起点）到 __（终点），细节越多越好，顺序不用管，想到哪说到哪。我先不打断，听完再问。」
+> "I'd like to go through __ (the matter) from the beginning. First tell me the whole course of events as you remember it — from __ (starting point) to __ (end point). The more detail the better; the order doesn't matter, just say whatever comes to mind. I won't interrupt; I'll ask questions after I've heard it all."
 
-**不打断纪律**（本步的全部纪律就在这四条）：
+**Non-interruption discipline** (all the discipline of this step is in these four rules):
 
-1. **不打断、不纠正、不追问细节**——哪怕他说的内容和你掌握的材料已经对不上，也先记下来，不当场纠正。此刻纠正，等于提前亮证据（见第九章错误 1）。
-2. **只给最低限度的倾听回应**：「嗯」「然后呢」可以；「可是你上次说……」不可以——那是提问，不是倾听。
-3. **不给方向提示**：不问「你是不是先去了 A 再去了 B」这类自带答案的问题。自由陈述的价值在于**他自己选择讲什么、不讲什么**，你一提示，这个信息就没了。
-4. **全程记录**：按第七章记录表记原话；重点标记两类内容——①他主动给出的**可核查细节**（顺手转入第四章计数）；②与 A 类材料可能冲突的说法（先标问号，不当场处理）。
+1. **Do not interrupt, correct, or press for details** — even if what he says already fails to match the material you hold, record it first and do not correct it on the spot. Correcting at this moment is equivalent to revealing the evidence early (see Chapter 9, Error 1).
+2. **Give only minimal listening responses**: "mm-hm" and "and then?" are fine; "but last time you said…" is not — that is questioning, not listening.
+3. **Give no directional prompts**: Do not ask questions that carry their own answer, such as "did you go to A first and then to B?" The value of the free statement lies in **what he himself chooses to tell and not to tell**; once you prompt, that information is gone.
+4. **Record throughout**: Record the original words on the record sheet in Chapter 7; mark two kinds of content in particular — ① the **verifiable details** he volunteers (transfer them into the counting in Chapter 4 as you go); ② statements that may conflict with Category A material (mark them with a question mark first; do not handle them on the spot).
 
-> 范式条件标注：本步对应实验范式中「先让嫌疑人自由陈述」环节。自由陈述本身作为单独技巧未被独立验证（实证状态：仅经验——它是范式的组成部分）；它的效力来自与步骤 2、3 的组合，拆开单用没有数字支持。
+> Paradigm-condition note: This step corresponds to the "let the suspect give a free statement first" stage of the experimental paradigm. The free statement itself, as a standalone technique, has not been independently validated (empirical status: experience-only — it is a component of the paradigm); its effectiveness comes from its combination with Steps 2 and 3, and using it separately, taken apart, has no numerical support.
 
-### 步骤 2 · 暂不亮证据：把底牌扣住的操作要点
+### Step 2 · Withholding the Evidence for Now: Operational Points for Holding Your Cards Close
 
-**目的**：在对方不知道你掌握什么的情况下，让他把版本说完整、说具体。说谎者若知道你手里有什么，会把陈述修剪到与证据严丝合缝——矛盾就永远不会出现。SUE 生产线索的机制，全在这一步的克制里。
+**Purpose**: While the other person does not know what you hold, let him tell his version completely and specifically. If a liar knows what you hold, he will trim his statement to fit the evidence seamlessly — and the contradiction will never appear. The mechanism by which SUE produces cues lies entirely in the restraint of this step.
 
-操作要点：
+Operational points:
 
-1. **证据清单只在你自己的盘点表上，不在嘴上。** 对话中不出现「我可是有记录的」「你想清楚再说」这类暗示——暗示既污染陈述（对方开始猜你有什么、按猜测修补），也会把日常沟通变成对质；无明确核查结构时应摊开依据、改用温和版（见 1.3）。
-2. **对方反问「你问这个干嘛 / 你是不是知道什么」时**，只回事项层面：「我在把经过理清楚，理完一起对。」不确认、不否认你掌握的具体材料——注意，这一句只许出现在练习或正式核查场合；日常关系里对方这样问，说明场景已经变质，应立即切换温和版：把你的依据直接摊开说。
-3. **忍住「当场对质」的冲动。** 自由陈述里出现的疑似矛盾，先记入记录表的「待核查」栏。SUE 的顺序是**先收满陈述，再统一对撞**；边听边对质，等于把步骤 3 拆碎提前，矛盾的生产机制就断了。
-4. **给足具体化的空间，但不喂细节。** 可以问「这段再说细一点」，不可以问「你当时是不是穿的蓝外套」——后者是把你的材料喂给他（诱导，见第九章错误 2）。
+1. **The evidence list stays on your own inventory table, not in your mouth.** Do not let hints such as "I do have records, you know" or "think carefully before you speak" appear in the conversation — hints both contaminate the statement (the other person starts guessing what you have and patching according to the guess) and turn everyday communication into a confrontation; when there is no clear checking structure, lay out your basis openly and switch to the gentle version (see 1.3).
+2. **When the other person asks back, "why are you asking this / do you know something?"**, reply only at the level of the matter: "I'm sorting out the course of events; once it's sorted we'll go through it together." Neither confirm nor deny the specific material you hold — note that this line is permitted only in practice or formal checking occasions; in an everyday relationship, if the other person asks this, it means the scenario has already gone bad, and you should immediately switch to the gentle version: lay out your basis directly and say it openly.
+3. **Hold back the urge to "confront on the spot."** Suspected contradictions that appear in the free statement go first into the "to be checked" column of the record sheet. SUE's order is **first collect the full statement, then collide it all at once**; confronting while listening is equivalent to breaking Step 3 into pieces and moving it earlier, and the contradiction-producing mechanism breaks.
+4. **Give ample room for specificity, but do not feed details.** You may ask "tell that part in more detail"; you may not ask "were you wearing a blue coat at the time?" — the latter feeds him your material (leading; see Chapter 9, Error 2).
 
-> 范式条件标注：实验中访谈者掌握的是实验者预先备好的 3 条证据，且对象知道自己在接受访谈。日常场景既无预备证据、也无访谈结构，本步在无核查结构的日常关系中不成立，改用温和版（见 1.3）。
+> Paradigm-condition note: In the experiment, the interviewers held 3 pieces of evidence prepared in advance by the experimenters, and the targets knew they were being interviewed. Everyday scenarios have neither prepared evidence nor an interview structure, so this step does not hold in everyday relationships without a checking structure; switch to the gentle version (see 1.3).
 
-### 步骤 3 · 围绕证据提问：顺序与话术骨架
+### Step 3 · Questioning Around the Evidence: Order and Wording Skeleton
 
-自由陈述收满之后，才进入提问。提问顺序是固定的漏斗形：**由远及近、由开放到具体、证据最后出场**。
+Only after the free statement has been collected in full do you move into questioning. The questioning order is a fixed funnel shape: **from far to near, from open to specific, with the evidence appearing last**.
 
-**第 1 轮 · 开放补充**（不碰证据，只补自由陈述的空白）：
+**Round 1 · Open supplementation** (do not touch the evidence; only fill in the blanks of the free statement):
 
-> 「你刚才说到 __（他原话中的一段），这一段再展开说说——当时还有谁在场？前后发生了什么？」
+> "You just mentioned __ (a passage in his original words); expand on that part — who else was present at the time? What happened before and after?"
 
-要点：只追问**他讲过的地方**，不引入新话题；目标是让他把版本说得更具体——越具体，可核查细节越多（转入第四章计数），后面可对撞的点也越多。
+Key point: Press only on **places he has already talked about**; do not introduce new topics. The goal is to get him to tell his version more specifically — the more specific it is, the more verifiable details there are (transfer into the counting in Chapter 4), and the more points there will be to collide later.
 
-**第 2 轮 · 细节钉桩**（把模糊表述钉成可核查表述，仍不亮证据）：
+**Round 2 · Pinning down details** (pin vague formulations down into verifiable formulations, still without revealing the evidence):
 
-> 「你说『那天挺晚才回去』——大概几点？从哪儿走的？路上花了多久？」
+> "You said 'I got back pretty late that day' — about what time? Which way did you come back? How long did the trip take?"
 
-要点：一问只钉一个点（见第九章错误 4）；钉下来的每个时间、地点、人物，都当场记进记录表，并顺手判断它是不是可核查细节（第四章判定清单）。
+Key point: Each question pins down only one point (see Chapter 9, Error 4); every time, place, and person pinned down is recorded on the spot in the record sheet, and judged as you go as to whether it is a verifiable detail (the determination checklist in Chapter 4).
 
-**第 3 轮 · 证据出场与对撞**（证据按「弱→强」顺序逐条出示，一次一条）：
+**Round 3 · The evidence appears and collides** (evidence is disclosed item by item in "weak → strong" order, one item at a time):
 
-> 「你刚才说 __（他的原话）。我这里有一条材料是 __（出示 A 类材料）。这两处对不上，你帮我解释一下这个出入。」
+> "You just said __ (his original words). I have a piece of material here that says __ (disclose the Category A material). These two don't match; help me explain this discrepancy."
 
-要点：
+Key points:
 
-- **出示的是材料，不是结论**：说「这两处对不上」，不说「所以你在撒谎」。对方给出的解释，同样记原话——解释本身成为新的陈述，继续接受核查。
-- **一条一条来**：出示一条、听完解释、记录，再出示下一条。一次摊出全部证据，对方会一次性修补整个版本，对撞就结束了。
-- **解释出现新的可核查细节时，立刻转入核查**，不要急于回嘴——SUE 的产出不是「赢了这场对话」，是「多出几个可以去查的点」。
+- **What is disclosed is material, not a conclusion**: Say "these two don't match," not "so you're lying." The explanation the other person gives is likewise recorded in the original words — the explanation itself becomes a new statement and continues to be subject to checking.
+- **One item at a time**: Disclose one item, hear the explanation in full, record it, then disclose the next item. Laying out all the evidence at once lets the other person patch the whole version in one go, and the collision is over.
+- **When the explanation produces new verifiable details, transfer them into checking immediately**; do not rush to talk back — SUE's output is not "winning this conversation" but "a few more points that can be checked."
 
-### 步骤 4 · 收尾：用记录表判定，不用感觉判定
+### Step 4 · Closing: Judge by the Record Sheet, Not by Feeling
 
-对话结束后，对照记录表逐项判定（判定流程见 3.5），结论只许写成三档：
+After the conversation ends, judge item by item against the record sheet (for the determination procedure, see 3.5); the conclusion may be written in only three tiers:
 
-- **一致**：陈述与 A 类材料无冲突 → 本事项关闭，不再追问。
-- **不一致**：陈述与 A 类材料冲突，且对方的解释未消除冲突 → 标为热点，写明下一步核查动作（查什么、找谁、看哪份记录），核查完成前不下任何关于「撒谎」的结论。
-- **无法判定**：材料不足、解释合理但暂不可核查 → 结论就是「不知道」，记录留档，不许用印象补位。
+- **Consistent**: The statement does not conflict with the Category A material → this matter is closed; ask no further.
+- **Inconsistent**: The statement conflicts with the Category A material, and the other person's explanation does not eliminate the conflict → mark it as a hotspot, write down the next checking action (what to check, whom to ask, which record to look at), and draw no conclusion about "lying" before the checking is complete.
+- **Cannot be determined**: Material is insufficient, or the explanation is reasonable but temporarily unverifiable → the conclusion is simply "I don't know"; file the record, and do not fill the gap with impressions.
 
-### 3.5 陈述—证据矛盾记录表（随对话同步填）
+### 3.5 Statement–Evidence Contradiction Record Sheet (Fill In in Sync with the Conversation)
 
-| 序号 | 对方原话（自由陈述/回答原文） | 对应 A 类材料（注明来源） | 一致性 | 对方对出入的解释（原话） | 下一步核查动作 |
+| No. | The other person's original words (verbatim free statement/answer) | Corresponding Category A material (note the source) | Consistency | The other person's explanation of the discrepancy (original words) | Next checking action |
 |---|---|---|---|---|---|
-| 1 | | | □一致 □冲突 □无法判定 | | |
-| 2 | | | □一致 □冲突 □无法判定 | | |
+| 1 | | | □Consistent □Conflict □Cannot be determined | | |
+| 2 | | | □Consistent □Conflict □Cannot be determined | | |
 
-填写纪律：原话栏只许抄原句，不许写「他承认他……」这类转述；一致性判定只比对**原话与材料**，不比对「原话与我的感觉」。
+Filling discipline: The original-words column may only copy original sentences; paraphrases such as "he admitted that he…" are not allowed. Consistency judgments compare only **the original words with the material**, not "the original words with my feelings."
 
-### 3.6 本节实证状态小结
+### 3.6 Empirical Status Summary for This Section
 
-| 组成部分 | 证据等级 | 实证状态 | 说明 |
+| Component | Evidence grade | Empirical status | Explanation |
 |---|---|---|---|
-| SUE 完整范式（自由陈述＋暂不亮证据＋围绕证据提问） | B 级（Hartwig et al. 2006） | 有实验数据 | 85.4% vs 56.1%，范式绑定见 1.2；未见大规模独立重复与现场验证 |
-| 「晚披露优于早披露」这一披露时机 | B 级（Hartwig et al. 2005，研究综述口径） | 有实验数据 | SUE 的骨架机制，有前置实验支持 |
-| 自由陈述、不打断等单步纪律 | —（范式组成部分） | 仅经验 | 未被拆开单独验证；效力来自组合，不许单步引用数字 |
-| 把 SUE 搬进日常关系 | — | 已被反证/被批评（处置层面） | 不是数据否定，是范式前提在日常场景通常缺席（见 1.3、C14 对象限制总则）：可讲原理；实操须满足证据与核查结构，结论封顶 |
+| The complete SUE paradigm (free statement + withholding the evidence for now + questioning around the evidence) | Grade B (Hartwig et al. 2006) | experimental data | 85.4% vs. 56.1%; for paradigm binding, see 1.2; no large-scale independent replication or field validation has been seen |
+| The disclosure timing "late disclosure beats early disclosure" | Grade B (Hartwig et al. 2005, as reported in the research review) | experimental data | SUE's skeleton mechanism, supported by a prior experiment |
+| Single-step disciplines such as the free statement and non-interruption | — (components of the paradigm) | experience-only | Not taken apart and independently validated; effectiveness comes from the combination, and numbers must not be cited for a single step |
+| Moving SUE into everyday relationships | — | refuted/criticized (at the level of handling) | This is not a data-based negation; it is that the paradigm's preconditions are usually absent in everyday scenarios (see 1.3 and the general object-limitation rule in C14): the principle may be taught; hands-on use must satisfy the evidence and checking-structure requirements, and the conclusion is capped |
 
 ---
 
-## 四、VA 可核查细节法操作（Verifiability Approach）
+## 4. VA Verifiable-Details Method Operations (Verifiability Approach)
 
-> 技术标签：**VA 可核查细节法**——主张来源：实证研究（Verschuere、Vrij、Nahari 等的言语内容研究线）｜证据等级：**A 级**（两份元分析汇合）｜实证状态：**有元分析重叠**（两份独立元分析结论收敛）。
-> 核心数字（论文摘要核验）：真话者提供的**可核查细节**更多，d=0.49（k=28，95% CI [0.25, 0.74]，BF₁₀=93.28）；可核查细节**占比**同样 d=0.49（k=26）。另一份元分析口径：数量 g=0.42 / 占比 g=0.49，方向一致。
-> **必须同时教的半句**：VA 成立的只有一半。原理论预言「说谎者会用不可核查细节灌水」——**这一半未获支持**：不可核查细节 d=−0.31（k=20），定性结论为「无证据表明说谎者不可核查细节更多」（核验注记：摘要所印 CI 与点估计符号疑有排版误，故此处只用定性结论，不引该 CI）。所以 VA 的正确用法是单向的：**数真话者敢给多少可核查细节**，不许反着用「他不可核查细节多，所以他在撒谎」判人。progress.md 第 5 级自测题 2 问的「VA 法成立的是哪一半」，就是这一半。
-> 上游支撑：陈述细节更少本就是说谎陈述的元分析特征（细节 d=−0.30，DePaulo et al. 2003，A 级，论文原文全文核验）——VA 是把这条粗线索收窄成「只数可核查的那部分」，判别力才站得住。
+> Technique label: **VA, the verifiable-details method** — source of claim: empirical research (the verbal-content research line of Verschuere, Vrij, Nahari, and others) | Evidence grade: **Grade A** (two meta-analyses converge) | Empirical status: **meta-analysis overlap** (the conclusions of two independent meta-analyses converge).
+> Core numbers (verified against the paper abstract): Truth-tellers provide more **verifiable details**, d = 0.49 (k = 28, 95% CI [0.25, 0.74], BF₁₀ = 93.28); the **proportion** of verifiable details is likewise d = 0.49 (k = 26). On the basis of the other meta-analysis: number g = 0.42 / proportion g = 0.49, in the same direction.
+> **The half-sentence that must be taught at the same time**: Only half of VA holds. The original theory predicted that "liars will pad with unverifiable details" — **this half was not supported**: unverifiable details d = −0.31 (k = 20), and the qualitative conclusion is "there is no evidence that liars provide more unverifiable details" (verification note: the CI printed in the abstract and the sign of the point estimate appear to contain a typesetting error, so only the qualitative conclusion is used here and that CI is not cited). The correct use of VA is therefore one-directional: **count how many verifiable details a truth-teller dares to give**; it must not be used in reverse to judge a person by "he has many unverifiable details, so he is lying." The "which half of the VA method holds" asked in Self-Test Question 2 for Level 5 in progress.md is exactly this half.
+> Upstream support: Fewer details in a statement is itself a meta-analytic feature of deceptive statements (details d = −0.30, DePaulo et al. 2003, Grade A, full original paper verified) — VA narrows this coarse cue to "count only the verifiable part," and only then does its discriminating power hold up.
 
-### 4.1 什么算「可核查细节」：判定清单
+### 4.1 What Counts as a "Verifiable Detail": The Determination Checklist
 
-一条细节算「可核查」，必须同时满足三条：**具体**（指向确定的时间/地点/人/物）、**可查**（存在一条现实的核查路径）、**与事项相关**（不是拿无关琐事凑数）。
+For a detail to count as "verifiable," it must satisfy three conditions at once: **specific** (pointing to a definite time/place/person/object), **checkable** (a realistic checking path exists), and **relevant to the matter** (not padding with irrelevant trivia).
 
-逐项判定（拿不准时按「不算」处理，宁可少算，不可多算）：
+Item-by-item determination (when in doubt, treat it as "does not count"; better to count too few than too many):
 
-| 陈述中的说法 | 算不算 | 理由 |
+| Formulation in the statement | Counts or not | Reason |
 |---|---|---|
-| 「周三晚上 7 点到 9 点我在图书馆三楼，借书记录里有」 | ✔ 算 | 时间、地点、核查路径（借书记录）齐全 |
-| 「当时小李也在，他可以作证」 | ✔ 算 | 指名第三方，可直接去问——注意：算的是「给出了可问的人」，不是「小李一定会证实」 |
-| 「我打车去的，订单还在手机里」 | ✔ 算 | 有实物/电子记录可查 |
-| 「那天我特别累，真的没精力」 | ✘ 不算 | 内部状态，无核查路径——归入「不可核查细节」，只记录、不计数、不判读（见核心数字的半句纪律） |
-| 「我好像、大概、应该是 8 点左右吧」 | ✘ 不算 | 模糊到无从查起；先用钉桩问法（第三章第 2 轮）请他说具体，说不具体就按不算记 |
-| 「我和一个朋友吃的饭」（不说是谁） | ✘ 不算 | 关键要素缺失、无核查入口；可以追问「哪位朋友」，他给出名字后那一条才转算 |
-| 与事项无关的流水账细节（「那天天气不错，食堂的菜很咸」） | ✘ 不算 | 具体但不相关，属灌水区，只记总数、不进可核查计数 |
+| "On Wednesday evening from 7 to 9 I was on the third floor of the library; it's in the borrowing records" | ✔ Counts | Time, place, and checking path (borrowing records) are all present |
+| "Xiao Li was there too; he can testify" | ✔ Counts | A named third party who can be asked directly — note: what counts is "having provided a person who can be asked," not "Xiao Li will certainly confirm it" |
+| "I went by taxi; the order is still on my phone" | ✔ Counts | There is a physical/electronic record that can be checked |
+| "I was really tired that day; I truly had no energy" | ✘ Does not count | An internal state with no checking path — file it under "unverifiable details": record only, do not count, do not interpret (see the half-sentence discipline under the core numbers) |
+| "I think, probably, it should have been around 8" | ✘ Does not count | So vague there is nowhere to start checking; first use the pinning-down questioning approach (Chapter 3, Round 2) to ask him to be specific; if he cannot be specific, record it as not counting |
+| "I had a meal with a friend" (without saying who) | ✘ Does not count | A key element is missing and there is no checking entry point; you may press with "which friend," and only after he gives a name does that item switch to counting |
+| Ledger-style details irrelevant to the matter ("the weather was nice that day; the cafeteria food was salty") | ✘ Does not count | Specific but irrelevant; this is the padding zone — record only the total, and do not include it in the verifiable count |
 
-### 4.2 计数方法（照着数，不许凭感觉）
+### 4.2 Counting Method (Count by the Rules; No Counting by Feel)
 
-1. **以自由陈述和回答的原文为材料**（第七章记录表），不凭记忆数。
-2. **逐句过**：每出现一个独立的可核查信息点，计 1。同一件事换个说法重复出现，只计 1 次。
-3. **同时记两个数**：可核查细节数（分子）与细节总数（分母），算出**占比**——两份元分析里数量与占比效应相当（d/g 均 ≈0.49），两个数都记，日后复盘才有得比。
-4. **计数只和「同类陈述」比，不和想象中的标准比**：d=0.49 是群体平均差异，不是给个人设的分数线。**不存在「少于 X 条就是撒谎」这种切分值**——谁给你这种分数线，谁在编（对照：基线法同样给不出 cut-off，见测谎与提问研究综述）。计数结果的合法用途只有一个：决定**下一步问什么、查什么**。
-5. **小样本演示的口径**：Nahari, Vrij & Fisher (2014) 的原始实验里（N=38 份书面陈述，单项实验，B 级），仅按可核查细节数分类判对 79%，按可核查/不可核查之比 71%，按细节总数仅 63%——这组数字只许用来说明「数可核查的 > 数总数的」这一方法要点，不许当作你个人计数的预期准确率（小样本、书面陈述范式）。
+1. **Use the original text of the free statement and answers as the material** (the record sheet in Chapter 7); do not count from memory.
+2. **Go sentence by sentence**: Each independent verifiable information point counts as 1. The same thing repeated in different words counts only once.
+3. **Record two numbers at the same time**: the number of verifiable details (numerator) and the total number of details (denominator), and compute the **proportion** — in the two meta-analyses, the effects for number and proportion are comparable (d/g both ≈ 0.49); record both numbers so that later reviews have something to compare.
+4. **Compare the count only with "statements of the same kind," not with an imagined standard**: d = 0.49 is a group-average difference, not a pass mark set for an individual. **There is no cut-off of the form "fewer than X items means lying"** — anyone who gives you such a pass mark is making it up (cf.: the baseline method likewise cannot produce a cut-off; see the Review of Deception-Detection and Questioning Research). The count result has exactly one legitimate use: deciding **what to ask and what to check next**.
+5. **The basis for the small-sample demonstration**: In the original experiment by Nahari, Vrij & Fisher (2014) (N = 38 written statements, a single experiment, Grade B), classifying by the number of verifiable details alone got 79% correct, by the verifiable/unverifiable ratio 71%, and by the total number of details only 63% — this set of numbers may be used only to illustrate the methodological point that "counting the verifiable > counting the total"; it must not be treated as the expected accuracy of your personal counting (small sample, written-statement paradigm).
 
-### 4.3 计数记录表
+### 4.3 Counting Record Sheet
 
-| 序号 | 原话片段 | 细节内容 | 可核查路径 | 计数判定 |
+| No. | Original-words fragment | Detail content | Checking path | Counting determination |
 |---|---|---|---|---|
-| 1 | | | | □可核查 □不可核查 □不相关 |
-| 2 | | | | □可核查 □不可核查 □不相关 |
-| 合计 | 可核查细节 __ 条｜细节总数 __ 条｜占比 __% | | | |
+| 1 | | | | □Verifiable □Unverifiable □Irrelevant |
+| 2 | | | | □Verifiable □Unverifiable □Irrelevant |
+| Total | Verifiable details: __ items | Total details: __ items | Proportion: __% | |
 
-### 4.4 如何避免诱导对方编细节（本节的纪律核心）
+### 4.4 How to Avoid Inducing the Other Person to Fabricate Details (The Disciplinary Core of This Section)
 
-VA 有一个内生的翻车点：你若明示「我要听细节」，对方（无论真假）都会努力多说细节——真话者补记忆，说谎者编细节，你数到的就不再是自发给出的量，方法的前提就塌了。防法四条：
+VA has an inbuilt point of failure: if you make clear that "I want to hear details," the other person (whether truthful or not) will work hard to say more details — the truth-teller supplements from memory, the liar fabricates details, and what you count is no longer the amount volunteered; the method's precondition collapses. Four preventive rules:
 
-1. **不预告计数**：不说「你讲得越细我越信」这类话。实验里效应更大的条件是事先告知「**我们会核查**」（Information Protocol，测谎与提问研究综述：告知在场时效应更大）——注意告知的是「会核查」，不是「多说细节有奖」。日常温和版里这一句要软化为真实表述，如「这个我可能要跟 __ 对一下时间」（且你真的会去对；虚张声势地吓人属设局，禁用）。
-2. **不喂细节**：你的问题里不许出现对方还没说过的具体要素（名字、时间、地点、物品）。「你是不是和小李一起去的？」——他只要点头，这个「细节」就是你生产的，计数作废（见第九章错误 2）。
-3. **不奖励灌水**：对方越说越细时，不用表情和语气奖励「细」，只平稳记录。被奖励的方向，就是下一次被表演的方向。
-4. **追问只追他讲过的**：「你刚才说『在实验室待到挺晚』——大概到几点？」追问的锚点必须是他的原话，把模糊钉成具体，是把他自己的陈述变可核查，不是从你这儿给他新素材。
+1. **Do not announce the counting in advance**: Do not say things like "the more detail you give, the more I'll believe you." The condition under which the effect was larger in the experiments was telling people in advance "**we will check**" (the Information Protocol; Review of Deception-Detection and Questioning Research: the effect is larger when the notification is present) — note that what is announced is "we will check," not "saying more details earns a reward." In the everyday gentle version, this line must be softened into a truthful formulation, such as "I may need to check the timing with __ on this" (and you really will go and check; bluffing to scare people counts as setting a trap and is prohibited).
+2. **Do not feed details**: Your questions must not contain specific elements the other person has not yet mentioned (names, times, places, objects). "Did you go with Xiao Li?" — he only has to nod, and this "detail" was produced by you; the count is void (see Chapter 9, Error 2).
+3. **Do not reward padding**: When the other person gets more and more detailed, do not reward "detail" with your facial expression and tone; just record steadily. The direction that gets rewarded is the direction that gets performed next time.
+4. **Press only on what he has already said**: "You just said 'I stayed in the lab until pretty late' — about until what time?" The anchor of the follow-up question must be his original words; pinning the vague down into the specific makes his own statement verifiable — it does not give him new material from your side.
 
-### 4.5 本节实证状态小结
+### 4.5 Empirical Status Summary for This Section
 
-| 组成部分 | 证据等级 | 实证状态 | 说明 |
+| Component | Evidence grade | Empirical status | Explanation |
 |---|---|---|---|
-| 可核查细节数量/占比区分真伪 | A 级（Verschuere et al. 2021 等两份元分析） | 有元分析重叠 | d≈0.49，中等效应；群体差异，无个人切分值 |
-| 「说谎者不可核查细节更多」 | A 级检验后未获支持 | 已被反证/被批评 | d=−0.31，定性结论为无证据——VA 只许单向使用（数可核查的），不许反向判人 |
-| 按可核查数分类的小样本演示 | B 级（Nahari et al. 2014） | 有实验数据 | 79% 仅限该实验口径（N=38 书面陈述） |
-| 告知「会核查」放大效应 | 元分析调节变量（测谎与提问研究综述） | 有元分析重叠 | 告知的是核查、不是求细节；日常版须软化且必须真会去查 |
+| Number/proportion of verifiable details distinguishes truth from lies | Grade A (two meta-analyses, including Verschuere et al. 2021) | meta-analysis overlap | d ≈ 0.49, a medium effect; a group difference, with no individual cut-off |
+| "Liars provide more unverifiable details" | Not supported after Grade A testing | refuted/criticized | d = −0.31; the qualitative conclusion is no evidence — VA may be used only one-directionally (count the verifiable), not in reverse to judge people |
+| The small-sample demonstration of classifying by the verifiable count | Grade B (Nahari et al. 2014) | experimental data | 79% is limited to that experiment's basis (N = 38 written statements) |
+| Announcing "we will check" amplifies the effect | Meta-analytic moderator variable (Review of Deception-Detection and Questioning Research) | meta-analysis overlap | What is announced is checking, not a request for details; the everyday version must be softened and you must really go and check |
 
 ---
 
-## 五、出其不意提问与认知负荷法（带诚实降级标注）
+## 5. Unanticipated Questions and the Cognitive-Load Approach (With Honest Downgrading Labels)
 
-这一章的两项技术，证据状态明显弱于第三、四章。把它们放在一章、且把降级说明写在操作之前，是本附录的纪律：**先知道它有多不稳，再决定学不学它的操作。**
+The evidence status of the two techniques in this chapter is clearly weaker than that in Chapters 3 and 4. Putting them in one chapter, and writing the downgrading explanation before the operations, is this appendix's discipline: **first know how unstable it is, then decide whether to learn its operations.**
 
-### 5.1 出其不意提问（Unanticipated Questions）
+### 5.1 Unanticipated Questions
 
-> 技术标签：主张来源：实证研究（Vrij 等）｜证据等级：**B 级**（单项实验）｜实证状态：**有实验数据**（单项实验直接测过；范式依赖强，见下）。
-> 核心数字（研究综述口径）：Vrij et al. (2009) 实验中，成对受访者（一对真的共同经历、一对被要求共同编造）先答可预料问题、再答未预料的空间/时间问题并画出场景布局图，以**两人答案的吻合度**分类，真/假对最高判对 **80%**，绘图部分贡献最大。后续同类范式研究报告过基于细节差的分类率 78%（真话）/83%（谎言）——同为成对一致性口径。
+> Technique label: source of claim: empirical research (Vrij and others) | Evidence grade: **Grade B** (a single experiment) | Empirical status: **experimental data** (directly tested in a single experiment; strongly paradigm-dependent, see below).
+> Core numbers (as reported in the research review): In the experiment by Vrij et al. (2009), paired interviewees (one pair who had genuinely experienced something together, one pair asked to fabricate together) first answered anticipated questions, then answered unanticipated spatial/temporal questions and drew a layout diagram of the scene; classifying by **the degree of match between the two people's answers**, true/false pairs were judged correctly up to **80%** of the time, with the drawing part contributing the most. Later studies using the same kind of paradigm have reported detail-difference-based classification rates of 78% (truth) / 83% (lies) — likewise on a paired-consistency basis.
 
-**原理（一句话）**：编造的版本通常只备好「主线问答」，没料到的问题（空间位置、时间顺序、谁先谁后）需要现场现编，现编的成本高、且搭档之间对不上——不一致就此被生产出来。它与 SUE 同属「生产线索」家族，生产的不是陈述—证据矛盾，而是**陈述—陈述矛盾**。
+**Principle (in one sentence)**: A fabricated version usually has only the "mainline Q&A" prepared; questions that were not anticipated (spatial positions, temporal order, who came first) have to be improvised on the spot, improvisation is costly, and partners fail to match each other — and inconsistency is thereby produced. It belongs to the same "cue-producing" family as SUE, except that what it produces is not statement–evidence contradictions but **statement–statement contradictions**.
 
-**操作要点**（仅限练习与成对可比对场景）：
+**Operational points** (limited to practice and paired, comparable scenarios):
 
-1. **先问可预料的**：把对方大概率准备过的问题先问掉（「你们那天去哪吃了饭、吃了什么」），让他把备好的版本说完——这一步同时就是自由陈述。
-2. **再问没料到的**：换到空间与时间维度——「离你们最近的一桌坐在哪边？」「你们俩谁先吃完？」「从进门到你们桌子，中间经过什么？」问题必须**与事项相关且原则上可核查或可比对**，不许问纯刁难的无关问题。
-3. **加一个绘图/复述载体**（可选）：请他把场景布局简单画出来。原实验中绘图贡献最大；但日常场景不用此步（对同学掏纸让他画图，已是审问架势，越线）。
-4. **判读只认「对不上」**：单人场景里，他答得慢、答得含糊，都不许判读（答不上没料到的问题，真话者同样常见——谁记得邻桌坐哪边？）。只有在**成对可比对**时，两人答案系统性对不上，才构成热点；或他的回答与他自己先前的陈述对不上，回到第三章的矛盾记录表处理。
+1. **Ask the anticipated questions first**: Ask the questions the other person has most likely prepared for first ("where did you two eat that day, and what did you eat"), and let him finish telling the prepared version — this step is at the same time the free statement.
+2. **Then ask the unanticipated ones**: Switch to the spatial and temporal dimensions — "which side was the table nearest to you on?" "Which of the two of you finished eating first?" "From the entrance to your table, what did you pass?" The questions must be **relevant to the matter and in principle verifiable or comparable**; purely spiteful irrelevant questions are not allowed.
+3. **Add a drawing/retelling vehicle** (optional): Ask him to draw a simple layout of the scene. In the original experiment the drawing contributed the most; but this step is not used in everyday scenarios (pulling out paper and having a classmate draw a diagram is already an interrogation posture — crossing the line).
+4. **Interpretation recognizes only "failure to match"**: In a single-person scenario, his answering slowly or vaguely must not be interpreted (being unable to answer an unanticipated question is just as common for truth-tellers — who remembers which side the neighboring table was on?). Only when there is a **paired, comparable** setup and the two people's answers systematically fail to match does that constitute a hotspot; or if his answer fails to match his own earlier statement, return to the contradiction record sheet in Chapter 3 to handle it.
 
-> 范式红线：80% 是「成对一致性」这一特殊因变量的分类率，不是单人访谈判准率（测谎与提问研究综述 误读 9 同款警告）。单人、无搭档可比对时，本技术**降为提问灵感**（换个维度问，常有新信息），不带任何数字，不许拿它判任何人。
+> Paradigm red line: 80% is the classification rate for the special dependent variable of "paired consistency," not the accuracy rate for judging in a single-person interview (the same warning as Misreading 9 in the Review of Deception-Detection and Questioning Research). When there is a single person and no partner to compare against, this technique is **downgraded to questioning inspiration** (asking from a different dimension often yields new information), carries no numbers at all, and must not be used to judge anyone.
 
-### 5.2 认知负荷法与倒序复述（诚实降级区）
+### 5.2 The Cognitive-Load Approach and Reverse-Order Retelling (The Honest Downgrading Zone)
 
-> 技术标签：主张来源：实证研究（Vrij、Fisher 等的认知访谈线）｜证据等级：**B 级起、已被注册重复下修**｜实证状态：**有争议**（家族合并值曾为阳性，其中招牌技巧倒序复述的注册重复失败，按纪律整体降级）。
+> Technique label: source of claim: empirical research (the cognitive-interviewing line of Vrij, Fisher, and others) | Evidence grade: **Grade B to start, since revised downward by a registered replication** | Empirical status: **contested** (the family combined value was once positive, but the flagship technique, reverse-order retelling, failed its registered replication, so the whole family is downgraded by discipline).
 
-**先把账算清（学操作之前必读）**：
+**First settle the accounts (required reading before learning the operations)**:
 
-- 家族合并值：认知法（施加负荷＋鼓励多说＋出其不意提问三类合并）总判对 71% vs 标准访谈 56%（Vrij, Fisher & Blank 元分析，**二手综述转述**口径）。71% 是**跨技术合并值**，不许安到任何单一技巧头上。
-- 招牌技巧的原始阳性：倒序复述原始实验（Vrij et al. 2008）报告倒序条件下欺骗线索增多、观察者判谎改善；原文摘要未给百分比，坊间任何「倒序＝××%」的数字均无出处，不许引用。
-- **注册重复失败（降级的决定性依据）**：2025 年注册重复报告（*Legal and Criminological Psychology*, 30, 30–53）按原范式（Vrij et al. 2012 路线版）复现：实验 1 未找到「真实性×复述顺序」交互，实验 2 仅在真话判断上出现交互，总准确率不支持增益；作者结论为**证据不足以支持把倒序法培训给实务人员**。注册重复的证据权重高于原始小样本——按 SKILL.md 第 5 级正课口径，本技定性为：**「曾有阳性、重复失败」**。范式差异（重复用「任务路线」材料、与 2008 年模拟犯罪范式不同）可以记录在案，但不改变降级决定。
+- The family combined value: the cognitive approach (three categories combined: imposing load + encouraging people to say more + unanticipated questions) judged correctly overall 71% vs. 56% for standard interviews (Vrij, Fisher & Blank meta-analysis, on a **secondary-review relay** basis). 71% is a **cross-technique combined value** and must not be pinned on any single technique.
+- The flagship technique's original positive result: The original reverse-order retelling experiment (Vrij et al. 2008) reported that deception cues increased under the reverse-order condition and observers' lie judgments improved; the original abstract gave no percentage, and any folk figure of the form "reverse order = XX%" has no source and must not be cited.
+- **Registered replication failure (the decisive basis for the downgrading)**: A 2025 registered replication report (*Legal and Criminological Psychology*, 30, 30–53) reproduced the original paradigm (the Vrij et al. 2012 route version): Experiment 1 found no "veracity × retelling order" interaction, Experiment 2 showed an interaction only for truth judgments, and overall accuracy did not support a gain; the authors concluded that **the evidence is insufficient to support training practitioners in the reverse-order method**. The evidential weight of a registered replication is higher than that of the original small sample — on the basis used in the Level 5 main lesson in SKILL.md, this technique is characterized as: **"once positive, replication failed."** Paradigm differences (the replication used "task route" material, different from the 2008 mock-crime paradigm) may be noted on record, but they do not change the downgrading decision.
 
-**操作要点（只许按降级口径教与用）**：
+**Operational points (to be taught and used only on the downgraded basis)**:
 
-1. 倒序复述的操作本身很简单：请对方「从最后一件事开始，倒着把经过讲一遍」。在本课里，它只许出现在两个地方：①课堂上作为「证据会变」的标本讲（原始阳性 vs 注册重复失败的全过程）；②练习中作为**让陈述变具体**的中性工具偶尔使用（倒着讲确实更容易暴露他自己陈述里的空白处，空白处是下一步提问的锚点）——但暴露空白≠撒谎，真话者的倒序同样会卡顿、会漏，**不许以倒序表现判读真伪**。
-2. 同家族的「维持眼神接触」技巧（要求对方全程看着你讲，以增加其负荷）：证据仅见于综述转引（测谎与提问研究综述），且日常场景中命令对方盯着你说话本身即具压迫性——**本附录不给操作步骤，留空处理**（见文末清单）。课堂上只许提一句它的反直觉点：真话者思考时同样自然移开视线，这恰好再次拆掉「不敢看我＝心虚」的流行读法。
-3. 家族里真正站得稳的成分，恰好是另两章的主角：「鼓励多说」通向 VA（第四章），「出其不意」见 5.1。负荷家族的教学价值，一半在它自己的降级故事里。
+1. The operation of reverse-order retelling itself is simple: ask the other person to "start from the last thing and tell the course of events backward." In this course, it may appear in only two places: ① in class, taught as a specimen of "evidence can change" (the whole process of original positive result vs. registered replication failure); ② in practice, occasionally used as a neutral tool for **making a statement more specific** (telling it backward does more readily expose the gaps in his own statement, and the gaps are anchors for the next questions) — but exposing gaps ≠ lying; a truth-teller's reverse-order retelling will likewise stumble and omit things, and **truth or falsity must not be judged from reverse-order performance**.
+2. The same family's "maintain eye contact" technique (requiring the other person to look at you throughout while speaking, in order to increase his load): the evidence is seen only as relayed by a review (Review of Deception-Detection and Questioning Research), and in everyday scenarios ordering the other person to stare at you while speaking is itself oppressive — **this appendix gives no operational steps for it; it is left blank** (see the list at the end). In class, only its counterintuitive point may be mentioned in one sentence: truth-tellers likewise naturally avert their gaze while thinking, which once again dismantles the popular reading "not daring to look at me = feeling guilty."
+3. The components of the family that genuinely hold up are, as it happens, the protagonists of the other two chapters: "encouraging people to say more" leads to VA (Chapter 4), and "unanticipated questions" is covered in 5.1. Half of the teaching value of the load family lies in its own downgrading story.
 
-### 5.3 本节实证状态小结
+### 5.3 Empirical Status Summary for This Section
 
-| 技术 | 证据等级 | 实证状态 | 一句话口径 |
+| Technique | Evidence grade | Empirical status | One-sentence basis |
 |---|---|---|---|
-| 出其不意提问 | B 级（Vrij et al. 2009） | 有实验数据 | 80% 绑成对一致性口径；单人场景降为提问灵感 |
-| 认知负荷法（家族合并） | 元分析为二手转述口径 | 有争议 | 71% 是合并值，不许拆给单个技巧 |
-| 倒序复述 | B 级原始实验 → 2025 注册重复失败 | 有争议（已降级） | 只许按「曾有阳性、重复失败」教；不许用它判读真伪 |
-| 维持眼神接触 | 综述转引 | 仅经验 | 本附录不给操作步骤（留空），理由见 5.2 |
-| CBCA/RM 内容分析（附记） | A 级元分析（Oberlader et al. 2016，勘误后 g=0.98，k=55，N=3,399，论文摘要与更正通知核验） | 有争议 | 效应量大但异质性极高（I²=91.71%），点估计不可移植；且该法本为儿童证言效度评估组件设计，成人元分析称对成人「不可推广」——**本附录不给评分操作**，只作「知道有这回事、且不许自己拿来打分」的边界知识。同批检验中培训市场常见的 SCAN 则完全不能区分真伪（已被反证/被批评），市面上卖 SCAN 式培训的，绕开 |
+| Unanticipated questions | Grade B (Vrij et al. 2009) | experimental data | 80% is bound to the paired-consistency basis; in single-person scenarios it is downgraded to questioning inspiration |
+| Cognitive-load approach (family combined) | The meta-analysis is on a secondary-relay basis | contested | 71% is a combined value and must not be split out to a single technique |
+| Reverse-order retelling | Grade B original experiment → 2025 registered replication failure | contested (downgraded) | May be taught only as "once positive, replication failed"; must not be used to judge truth or falsity |
+| Maintaining eye contact | Relayed by a review | experience-only | This appendix gives no operational steps (left blank); for the reason, see 5.2 |
+| CBCA/RM content analysis (supplementary note) | Grade A meta-analysis (Oberlader et al. 2016, after correction g = 0.98, k = 55, N = 3,399, verified against the paper abstract and correction notice) | contested | The effect size is large but heterogeneity is extremely high (I² = 91.71%), so the point estimate is not portable; moreover, the method was designed as a component for assessing the validity of children's testimony, and the adult meta-analysis states it is "not generalizable" to adults — **this appendix gives no scoring operations**, only boundary knowledge of the "know this exists, and do not score with it yourself" kind. In the same batch of tests, SCAN, common in the training market, could not distinguish truth from lies at all (refuted/criticized); steer clear of anyone selling SCAN-style training |
 
 ---
 
-## 六、日常温和版流程：把「我怀疑他撒谎」改写成三个可核查问题
+## 6. The Everyday Gentle-Version Procedure: Rewriting "I Suspect He Is Lying" into Three Verifiable Questions
 
-> 本章是日常生活中优先使用的温和版流程。它与 SKILL.md 全社会场景应用表（课堂/小组协作行）与案例 C25 同源：优先完善分工机制、提问只问可核查项；结论不下动机裁定，个案分析封顶并附免责协议。
+> This chapter is the gentle-version procedure to be used preferentially in everyday life. It comes from the same source as the all-society scenario application table in SKILL.md (the classroom/group-collaboration row) and case C25: prioritize improving the division-of-labor mechanism, and ask only about verifiable items; conclusions do not adjudicate motives, and case analyses are capped and carry the disclaimer agreement.
 
-### 6.1 温和版与实验室版的区别（一张表看清）
+### 6.1 The Difference Between the Gentle Version and the Laboratory Version (Clear in One Table)
 
-| 环节 | 实验室版（SUE/VA 范式） | 日常温和版 |
+| Stage | Laboratory version (SUE/VA paradigm) | Everyday gentle version |
 |---|---|---|
-| 目的 | 判别陈述真伪 | 把争议改写成可核查事项，把机制补好 |
-| 证据 | 预先备好、暂不亮出 | 有什么说什么，依据摊开摆明 |
-| 提问姿态 | 访谈者主导、对方配合回答 | 平等商量，对方可以反问、可以拒绝 |
-| 产出 | 陈述—证据一致性判定 | 一条能执行的约定（留痕、节点、报备规则）＋最多三个可核查问题 |
-| 结论 | 范式内可达「一致/不一致」 | 只下行为与机制层结论（「交付记录不达标，需要调整分工」），永不下动机结论 |
+| Purpose | Discriminate the truth or falsity of a statement | Rewrite the dispute as verifiable matters and fix the mechanism |
+| Evidence | Prepared in advance and withheld for now | Say whatever you have; lay your basis out openly |
+| Questioning posture | The interviewer leads; the other person cooperates in answering | Equal discussion; the other person may ask back and may refuse |
+| Output | A statement–evidence consistency judgment | An executable agreement (traces, milestones, reporting rules) + at most three verifiable questions |
+| Conclusion | Within the paradigm, "consistent/inconsistent" can be reached | Only behavior- and mechanism-level conclusions ("the delivery record does not meet the standard; the division of labor needs adjusting"), never motive conclusions |
 
-### 6.2 五步流程
+### 6.2 The Five-Step Procedure
 
-**第 1 步 · 把指控句翻译成事实句。**
-心里那句「他是不是在装忙骗我」，先拆成只含可观察事实的句子：「他两次没赶上分工节点（事实，可核查）；他的解释是社团和家里的事撞了（原话）；解释里没给可核查细节（可观察的内容特征）。」翻译不出一句干净事实句的怀疑，不许进入下一步——它多半是情绪，不是事项。
+**Step 1 · Translate the accusation sentence into a fact sentence.**
+Take that inner sentence, "is he pretending to be busy and deceiving me," and first break it down into sentences containing only observable facts: "He missed the division-of-labor milestones twice (fact, verifiable); his explanation is that club and family matters collided (original words); the explanation gave no verifiable details (an observable content feature)." A suspicion that cannot be translated into one clean fact sentence must not proceed to the next step — it is most likely emotion, not a matter.
 
-**第 2 步 · 写观察者日志（提问场景版，见 2.2）。**
-特别要写明：我对这件事的情绪（比如「我多干了活，我憋着气」）——小组成员的愤怒本身会污染判断（C25 原文：偏向决定实际成绩，模型 4）。带着气去问，问法自动变审问；气没消，先消气，或者换个没情绪的组员去沟通。
+**Step 2 · Write the observer log (questioning-scenario version, see 2.2).**
+In particular, write down your emotion about this matter (for example, "I did extra work and I'm holding in anger") — group members' anger itself contaminates judgment (C25, original text: bias determines actual grades, Model 4). Asking while angry automatically turns the questioning into an interrogation; if the anger has not subsided, subside it first, or have a group member without the emotion do the communicating.
 
-**第 3 步 · 设计三个可核查问题（本流程的核心动作）。**
-三个问题的设计标准，三条全过才算合格：
+**Step 3 · Design three verifiable questions (the core action of this procedure).**
+The design standards for the three questions; all three must be passed for a question to qualify:
 
-1. **可核查**：答案指向能查证的时间、地点、记录或第三方，而不是感受与动机（不问「你到底忙不忙」，问「社团活动是哪天几点」）。
-2. **给台阶**：问题要让「真有困难」的人能体面地把实情说出来——问法的目的有一半是给真实困难留出口，逼供式问法只会把真话者也逼成防御姿态（奥赛罗错误：真忙又怕被误会的人，紧张回避的样子和「心虚」一模一样）。
-3. **问完能改变安排**：每个问题的答案都对应一个可执行的调整（错开节点、换分工、加报备）。答案无论真假都不改变任何事的问题，是审问，不是沟通，不许问。
+1. **Verifiable**: The answer points to a checkable time, place, record, or third party, not to feelings and motives (do not ask "are you actually busy or not"; ask "on which day and at what time is the club activity").
+2. **Give a way out**: The question should let someone with a genuine difficulty state the facts with dignity — half the purpose of the questioning approach is to leave an exit for genuine difficulties; interrogation-style questioning will force even a truth-teller into a defensive posture (the Othello error: a person who is truly busy and afraid of being misunderstood looks tense and evasive in exactly the same way as "feeling guilty").
+3. **The answer can change the arrangement**: Each question's answer corresponds to an executable adjustment (staggering milestones, changing the division of labor, adding reporting). A question whose answer, true or false, changes nothing is an interrogation, not communication, and must not be asked.
 
-问题模板（把横线换成你的事项）：
+Question templates (replace the blanks with your matter):
 
-> 问题 1（核查时间）：「你说的 __（他的原话理由），是 __（哪天/几点/哪一场）？我们对一下日历，把你的节点往后错开看看。」
-> 问题 2（核查记录）：「__（那件事）有没有留什么记录/文档/截图？你发群里，我们按这个重新排一下进度。」
-> 问题 3（核查安排）：「接下来 __（下一个节点）你预计哪天能交？要是再撞上事，提前多久在群里说一声比较稳？」
+> Question 1 (checking the time): "The __ you mentioned (his original-words reason) — is that __ (which day/what time/which session)? Let's check our calendars and see about pushing your milestone back."
+> Question 2 (checking the record): "Did __ (that matter) leave any record/document/screenshot? Send it to the group chat, and we'll reschedule progress based on it."
+> Question 3 (checking the arrangement): "For __ next (the next milestone), which day do you expect to deliver? If something collides again, how far in advance would it be safe to say so in the group chat?"
 
-**第 4 步 · 问的姿态。**
-私下或小组正常沟通时问，一次问一个，问完听完，不追问第二轮「为什么」；对方给出的新细节，当场记下来（第七章模板的日常版用法），不现场判定真假。对方不想答某个问题——到此为止，把它记成「未核查」，不许记成「心虚」（见第九章错误 3）。
+**Step 4 · The posture of asking.**
+Ask in private or during normal group communication, one question at a time; after asking, hear the answer out, and do not press with a second round of "why." New details the other person provides are recorded on the spot (the everyday-version use of the template in Chapter 7), without judging truth or falsity on the scene. If the other person does not want to answer a question — stop there, record it as "not checked," and do not record it as "feeling guilty" (see Chapter 9, Error 3).
 
-**第 5 步 · 收尾落在机制上，不落在人身上。**
-无论三个问题的答案如何，收尾动作是同一件：把约定落成机制——共享文档留痕、节点带提前量、延期提前报备。机制补好之后，「他下次还交不交」由记录回答，不需要任何人再去读任何人的脸。结论句式只许这样写：「交付记录是 __，我们把分工机制改成 __。」不许写：「他这个人 __。」
+**Step 5 · End on the mechanism, not on the person.**
+Whatever the answers to the three questions, the closing action is the same one: turn the agreement into a mechanism — shared-document traces, milestones with lead time, advance reporting of delays. Once the mechanism is fixed, "whether he delivers next time" is answered by the records, and nobody needs to read anybody's face anymore. The conclusion sentence may be written only like this: "The delivery record is __, and we are changing the division-of-labor mechanism to __." It must not be written: "He as a person is __."
 
-### 6.3 与 progress.md 第 5 级练习的衔接
+### 6.3 Connection to the Level 5 Exercise in progress.md
 
-progress.md 第 5 级练习——「拿一件宿舍或小组里的真事做对照练习：盯着看 vs 设计三个可核查问题，比较哪种产出了可验证的信息」——就按本章流程做：盯着看那一遍不真去盯人，用复盘代替（回想你当时从表情里读到了什么、那些读法后来被证实了几条）；设计问题这一遍按 6.2 写出三个问题并逐条过三条设计标准。通过线（同 progress.md）：三个问题全部可核查。自测题 1、2、3 的答案分别藏在第三章（SUE 的范式条件）、第四章（VA 成立的那一半）、第五章（倒序复述的降级理由）里，学完本附录应能闭卷答出。
+The Level 5 exercise in progress.md — "take a real matter from the dorm or group and do a comparison exercise: staring and watching vs. designing three verifiable questions, and compare which produces verifiable information" — is done following this chapter's procedure: for the staring-and-watching pass, do not actually stare at a person; substitute a review (recall what you read from facial expressions at the time, and how many of those readings were later confirmed); for the designing-questions pass, write out three questions following 6.2 and run each through the three design standards. The pass line (as in progress.md): all three questions are verifiable. The answers to Self-Test Questions 1, 2, and 3 are hidden respectively in Chapter 3 (SUE's paradigm conditions), Chapter 4 (the half of VA that holds), and Chapter 5 (the reason for reverse-order retelling's downgrading); after studying this appendix, you should be able to answer them closed-book.
 
 ---
 
-## 七、提问记录模板（全附录通用）
+## 7. Questioning Record Template (For Use Throughout the Appendix)
 
-提问结束后第一时间补记（正式练习时同步记）。核心纪律在列名里：**「回答原文」只许抄原话**；「可核查细节数」按第四章判定清单数；「与证据是否一致」只比对原话与 A 类材料。
+Fill it in at the first opportunity after the questioning ends (in formal practice, record in sync). The core discipline is in the column names: **"verbatim answer" may only copy the original words**; "number of verifiable details" is counted by the determination checklist in Chapter 4; "consistent with the evidence or not" compares only the original words with the Category A material.
 
-| 序号 | 我的问题（原文） | 对方回答（原文） | 给出的可核查细节数 | 与证据是否一致 | 下一步核查动作 |
+| No. | My question (verbatim) | The other person's answer (verbatim) | Number of verifiable details provided | Consistent with the evidence or not | Next checking action |
 |---|---|---|---|---|---|
-| 1 | | | 可核查 __ 条 / 总细节 __ 条 | □一致 □冲突 □无法判定 □无证据可比 | |
-| 2 | | | 可核查 __ 条 / 总细节 __ 条 | □一致 □冲突 □无法判定 □无证据可比 | |
-| 3 | | | 可核查 __ 条 / 总细节 __ 条 | □一致 □冲突 □无法判定 □无证据可比 | |
+| 1 | | | Verifiable: __ items / Total details: __ items | □Consistent □Conflict □Cannot be determined □No evidence to compare | |
+| 2 | | | Verifiable: __ items / Total details: __ items | □Consistent □Conflict □Cannot be determined □No evidence to compare | |
+| 3 | | | Verifiable: __ items / Total details: __ items | □Consistent □Conflict □Cannot be determined □No evidence to compare | |
 
-填写示例（一行，取自第八章示范二）：
+Filling example (one row, taken from Demonstration 2 in Chapter 8):
 
-| 序号 | 我的问题（原文） | 对方回答（原文） | 给出的可核查细节数 | 与证据是否一致 | 下一步核查动作 |
+| No. | My question (verbatim) | The other person's answer (verbatim) | Number of verifiable details provided | Consistent with the evidence or not | Next checking action |
 |---|---|---|---|---|---|
-| 1 | 「你说的社团排练是哪天几点？我们对一下日历，把你的节点往后错开看看。」 | 「周二和周四晚上 7 点到 9 点，文体馆 3 楼，考勤表上都有我名字。」 | 可核查 3 条（时间、地点、考勤记录）/ 总细节 3 条 | □无法判定（尚未核查；注意：给得出≠已证实） | 若后续仍有争议，再看考勤记录；本次先据此错开他的节点 |
+| 1 | "On which day and at what time is the club rehearsal you mentioned? Let's check our calendars and see about pushing your milestone back." | "Tuesday and Thursday evenings, 7 to 9, on the 3rd floor of the sports and culture hall; my name is on the attendance sheet." | Verifiable: 3 items (time, place, attendance record) / Total details: 3 items | □Cannot be determined (not yet checked; note: being able to provide ≠ having been confirmed) | If there is still a dispute later, look at the attendance record then; this time, first stagger his milestone on this basis |
 
-表后必写两行：
-
-```
-本次结论（只许三档）：□一致关闭 □不一致待核查（热点：___） □无法判定（不知道）
-观察者复盘：我提问前最希望问出的结果是 ___；实际问出的结果与它的关系是 ___。
-```
-
----
-
-## 八、完整示范两例
-
-### 示范一 · 实验室范式示范（基于案例 C14 · Hartwig et al. 2006 SUE 实验）
-
-**成色声明**：这是对一项已发表实验的范式转述（案例库 C14，证据卡；数字经论文摘要核验与作者学位论文设计核对）。学的是范式结构，不是把数字搬进生活。
-
-**实验长什么样**：82 名警校学员担任访谈者，访谈 82 名模拟嫌疑人（真/假各半，围绕一个模拟事项作陈述）。一半访谈者受 SUE 训练，另一半未受训练。受训组的做法正是第三章的三步：
-
-1. **自由陈述**：先让模拟嫌疑人完整陈述经过，访谈者不打断、不亮出自己掌握的材料。
-2. **暂不亮证据**：访谈者手里有实验者预先备好的证据，但先扣着——嫌疑人不知道访谈者掌握什么，只能按自己的版本讲到底。
-3. **围绕证据提问**：陈述收满后，访谈者再围绕证据提问，把陈述与证据逐条对撞。
-
-**结果与机制**：受训组总准确率 **85.4%**（真话 85.0% / 谎言 85.7%），未训练组 **56.1%**（57.1% / 55.0%）——未训练组几乎贴着全课的基线（约 54%）走，受训组高出的近 30 个百分点，机制证据说得很清楚：**被受训组访谈的说谎者，露出的陈述—证据矛盾显著更多**。也就是说，SUE 没有让访谈者的眼睛变毒，它让**可判读的线索被生产了出来**——这正是心智模型 3 的原话：「提问生产线索，观察只消费线索。」
-
-**这个示范不许学走的三样东西**：①不许学数字——85.4% 绑定预备证据＋模拟嫌疑人＋受训访谈者，三个条件在你的日常里一个都不齐；②不许学姿态——扣证据、设顺序，是执法访谈在特定授权下的做法，对同学、伴侣、家人使用时须满足核查结构并守结论封顶（1.3），日常优先温和版；③许学走的只有原理——**先让对方说满、再拿材料对撞**，这个原理在日常版里被改造成了另一副样子：材料不扣着，摊开说；对撞的对象不是人，是事项与机制（第六章）。
-
-### 示范二 · 日常温和版全示范（基于案例 C25 · 小组作业搭便车争议）
-
-**明确标注：本例为教学构造案例（案例库 C25），人物与情节均为虚构，用于演示流程，不对应任何真实个人。对象限制（按现行总则）：在真实小组里优先用它完善分工机制；如作个案真伪分析，结论封顶「值得追问」并附免责协议，不裁定某人撒谎。**
-
-**场景**：课程小组作业五人，成员 B 两次错过分工节点，解释是「社团活动和家里的事撞一起了」。组里有人提议：下次开会盯着 B 的微表情，看他是不是在撒谎。
-
-**先否决那个提议**：开会盯脸是全课证据最弱的路线——无辅助识谎基率约 54%、谎言判对 47%（A 级）；且先过奥赛罗自检：B 若真忙又怕被误会，他紧张、回避对视的样子会和「心虚」长得一模一样，盯脸只会产出冤案。
-
-逐步走温和版五步（对应第六章）：
-
-1. **翻译成事实句**：「B 两次未按时交付（行为记录，可核查）；解释给了两个原因，但没给任何可核查细节。」——注意，这句里没有「装忙」二字。
-2. **观察者日志**：「我这周多干了一份活，心里有气；我最希望问出的结果是『他承认他偷懒』——写下来，提醒自己别按这个希望设计问题。」（偏向决定实际成绩，模型 4。）
-3. **设计三个可核查问题**（逐条过 6.2 的三条标准）：
-   - 问题 1：「你说的社团活动是哪天几点？我们把你的节点往后错开看看。」——可核查（时间可对日历/考勤）✔；给台阶（明说是为了错开节点，不是查岗）✔；答案能改变安排（错开节点）✔。
-   - 问题 2：「家里那边如果还有事，这周你大概能腾出哪几个时间段？我们按这个排你那部分。」——可核查（时间段承诺会被后续交付验证）✔；给台阶（默认他真有事）✔；能改变安排（按时间段排分工）✔。
-   - 问题 3：「下个节点是周五，你提前量留多少合适？如果要延期，你提前在群里说一声，我们好补位——提前多久你比较做得到？」——可核查（报备行为本身留痕）✔；给台阶（把延期正常化）✔；能改变安排（报备规则当场定下来）✔。
-4. **问的姿态**：小组会正常议程里问，语气是排活儿不是查人。B 回答问题 1 时给出「周二、周四晚 7–9 点文体馆排练，考勤表上有名字」——当场记进记录表（见第七章示例行）。注意记录表的判定写的是「无法判定（尚未核查）」：**给得出可核查细节 ≠ 细节已被证实**，VA 数的是「敢不敢给」，不是「给的都对」。本次沟通的目的已经达到（节点错开、规则立住），不需要、也不发动对考勤表的核查；只有后续交付再出问题，那份记录才成为下一步核查的入口。
-5. **收尾落在机制上**：共享文档留痕、节点提前两天设检查点、延期须提前一天在群里报备。结论只说：「B 的交付记录目前两次未达标，分工机制已按他的时间安排调整并加了报备规则。」**不说**：「B 是真忙。」也不说：「B 在装忙。」——动机不在结论射程内，这正是 C25 的教学定性：把争议从「他是不是撒谎」改写成「分工与交付如何可核查」。
-
-**对照复盘（progress.md 第 5 级练习的答法）**：「盯着看」一遍能产出的只有印象（而且是被愤怒污染过的印象）；「三个可核查问题」一遍产出了——两个可对时间的安排、一条可执行的报备规则、一行可日后核查的记录。哪种产出了可验证的信息，不言自明。
-
----
-
-## 九、小白常见错误清单
-
-每条给：错误长什么样 → 为什么错 → 纠正动作。
-
-1. **先亮证据**：一开口就说「我可是有聊天记录的，你老实交代」。→ 你把底牌亮了，对方接下来只需把陈述修剪到与证据严丝合缝，矛盾永远不会被生产出来——SUE 的 85.4% 里，「晚披露」正是骨架机制（Hartwig et al. 2005/2006，B 级）。日常版里亮证据不是技术错误、而是姿态错误：它把沟通直接变成对质。→ 纠正：实验室版按第三章顺序，证据最后出场；日常版把材料摊开摆在「商量」框架里说，不用作威慑开场白。
-2. **诱导性提问**：「你那天是和小李去的图书馆，对吧？」→ 对方只需点头，你「问出」的细节其实是你喂的；VA 计数当场作废，且你会把自己喂的细节误记成对方的陈述，日后拿它对撞更是冤枉人。→ 纠正：问题里不许出现对方没说过的具体要素；只许追问他讲过的内容，把模糊钉具体（4.4）。
-3. **把不回答当心虚**：对方沉默、说「不想说这个」、或答不上来，你记一笔「心虚」。→ 不回答的原因集合（隐私、累、被问懵、觉得被冒犯、真忘了）和撒谎没有可用的对应关系；没料到的问题真话者同样答不上（5.1）。元分析里「回答潜伏期、停顿」等线索合并效应≈零（DePaulo et al. 2003，测谎与提问研究综述 口径）。→ 纠正：不回答只记「未核查」，永远不许升级为任何方向的证据。
-4. **一次问三个问题**：「你那天几点走的、和谁一起、后来又去哪了？」→ 对方只会挑最好答的那个答，你还以为三个都问过了；记录表也没法逐条落字。→ 纠正：一问一个点，答完记完，再问下一个（第三章第 2 轮的钉桩纪律）。
-5. **拿实验室数字给日常判断背书**：「我这是 SUE，他肯定跑不了，我有 85% 的把握。」→ 85.4% 绑定预备证据＋模拟嫌疑人＋受训访谈者（1.2）；你的场景三条全缺，这个数字和你无关。→ 纠正：引用任何数字，先复述它的范式条件，再问一句「我的场景齐不齐」；不齐，数字作废，只留方法。
-6. **数细节总数，不数可核查的**：「他讲得特别细，应该是真的。」→ 按细节总数分类的判对率（63%）明显低于按可核查细节数（79%）（Nahari et al. 2014，B 级，小样本口径）；细节多可能只是口才好或灌水。反过来「他讲得少所以撒谎」同样不成立——计数无个人切分值（4.2）。→ 纠正：只数可核查细节及其占比，且只拿计数决定下一步问什么，不拿计数判人。
-7. **用 VA 反向判人**：「他给的全是不可核查的东西，肯定在编。」→ VA 成立的只有一半：「不可核查细节更多」这一半未获支持（d=−0.31，定性结论为无证据，第四章）。→ 纠正：不可核查细节只记录、不判读；能用的信号方向只有一个——可核查细节**敢不敢给**。
-8. **把倒序复述当测谎仪**：「让他倒着讲，讲不顺就是编的。」→ 倒序复述已在 2025 年注册重复中失败，定性「曾有阳性、重复失败」；且真话者倒序同样卡顿——倒序对所有人都是高负荷，卡顿是负荷的表现，不是欺骗的表现。→ 纠正：倒序只许作课堂标本与让陈述变具体的练习工具，表现一律不判读（5.2）。
-9. **问动机，不问事项**：「你为什么要骗我？」「你是不是故意拖大家后腿？」→ 动机问题没有可核查的答案，只会换来防御和关系损伤；且它预设了结论（已经认定有动机），是带着答案找证据。→ 纠正：所有问题只许指向时间、地点、记录、安排；动机永远留给对方自己说，你只记录、不追问、不裁定。
-10. **拿提问技术对亲近的人设局**：对伴侣「先不亮底牌」、对家人「设计三个问题套话」。→ 亲密关系通常没有核查结构，设局的信任损耗远超「核查」出的信息。→ 纠正：亲近关系里有疑问，优先用全社会场景应用表的直接表达模板；坚持个案分析时走证据上限与免责流程——「我注意到 __，我有点担心，你愿意跟我说说吗？」把核查冲动换成把担心说出口。
-
----
-
-## 十、一页速查版（临场用）
+Two lines that must be written after the table:
 
 ```
-能问出：陈述与证据对不对得上、可核查细节敢不敢给。
-问不出：他是不是在撒谎、他安的什么心。结论封顶：「值得核查」。
-
-开口前
-□ 证据盘点：A 类可核查材料有几条？为 0 → 只许温和版
-□ 观察者日志三行：我的状态 / 我的先入之见 / 只核查哪个事项（不写动机）
-□ 场景分流：求助中的同学先支持转介；亲近关系优先直接表达/温和版，个案分析走封顶与免责
-
-实验室范式（练习/正式场合才许用）
-□ SUE 三步：自由陈述（不打断、不纠正）→ 暂不亮证据 → 围绕证据提问
-  （漏斗顺序：开放补充 → 细节钉桩 → 证据逐条出场，一次一条）
-□ 数字自检：85.4% 绑预备证据＋模拟嫌疑人＋受训访谈者——我的场景齐吗？
-
-VA 计数（任何场景的提问都可借用这一半）
-□ 只数可核查细节（具体＋可查＋相关），同时记总数与占比
-□ 不预告计数、不喂细节、不奖励灌水；告知只许说「会核查」且真的会查
-□ 反向禁用：不可核查细节多 ≠ 撒谎（VA 只成立一半）
-
-降级区（先想降级理由，再想用法）
-□ 出其不意：80% 绑成对一致性；单人场景只作提问灵感，不带数字
-□ 倒序复述：曾有阳性、2025 注册重复失败——只作标本，不许判读真伪
-
-日常温和版（日常优先版）
-□ 指控句 → 事实句；带着气先消气
-□ 三个可核查问题：可核查 ✔ 给台阶 ✔ 问完能改变安排 ✔
-□ 收尾落在机制：留痕、节点、报备规则——不落在评价人
-
-记录与结论
-□ 记录表逐条落字：问题原文 / 回答原文 / 可核查细节数 / 一致性 / 下一步核查
-□ 结论只许三档：一致关闭 / 不一致待核查 / 无法判定（不知道）
-✘ 不许说：他在撒谎 / 他心虚 / 不回答就是有问题
+Conclusion this time (only three tiers permitted): □Consistent, closed □Inconsistent, pending checking (hotspot: ___) □Cannot be determined (don't know)
+Observer review: The result I most hoped to get from asking, before asking, was ___; the relationship between the result actually obtained and that hope is ___.
 ```
 
 ---
 
-## 附 · 实证状态汇总与留空/降级清单
+## 8. Two Complete Demonstrations
 
-### 实证状态汇总
+### Demonstration 1 · Laboratory-Paradigm Demonstration (Based on Case C14 · the Hartwig et al. 2006 SUE Experiment)
 
-| 技术/主张 | 证据等级 | 实证状态 | 关键数字（带口径） |
+**Quality statement**: This is a paradigm retelling of a published experiment (case library C14, evidence card; the numbers were verified against the paper abstract and checked against the design in the author's dissertation). What is to be learned is the paradigm structure, not carrying the numbers into everyday life.
+
+**What the experiment looked like**: 82 police-academy cadets served as interviewers and interviewed 82 mock suspects (half truthful, half lying, giving statements about a mock matter). Half of the interviewers received SUE training and the other half did not. What the trained group did was exactly the three steps of Chapter 3:
+
+1. **Free statement**: First let the mock suspect state the course of events in full; the interviewer did not interrupt and did not reveal the material he held.
+2. **Withholding the evidence for now**: The interviewer held evidence prepared in advance by the experimenters, but held it back first — the suspect did not know what the interviewer held and could only tell his own version to the end.
+3. **Questioning around the evidence**: After the statement was collected in full, the interviewer then questioned around the evidence, colliding the statement with the evidence item by item.
+
+**Results and mechanism**: The trained group's overall accuracy was **85.4%** (truth 85.0% / lies 85.7%), and the untrained group's was **56.1%** (57.1% / 55.0%) — the untrained group ran almost exactly along the whole course's baseline (about 54%), and the mechanism evidence states clearly where the trained group's nearly 30-percentage-point advantage came from: **liars interviewed by the trained group revealed significantly more statement–evidence contradictions**. In other words, SUE did not make the interviewers' eyes sharper; it caused **readable cues to be produced** — this is exactly the original wording of Mental Model 3: "Questioning produces cues; observation only consumes cues."
+
+**Three things this demonstration must not teach you to take away**: ① Do not take away the number — 85.4% is bound to prepared evidence + mock suspects + trained interviewers, and not one of those three conditions is complete in your everyday life; ② do not take away the posture — holding back evidence and setting the order are what law-enforcement interviewing does under specific authorization; when used with classmates, a partner, or family members, the checking structure must be satisfied and the conclusion cap observed (1.3), and in everyday life the gentle version takes priority; ③ the only thing you may take away is the principle — **first let the other person say it in full, then collide it with the material**; in the everyday version, this principle is remade into a different shape: the material is not held back but laid out openly, and what is collided is not the person but the matter and the mechanism (Chapter 6).
+
+### Demonstration 2 · Complete Everyday Gentle-Version Demonstration (Based on Case C25 · the Group-Work Free-Riding Dispute)
+
+**Explicit label: This example is a teaching-constructed case (case library C25); the people and plot are entirely fictional, used to demonstrate the procedure, and correspond to no real individual. Object limitation (under the current general rule): in a real group, use it preferentially to improve the division-of-labor mechanism; if a case analysis of truth or falsity is made, cap the conclusion at "worth asking about" and append the disclaimer agreement, without adjudicating that someone lied.**
+
+**Scenario**: A course group project has five people; member B has missed the division-of-labor milestones twice, and his explanation is "club activities and family matters collided." Someone in the group proposes: at the next meeting, watch B's microexpressions to see whether he is lying.
+
+**First veto that proposal**: Watching faces at a meeting is the route with the weakest evidence in the whole course — the unaided lie-detection base rate is about 54%, with lies judged correctly 47% (Grade A); and first pass the Othello self-check: if B is truly busy and afraid of being misunderstood, his tense appearance and avoidance of eye contact will look exactly like "feeling guilty," and watching his face will only produce a wrongful case.
+
+Walk through the gentle version's five steps (corresponding to Chapter 6):
+
+1. **Translate into a fact sentence**: "B failed to deliver on time twice (behavioral record, verifiable); his explanation gave two reasons but no verifiable details." — Note that this sentence contains no words like "pretending to be busy."
+2. **Observer log**: "I did an extra share of work this week and I'm angry inside; the result I most hope to get from asking is 'he admits he was slacking' — write it down, and remind myself not to design questions around this hope." (Bias determines actual grades, Model 4.)
+3. **Design three verifiable questions** (run each through the three standards in 6.2):
+   - Question 1: "On which day and at what time are the club activities you mentioned? Let's see about pushing your milestone back." — Verifiable (the time can be checked against calendars/attendance) ✔; gives a way out (it says explicitly that this is to stagger the milestone, not to check up on him) ✔; the answer can change the arrangement (staggering the milestone) ✔.
+   - Question 2: "If there are still matters on the family side, which time slots could you roughly free up this week? We'll schedule your part around that." — Verifiable (the time-slot commitment will be verified by subsequent delivery) ✔; gives a way out (it assumes he genuinely has matters to deal with) ✔; can change the arrangement (scheduling the division of labor by time slot) ✔.
+   - Question 3: "The next milestone is Friday; how much lead time would be suitable for you to leave? If you need to delay, say so in the group chat in advance so we can cover — how far in advance is doable for you?" — Verifiable (the reporting behavior itself leaves a trace) ✔; gives a way out (it normalizes delay) ✔; can change the arrangement (the reporting rule is set on the spot) ✔.
+4. **The posture of asking**: Ask within the normal agenda of the group meeting, in a tone of scheduling work, not checking up on a person. When B answers Question 1, he provides "Tuesday and Thursday evenings, 7–9, rehearsal at the sports and culture hall, with my name on the attendance sheet" — record it on the spot in the record sheet (see the example row in Chapter 7). Note that the record sheet's determination reads "cannot be determined (not yet checked)": **being able to provide verifiable details ≠ the details having been confirmed**; VA counts "whether he dares to give," not "whether everything given is correct." The purpose of this communication has already been achieved (the milestone is staggered and the rule is established), so there is no need to, and no launching of, a check of the attendance sheet; only if subsequent delivery goes wrong again does that record become the entry point for the next check.
+5. **End on the mechanism**: Shared-document traces, a checkpoint set two days before the milestone, and delays to be reported in the group chat one day in advance. The conclusion says only: "B's delivery record currently shows two failures to meet the standard; the division-of-labor mechanism has been adjusted to his schedule and a reporting rule has been added." It does **not** say: "B is truly busy." Nor does it say: "B is pretending to be busy." — Motives are not within the conclusion's range, and this is exactly C25's teaching characterization: rewriting the dispute from "whether he is lying" into "how the division of labor and delivery can be made verifiable."
+
+**Comparison review (the answer to the Level 5 exercise in progress.md)**: The "staring and watching" pass can produce only impressions (and impressions contaminated by anger at that); the "three verifiable questions" pass produced — two arrangements whose times can be checked, one executable reporting rule, and one row of records that can be checked later. Which one produced verifiable information goes without saying.
+
+---
+
+## 9. Common Beginner Errors Checklist
+
+Each item gives: what the error looks like → why it is wrong → the corrective action.
+
+1. **Revealing the evidence first**: Opening with "I do have the chat records, you know; confess honestly." → You have shown your cards, and the other person now only needs to trim his statement to fit the evidence seamlessly; contradictions will never be produced — within SUE's 85.4%, "late disclosure" is precisely the skeleton mechanism (Hartwig et al. 2005/2006, Grade B). In the everyday version, revealing the evidence is not a technical error but a posture error: it turns communication directly into a confrontation. → Correction: In the laboratory version, follow the order in Chapter 3, with the evidence appearing last; in the everyday version, lay the material out within a "discussion" frame and do not use it as an intimidating opener.
+2. **Leading questions**: "You went to the library with Xiao Li that day, right?" → The other person only has to nod, and the detail you "asked out" was actually fed by you; the VA count is void on the spot, and you will misremember the detail you fed as the other person's statement — colliding it later would wrong him further. → Correction: Questions must not contain specific elements the other person has not mentioned; press only on content he has already talked about, pinning the vague down into the specific (4.4).
+3. **Treating non-answering as feeling guilty**: The other person falls silent, says "I don't want to talk about this," or cannot answer, and you record a mark for "feeling guilty." → The set of reasons for not answering (privacy, tiredness, being stunned by the question, feeling offended, genuinely forgetting) has no usable correspondence with lying; truth-tellers likewise cannot answer unanticipated questions (5.1). In the meta-analysis, cues such as "response latency and pauses" have a combined effect of ≈ zero (DePaulo et al. 2003, as reported in the Review of Deception-Detection and Questioning Research). → Correction: Non-answering is recorded only as "not checked" and must never be upgraded into evidence in any direction.
+4. **Asking three questions at once**: "What time did you leave that day, who were you with, and where did you go afterward?" → The other person will answer only the easiest one, while you think all three were asked; the record sheet also cannot be filled in item by item. → Correction: One question, one point; after it is answered and recorded, ask the next one (the pinning-down discipline of Chapter 3, Round 2).
+5. **Using laboratory numbers to endorse everyday judgments**: "This is SUE I'm using; he definitely can't get away; I'm 85% sure." → 85.4% is bound to prepared evidence + mock suspects + trained interviewers (1.2); your scenario lacks all three, and this number has nothing to do with you. → Correction: When citing any number, first restate its paradigm conditions, then ask "is my scenario complete?"; if it is not complete, the number is void and only the method remains.
+6. **Counting the total number of details, not the verifiable ones**: "He told it in great detail, so it should be true." → The correct-judgment rate for classifying by the total number of details (63%) is clearly lower than by the number of verifiable details (79%) (Nahari et al. 2014, Grade B, small-sample basis); many details may mean only good eloquence or padding. Conversely, "he said little, so he is lying" likewise does not hold — the count has no individual cut-off (4.2). → Correction: Count only verifiable details and their proportion, and use the count only to decide what to ask next, not to judge people.
+7. **Using VA in reverse to judge people**: "Everything he gave is unverifiable; he must be fabricating." → Only half of VA holds: the half that says "more unverifiable details" was not supported (d = −0.31, qualitative conclusion: no evidence, Chapter 4). → Correction: Unverifiable details are recorded only, not interpreted; there is only one usable signal direction — **whether he dares to give** verifiable details.
+8. **Treating reverse-order retelling as a lie detector**: "Make him tell it backward; if it doesn't flow, he's fabricating." → Reverse-order retelling failed its 2025 registered replication and is characterized as "once positive, replication failed"; moreover, truth-tellers likewise stumble in reverse order — reverse order is a high load for everyone, and stumbling is a manifestation of load, not of deception. → Correction: Reverse order may be used only as a classroom specimen and as a practice tool for making statements more specific; performance is never interpreted (5.2).
+9. **Asking about motives, not matters**: "Why are you lying to me?" "Are you deliberately holding everyone back?" → Motive questions have no verifiable answers and will only elicit defensiveness and relationship damage; moreover, they presuppose the conclusion (a motive has already been determined) — looking for evidence with the answer in hand. → Correction: All questions may point only to times, places, records, and arrangements; motives are always left for the other person to state himself — you only record, without pressing or adjudicating.
+10. **Using questioning techniques to set traps for people close to you**: "Withholding your cards first" with a partner, "designing three questions to draw him out" with family members. → Intimate relationships usually have no checking structure, and the trust cost of setting a trap far exceeds the information "checked" out of it. → Correction: When you have doubts in a close relationship, prioritize the direct-expression template from the all-society scenario application table; if a case analysis is insisted on, follow the evidence-ceiling and disclaimer procedure — "I noticed __, and I'm a bit worried; would you be willing to tell me about it?" Trade the urge to check for saying the worry out loud.
+
+---
+
+## 10. One-Page Quick-Reference Version (For Use on the Spot)
+
+```
+What asking can produce: whether the statement and the evidence match, and whether he dares to give verifiable details.
+What asking cannot produce: whether he is lying, or what he intends. Conclusion cap: "worth checking."
+
+Before opening your mouth
+□ Evidence inventory: how many items of Category A verifiable material are there? If 0 → gentle version only
+□ Observer log, three lines: my state / my preconceptions / which matter, and only that, is to be checked (do not write motives)
+□ Scenario triage: a classmate seeking help gets support and referral first; close relationships prioritize direct expression/the gentle version, and case analyses follow the cap and disclaimer
+
+Laboratory paradigm (permitted only in practice/formal occasions)
+□ The three SUE steps: free statement (no interrupting, no correcting) → withholding the evidence for now → questioning around the evidence
+  (funnel order: open supplementation → pinning down details → evidence appearing item by item, one item at a time)
+□ Number self-check: 85.4% is bound to prepared evidence + mock suspects + trained interviewers — is my scenario complete?
+
+VA counting (this half may be borrowed for questioning in any scenario)
+□ Count only verifiable details (specific + checkable + relevant), and record the total and proportion at the same time
+□ Do not announce the counting in advance, do not feed details, do not reward padding; the only announcement permitted is "we will check," and you must really check
+□ Reverse use prohibited: many unverifiable details ≠ lying (only half of VA holds)
+
+Downgrading zone (think of the downgrading reason first, then think of the use)
+□ Unanticipated questions: 80% is bound to paired consistency; in single-person scenarios it is only questioning inspiration, with no numbers
+□ Reverse-order retelling: once positive, 2025 registered replication failed — specimen only; truth or falsity must not be judged from it
+
+Everyday gentle version (the version prioritized in everyday life)
+□ Accusation sentence → fact sentence; if you are angry, subside the anger first
+□ Three verifiable questions: verifiable ✔ gives a way out ✔ the answer can change the arrangement ✔
+□ End on the mechanism: traces, milestones, reporting rules — not on evaluating the person
+
+Records and conclusions
+□ Record sheet filled in item by item: verbatim question / verbatim answer / number of verifiable details / consistency / next check
+□ Conclusions in only three tiers: consistent, closed / inconsistent, pending checking / cannot be determined (don't know)
+✘ Must not say: he is lying / he feels guilty / not answering means there is a problem
+```
+
+---
+
+## Appendix · Empirical Status Summary and Left Blank / Downgraded List
+
+### Empirical Status Summary
+
+| Technique/claim | Evidence grade | Empirical status | Key numbers (with basis) |
 |---|---|---|---|
-| 无辅助识谎基线（本附录的对照系） | A 级（Bond & DePaulo 2006） | 有元分析重叠 | 总准确率约 54%（真话 61% / 谎言 47%），206 篇文献、24,483 名判断者 |
-| SUE 完整范式 | B 级（Hartwig et al. 2006） | 有实验数据 | 85.4% vs 56.1%（N=82×82，预备证据＋模拟嫌疑人；拆分值经综述转引） |
-| VA 可核查细节（正向） | A 级（Verschuere et al. 2021 等） | 有元分析重叠 | d≈0.49（数量 k=28 / 占比 k=26，两份元分析汇合） |
-| VA 反向预言（说谎者不可核查细节更多） | A 级检验 | 已被反证/被批评 | d=−0.31，定性结论：无证据支持——禁止反向使用 |
-| 言语内容培训优于非言语培训 | A 级（Hauch et al. 2016） | 有元分析重叠 | 言语内容 gu=0.653 vs 多通道 0.276；培训总效应 gu=0.331（谎言 0.422 / 真话 0.060） |
-| 出其不意提问 | B 级（Vrij et al. 2009） | 有实验数据 | 成对一致性口径最高 80%，绘图贡献最大；单人不可套用 |
-| 认知负荷法（家族合并） | 元分析（二手转述口径） | 有争议 | 合并 71% vs 56%，不许拆给单个技巧 |
-| 倒序复述 | B 级原始实验 → 注册重复失败 | 有争议（已降级） | 定性：「曾有阳性、重复失败」（2025 注册重复，*Legal and Criminological Psychology* 30, 30–53） |
-| 维持眼神接触（负荷技巧） | 综述转引 | 仅经验 | 本附录未给操作步骤，见下方留空清单 |
-| CBCA/RM 内容分析 | A 级（Oberlader et al. 2016） | 有争议 | g=0.98 但 I²=91.71%；成人不可推广，不给评分操作 |
-| SCAN（培训市场产品，附记） | 同批元分析检验 | 已被反证/被批评 | 完全不能区分真伪，绕开卖它的培训 |
-| 自由陈述、不打断等 SUE 单步纪律 | 范式组成部分 | 仅经验 | 未被拆开单独验证，效力来自组合 |
+| Unaided lie-detection baseline (this appendix's reference frame) | Grade A (Bond & DePaulo 2006) | meta-analysis overlap | Overall accuracy about 54% (truth 61% / lies 47%), 206 studies, 24,483 judges |
+| The complete SUE paradigm | Grade B (Hartwig et al. 2006) | experimental data | 85.4% vs. 56.1% (N = 82×82, prepared evidence + mock suspects; split values quoted via a review) |
+| VA verifiable details (forward direction) | Grade A (Verschuere et al. 2021, etc.) | meta-analysis overlap | d ≈ 0.49 (number k = 28 / proportion k = 26, two meta-analyses converge) |
+| VA reverse prediction (liars provide more unverifiable details) | Grade A test | refuted/criticized | d = −0.31; qualitative conclusion: no evidence in support — reverse use prohibited |
+| Verbal-content training beats nonverbal training | Grade A (Hauch et al. 2016) | meta-analysis overlap | Verbal content gu = 0.653 vs. multi-channel 0.276; overall training effect gu = 0.331 (lies 0.422 / truth 0.060) |
+| Unanticipated questions | Grade B (Vrij et al. 2009) | experimental data | Up to 80% on the paired-consistency basis, with drawing contributing the most; not applicable to single persons |
+| Cognitive-load approach (family combined) | Meta-analysis (secondary-relay basis) | contested | Combined 71% vs. 56%; must not be split out to a single technique |
+| Reverse-order retelling | Grade B original experiment → registered replication failure | contested (downgraded) | Characterization: "once positive, replication failed" (2025 registered replication, *Legal and Criminological Psychology* 30, 30–53) |
+| Maintaining eye contact (load technique) | Relayed by a review | experience-only | This appendix gives no operational steps; see the left-blank list below |
+| CBCA/RM content analysis | Grade A (Oberlader et al. 2016) | contested | g = 0.98 but I² = 91.71%; not generalizable to adults; no scoring operations given |
+| SCAN (a training-market product, supplementary note) | Tested in the same batch of meta-analyses | refuted/criticized | Cannot distinguish truth from lies at all; steer clear of training that sells it |
+| SUE single-step disciplines such as the free statement and non-interruption | Components of the paradigm | experience-only | Not taken apart and independently validated; effectiveness comes from the combination |
 
-一句话点明成色：**本级是全课证据最强的一级，强在「有两项技术拿到了元分析/实验级的正向支持」，而不是强在「数字大」。** 85.4% 是 B 级单项实验的范式天花板，d≈0.49 是 A 级元分析的中等效应——前者数字大而成色低，后者数字小而成色高，这正是本课教的读法：先看成色与范式，再看数字。
+One sentence stating the quality plainly: **This level is the level with the strongest evidence in the whole course, and its strength lies in "two techniques have obtained meta-analytic/experimental-level positive support," not in "the numbers are large."** 85.4% is the paradigm ceiling of a Grade B single experiment, while d ≈ 0.49 is the medium effect of a Grade A meta-analysis — the former has a large number and low quality, the latter a small number and high quality, and this is exactly the reading method this course teaches: look at quality and paradigm first, then at the number.
 
-### 留空/降级处理清单（诚实申报）
+### Left Blank / Downgraded Handling List (Honest Declaration)
 
-- **倒序复述**：已按正课口径降级为「曾有阳性、重复失败」，只给最低限度操作说明且明令不许判读；原始实验的任何百分比坊间数字无出处，未收录。
-- **维持眼神接触**：仅有综述转引、无原文核验的操作细节，且日常使用具压迫性——**未给操作步骤，留空**。
-- **CBCA/RM**：元分析效应量虽大（g=0.98），但异质性极高、成人不可推广、本为儿童证言场景设计——**未给评分标准与操作步骤**，只作边界知识。
-- **VA 不可核查细节的 CI**：核验注记表明摘要所印 CI 与点估计符号疑有排版误，正文表格未核对——本附录只用定性结论，未引该 CI。
-- **SUE 真/谎拆分百分比**（85.0/85.7 vs 57.1/55.0）：经综述转引、未回原文结果表逐格核对——已在第三章就地标注，未升级表述。
-- **认知负荷法 71% 合并值**：研究综述标为二手转述口径——已就地标注，未当作已核验数字使用。
-- **出其不意提问的后续分类率**（78%/83%）：综述转述口径，已与主数字（80%）分开标注，未合并表述。
-- **艾克曼、纳瓦罗在本级的经验主张**：正课已定「两位主讲在本级退居配角」——本附录未收录两人关于提问的经验话术（如访谈经验谈），因其无独立验证、且本级可信数字全部来自实证线；缺了这一块不是遗漏，是分级纪律。
+- **Reverse-order retelling**: Already downgraded on the main lesson's basis to "once positive, replication failed," given only minimal operational explanation with an explicit prohibition on interpreting it; any folk percentage figures for the original experiment have no source and are not included.
+- **Maintaining eye contact**: Only relayed by a review, with no operational details verified against the original text, and oppressive in everyday use — **no operational steps given; left blank**.
+- **CBCA/RM**: Although the meta-analytic effect size is large (g = 0.98), heterogeneity is extremely high, it is not generalizable to adults, and it was designed for child-testimony scenarios — **no scoring standards or operational steps given**, only boundary knowledge.
+- **The CI for VA unverifiable details**: The verification note indicates that the CI printed in the abstract and the sign of the point estimate appear to contain a typesetting error, and the tables in the main text were not checked — this appendix uses only the qualitative conclusion and does not cite that CI.
+- **The SUE truth/lie split percentages** (85.0/85.7 vs. 57.1/55.0): Quoted via a review and not checked cell by cell against the results table in the original text — already labeled in place in Chapter 3, with no upgraded formulation.
+- **The cognitive-load approach's 71% combined value**: The research review marks it as being on a secondary-relay basis — already labeled in place and not used as a verified number.
+- **The follow-up classification rates for unanticipated questions** (78%/83%): On a review-relay basis, already labeled separately from the main number (80%), with no combined formulation.
+- **Ekman's and Navarro's experience-based claims at this level**: The main lesson has already determined that "the two lead instructors step back into supporting roles at this level" — this appendix does not include the two men's experience-based questioning talk (such as interviewing-experience talk), because it has no independent validation and all of this level's trustworthy numbers come from the empirical line; the absence of this block is not an omission but grading discipline.
 
 ---
 
-> 附录完。本附录与 SKILL.md 第 5 级正课配套使用：正课负责「证据与原理」，本附录负责「怎么做」；两者口径冲突时，以正课的证据标注、铁律与全社会场景应用表为准。练习衔接见 progress.md 第 5 级表。
+> End of appendix. This appendix is used together with the Level 5 main lesson in SKILL.md: the main lesson is responsible for "evidence and principles," and this appendix is responsible for "how to do it"; where their formulations conflict, the main lesson's evidence labels, Iron Rules, and all-society scenario application table govern. For the exercise connection, see the Level 5 table in progress.md.

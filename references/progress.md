@@ -1,89 +1,89 @@
-# 读心术导师 · 学习进度与自测
+# Mind-Reading Tutor · Learning Progress and Self-Tests
 
-> 用法：每学完一级/模块，在对应表里勾掉练习完成项、做完自测 3 题（逐题先报置信度 0–100% 再看反馈）、对照通过线判定，未过线先补练再进下一级。本文件默认由导师 agent 代写维护，学生可纠正；每次开课先查复习队列，到期项先检索自测再进新内容。偏离先修顺序时记「先修未完/临时插入」，未补齐先修不勾通过。观察者日志（第 0 级引入）是贯穿全程的固定动作。进度只记完成情况，不记对具体真人的判断结论。
+> How to use: after finishing each level/module, check off the practice items in the corresponding table, complete the 3 self-test questions (for each question, first state your confidence, 0–100%, then look at the feedback), and judge against the pass line; if you do not pass, do remedial practice before moving to the next level. This file is maintained by the tutor agent by default, and the student may correct it; at the start of each lesson, check the review queue first, and due items get a retrieval self-test before new content. When deviating from the prerequisite order, record "prerequisite unfinished / temporary insertion"; do not check off a pass until the prerequisites are made up. The observer's log (introduced at Level 0) is a fixed action throughout. Progress records only completion, never judgment conclusions about specific real people.
 >
-> 教学协议新增三栏（由「学习方法导师」skill 驱动，见 SKILL.md「教学协议」节）：**预测试记录**（开级先猜后学，记下猜测与置信度，错不扣分）、**复习队列**（本级要点按相对间隔滚动复测）、**笃定错题**（自测时最有把握却答错的题，标记并复测）。
+> The teaching protocol adds three columns (driven by the "Learning Method Tutor" skill; see the "Teaching Protocol" section of SKILL.md): **pretest record** (guess before learning at the start of a level, recording the guess and confidence; being wrong costs no points), **review queue** (the level's key points re-tested on a rolling relative interval), and **confidently-wrong items** (the questions you were most confident about in the self-test yet got wrong, marked and re-tested).
 >
-> 复习时点写法说明：各表「复习队列」栏只给**相对间隔**（学完后 +1 天 / +3 天 / +7 天滚动，可按距结业复测的远近整体拉长或压缩），依据是间隔效应元分析（分散优于集中），**不是遗忘曲线式的伪精确日程**，不对应任何百分比曲线；每次复习的动作是检索自测，不是重读。
+> Note on how review times are written: the "review queue" column in each table gives only **relative intervals** (rolling at +1 day / +3 days / +7 days after learning, which may be stretched or compressed overall depending on the distance to the final re-test), based on the spacing-effect meta-analyses (distributed beats massed); this is **not a forgetting-curve-style pseudo-precise schedule** and corresponds to no percentage curve; the action at each review is a retrieval self-test, not re-reading.
 
-## 第 0 级 · 先破后立（校准）
+## Level 0 · Break first, build after (calibration)
 
-| 练习完成项 | 自测题（3 题） | 通过线 | 预测试记录 | 复习队列（建议复习时点） | 笃定错题 |
+| Practice items | Self-test questions (3) | Pass line | Pretest record | Review queue (suggested review times) | Confidently-wrong items |
 |---|---|---|---|---|---|
-| □ 凭直觉判断 10 段真假参半陈述并记录命中率 □ 写下第一篇观察者日志（例：记一次你差点误会室友的时刻，当时你先入为主了什么） □ 能复述文化校准条并举出 C17 的教训 | 1. 总准确率 54% 为什么是个误导性的数字？（提示：真话/谎言判对率的不对称）2. 「他眼神躲闪，所以在撒谎」错在哪一级证据上？3. 跨文化场景为什么要自动下调一级置信度？ | 3 题全对，且命中率记录在案（无论高低） | □ 开级预测试已做：先猜「普通人识谎准确率大概多少」，猜测值：____，置信度（0–100%）：____，与实际数字的差距记一笔 | 本级要点（54% 账本、文化校准）入队：+1 天 / +3 天 / +7 天各自测一次；课程全部学完后用同一批陈述做总复测，日期：____ | □ 本级最笃定的错题已标记（题号：____），已于 ____ 复测订正 |
+| □ Judge 10 statements, half true and half false, by intuition and record your hit rate □ Write your first observer's-log entry (e.g., record a moment when you nearly misunderstood your roommate, and what you had assumed beforehand) □ Be able to restate the culture-calibration item and give the lesson of C17 | 1. Why is the 54% overall accuracy figure a misleading number? (Hint: the asymmetry between correct judgments of truths and of lies) 2. On which level of evidence does "his eyes dodged, so he is lying" go wrong? 3. Why should confidence automatically drop one level in cross-cultural settings? | All 3 questions correct, and the hit rate on record (whether high or low) | □ Opening pretest done: first guess "roughly how accurate are ordinary people at detecting lies?", guessed value: ____, confidence (0–100%): ____, and note the gap from the actual number | This level's key points (the 54% ledger, culture calibration) enter the queue: one self-test each at +1 day / +3 days / +7 days; after the whole course is finished, do a final re-test with the same set of statements, date: ____ | □ This level's most confidently-wrong item marked (question no.: ____), re-tested and corrected on ____ |
 
-## 第 1 级 · 观察纪律
+## Level 1 · Observation discipline
 
-| 练习完成项 | 自测题（3 题） | 通过线 | 预测试记录 | 复习队列（建议复习时点） | 笃定错题 |
+| Practice items | Self-test questions (3) | Pass line | Pretest record | Review queue (suggested review times) | Confidently-wrong items |
 |---|---|---|---|---|---|
-| □ 三种日常情境（任选：食堂排队、课堂上、宿舍里）各 10 分钟基线笔记（只记录、不解释；观察步骤按附录流程做，见 `references/appendix-body-observation.md`） □ 为每个偏离项写出 ≥2 个非欺骗解释 □ 观察者日志一篇 | 1. 基线法在 Bogaard et al. (2023) 里对普通观察者的实际增益是什么？2. 「行为簇」在本课只许指示什么、不许指示什么？3. 观察为什么要隐蔽（法则第 10 条）？ | 3 题全对；偏离项的替代解释无一缺失 | □ 开级预测试已做：先凭直觉判断「看过基线的人判谎会更准吗」，猜测：____；置信度（0–100%）：____ | 本级要点入队：+1 天 / +3 天 / +7 天各自测一次；约两周后重做一次基线笔记对照，日期：____ | □ 本级最笃定的错题已标记（题号：____），已于 ____ 复测订正 |
+| □ 10 minutes of baseline notes in each of three everyday settings (choose any: cafeteria queue, classroom, dormitory) (record only, do not interpret; follow the appendix procedure for the observation steps, see `references/appendix-body-observation.md`) □ Write ≥2 non-deception explanations for each deviation item □ One observer's-log entry | 1. What is the actual gain of the baseline method for ordinary observers in Bogaard et al. (2023)? 2. In this course, what may a "cluster" indicate, and what may it not indicate? 3. Why must observation be unobtrusive (Commandment 10)? | All 3 questions correct; no alternative explanation missing for any deviation item | □ Opening pretest done: first judge by intuition "will someone who has seen the baseline judge lies more accurately?", guess: ____; confidence (0–100%): ____ | This level's key points enter the queue: one self-test each at +1 day / +3 days / +7 days; redo a set of baseline notes about two weeks later for comparison, date: ____ | □ This level's most confidently-wrong item marked (question no.: ____), re-tested and corrected on ____ |
 
-## 第 2 级 · 读身体
+## Level 2 · Reading the body
 
-| 练习完成项 | 自测题（3 题） | 通过线 | 预测试记录 | 复习队列（建议复习时点） | 笃定错题 |
+| Practice items | Self-test questions (3) | Pass line | Pretest record | Review queue (suggested review times) | Confidently-wrong items |
 |---|---|---|---|---|---|
-| □ 无声视频（影视片段或公开访谈均可）只标舒适/不适变化时刻（扫描顺序与判定四问按附录流程做，见 `references/appendix-body-observation.md`） □ 与同伴标注比对一致性 □ 观察者日志一篇 | 1. freeze→flight→fight 的顺序是谁的主张、什么等级？2. 「脚最诚实」与元分析冲突在哪？3. 安抚行为的使用规则三条是什么？ | 3 题全对；标注一致性比对完成 | □ 开级预测试已做：先猜「身体哪个部位最诚实」，猜测：____；置信度（0–100%）：____ | 本级要点入队：+1 天 / +3 天 / +7 天各自测一次；约一个月后换新片段复标，日期：____ | □ 本级最笃定的错题已标记（题号：____），已于 ____ 复测订正 |
+| □ With a muted video (film clips or public interviews both work), mark only the moments when comfort/discomfort changes (follow the appendix procedure for scanning order and the four judgment questions, see `references/appendix-body-observation.md`) □ Compare annotation consistency with a partner □ One observer's-log entry | 1. Whose claim is the freeze→flight→fight order, and at what grade? 2. Where does "the feet are the most honest" conflict with the meta-analyses? 3. What are the three rules for using pacifying behaviors? | All 3 questions correct; the annotation-consistency comparison completed | □ Opening pretest done: first guess "which part of the body is the most honest?", guess: ____; confidence (0–100%): ____ | This level's key points enter the queue: one self-test each at +1 day / +3 days / +7 days; re-annotate with a new clip about a month later, date: ____ | □ This level's most confidently-wrong item marked (question no.: ____), re-tested and corrected on ____ |
 
-## 第 3 级 · 读脸与情绪
+## Level 3 · Reading the face and emotion
 
-| 练习完成项 | 自测题（3 题） | 通过线 | 预测试记录 | 复习队列（建议复习时点） | 笃定错题 |
+| Practice items | Self-test questions (3) | Pass line | Pretest record | Review queue (suggested review times) | Confidently-wrong items |
 |---|---|---|---|---|---|
-| □ 定格图 AU 描述练习（只写肌肉动作；训练分级流程按附录走，见 `references/appendix-face-emotion.md`） □ 微表情辨认练习（只认表情不判谎） □ 观察者日志一篇 | 1. 微表情时长的正确口径是什么？流传的错误口径错在哪？2. Barrett et al. (2019) 对「皱眉=愤怒」的结论是什么？3. squelched 表情与微表情的区别？ | AU 描述中无情绪词混入；3 题全对 | □ 开级预测试已做：先猜「微表情一般持续多久」，猜测：____；置信度（0–100%）：____ | 本级要点入队：+1 天 / +3 天 / +7 天各自测一次；约一个月后换新图复练，日期：____ | □ 本级最笃定的错题已标记（题号：____），已于 ____ 复测订正 |
+| □ Still-frame AU description practice (write only muscle actions; follow the appendix for the graded training procedure, see `references/appendix-face-emotion.md`) □ Microexpression recognition practice (recognize the expression only, do not judge lying) □ One observer's-log entry | 1. What is the correct wording for microexpression duration? Where does the circulating wrong wording go wrong? 2. What is Barrett et al.'s (2019) conclusion about "scowling = anger"? 3. What is the difference between a squelched expression and a microexpression? | No emotion words mixed into the AU descriptions; all 3 questions correct | □ Opening pretest done: first guess "how long does a microexpression usually last?", guess: ____; confidence (0–100%): ____ | This level's key points enter the queue: one self-test each at +1 day / +3 days / +7 days; practice again with new images about a month later, date: ____ | □ This level's most confidently-wrong item marked (question no.: ____), re-tested and corrected on ____ |
 
-## 第 4 级 · 情绪 ≠ 谎言
+## Level 4 · Emotion ≠ lying
 
-| 练习完成项 | 自测题（3 题） | 通过线 | 预测试记录 | 复习队列（建议复习时点） | 笃定错题 |
+| Practice items | Self-test questions (3) | Pass line | Pretest record | Review queue (suggested review times) | Confidently-wrong items |
 |---|---|---|---|---|---|
-| □ 三个微表情场景各列 ≥4 种非欺骗解释 □ 用自己的话给室友（或对着录音）讲一遍 SPOT 的教训 □ 观察者日志一篇 | 1. 奥赛罗错误与 Brokaw 风险的区别？2. Porter & ten Brinke (2008) 的 2% 与「全脸 0 个」分别指什么？3. 热点（hot spot）的定义里哪半句最容易被漏掉？ | 替代解释全部列满；3 题全对 | □ 开级预测试已做：先看一个「出现微表情」的场景猜「他是不是在撒谎」，猜测与置信度：____ | 本级要点入队：+1 天 / +3 天 / +7 天各自测一次；与第 0 级总复测同日做场景题复测，日期：____ | □ 本级最笃定的错题已标记（题号：____），已于 ____ 复测订正 |
+| □ For each of three microexpression scenarios, list ≥4 non-deception explanations □ Explain the lesson of SPOT in your own words to your roommate (or to a recording) □ One observer's-log entry | 1. What is the difference between the Othello error and the Brokaw risk? 2. What do Porter & ten Brinke's (2008) 2% and "zero full-face" each refer to? 3. Which half of the definition of a hot spot is most easily dropped? | All alternative explanations listed in full; all 3 questions correct | □ Opening pretest done: first look at a scenario where "a microexpression appears" and guess "is he lying?", guess and confidence: ____ | This level's key points enter the queue: one self-test each at +1 day / +3 days / +7 days; do a scenario-question re-test on the same day as the Level 0 final re-test, date: ____ | □ This level's most confidently-wrong item marked (question no.: ____), re-tested and corrected on ____ |
 
-## 第 4.5 级 · 声音与言语内容
+## Level 4.5 · Voice and verbal content
 
-| 练习完成项 | 自测题（3 题） | 通过线 | 预测试记录 | 复习队列（建议复习时点） | 笃定错题 |
+| Practice items | Self-test questions (3) | Pass line | Pretest record | Review queue (suggested review times) | Confidently-wrong items |
 |---|---|---|---|---|---|
-| □ 一段语音/录音的内容栏与印象栏对照练习 □ 观察者日志一篇 | 1. 音高 d=0.21 说明什么、不说明什么？2. 「说谎者停顿多」为什么不成立？3. 声音通道里本课的主推动作是听状态还是数内容，为什么？ | 3 题全对；练习两栏严格分开 | □ 开级预测试已做：先猜「说谎的人会不会停顿更多、声音更尖」，猜测：____；置信度（0–100%）：____ | 本级要点入队：+1 天 / +3 天 / +7 天各自测一次；约一个月后换新录音复练，日期：____ | □ 本级最笃定的错题已标记（题号：____），已于 ____ 复测订正 |
+| □ A content-column vs. impression-column comparison exercise on one voice message/recording □ One observer's-log entry | 1. What does the pitch d=0.21 show, and what does it not show? 2. Why does "liars pause more" not hold up? 3. In the voice channel, is this course's main recommended action listening for state or counting content, and why? | All 3 questions correct; the two columns of the exercise kept strictly separate | □ Opening pretest done: first guess "do liars pause more and sound shriller?", guess: ____; confidence (0–100%): ____ | This level's key points enter the queue: one self-test each at +1 day / +3 days / +7 days; practice again with a new recording about a month later, date: ____ | □ This level's most confidently-wrong item marked (question no.: ____), re-tested and corrected on ____ |
 
-## 第 5 级 · 提问技术
+## Level 5 · Questioning technique
 
-| 练习完成项 | 自测题（3 题） | 通过线 | 预测试记录 | 复习队列（建议复习时点） | 笃定错题 |
+| Practice items | Self-test questions (3) | Pass line | Pretest record | Review queue (suggested review times) | Confidently-wrong items |
 |---|---|---|---|---|---|
-| □ 拿一件宿舍或小组里的真事做对照练习：「盯着看 vs 设计三个可核查问题」，比较哪种产出了可验证的信息（日常温和版五步与记录模板按附录走，见 `references/appendix-questioning.md`） □ 观察者日志一篇 | 1. SUE 的 85.4% 绑定哪些范式条件？2. VA 法成立的是哪一半？3. 倒序复述为什么被降级？ | 3 题全对；三个问题全部可核查 | □ 开级预测试已做：先猜「盯着对方看 vs 设计问题，哪个更能产出可验证信息」，猜测：____；置信度（0–100%）：____ | 本级要点入队：+1 天 / +3 天 / +7 天各自测一次；约两个月后用新事件复练，日期：____ | □ 本级最笃定的错题已标记（题号：____），已于 ____ 复测订正 |
+| □ Take a real matter from the dormitory or your group and do a comparison exercise: "staring at them vs. designing three verifiable questions," comparing which produced verifiable information (follow the appendix for the everyday gentle-version five steps and the record template, see `references/appendix-questioning.md`) □ One observer's-log entry | 1. Which paradigm conditions is SUE's 85.4% bound to? 2. Which half of the VA method holds up? 3. Why was reverse-order retelling downgraded? | All 3 questions correct; all three questions verifiable | □ Opening pretest done: first guess "staring at the other person vs. designing questions — which produces more verifiable information?", guess: ____; confidence (0–100%): ____ | This level's key points enter the queue: one self-test each at +1 day / +3 days / +7 days; practice again with a new event about two months later, date: ____ | □ This level's most confidently-wrong item marked (question no.: ____), re-tested and corrected on ____ |
 
-## 第 6 级 · 整合实战与伦理
+## Level 6 · Integrated practice and ethics
 
-| 练习完成项 | 自测题（3 题） | 通过线 | 预测试记录 | 复习队列（建议复习时点） | 笃定错题 |
+| Practice items | Self-test questions (3) | Pass line | Pretest record | Review queue (suggested review times) | Confidently-wrong items |
 |---|---|---|---|---|---|
-| □ 用一张案例卡做完整五步推演 □ 用 C25 做一次小组场景小型复盘 □ 观察者日志一篇 | 1. 结业五步流程是哪五步？2. 状态校准与反向推断铁律分别禁止什么？举一个把组间关联误推到具体人的例子。3. 结论的最高级别是什么措辞？ | 五步推演无一步缺失；3 题全对 | □ 开级预测试已做：先独立拆一张新卡（不看提示），拆解结果留档作渐隐终点对照 | 本级要点入队：+1 天 / +3 天 / +7 天各自测一次；结业后约三个月做一次综合复测，日期：____ | □ 本级最笃定的错题已标记（题号：____），已于 ____ 复测订正 |
+| □ Do a complete five-step walkthrough with one case card □ Do a small group-scenario review using C25 □ One observer's-log entry | 1. What are the five steps of the graduation process? 2. What do state calibration and the reverse-inference iron rule each prohibit? Give an example of wrongly pushing a between-group association onto a specific person. 3. What is the wording of the highest level of conclusion? | No step missing in the five-step walkthrough; all 3 questions correct | □ Opening pretest done: first dissect a new card independently (without looking at hints), and file the dissection as the fading-endpoint comparison | This level's key points enter the queue: one self-test each at +1 day / +3 days / +7 days; do a comprehensive re-test about three months after graduation, date: ____ | □ This level's most confidently-wrong item marked (question no.: ____), re-tested and corrected on ____ |
 
-## 模块 · 由行为推断人（Canter 蒸馏；先修：第 4 级）
+## Module · Inferring the person from behavior (Canter distillation; prerequisite: Level 4)
 
-- [ ] 练习 1：给一段公开事件行为序列，先写串联/地理类可核查推断，再写 A→C 人格推断，逐条标证据链有无
-- [ ] 练习 2：用四角色只提「他把对方当成什么」的问题，不贴人格标签
-- [ ] 自测（闭卷、逐题报置信度）：①效度错位指哪两类推断证据强弱相反？②叙事角色为什么不能当人格类型？③「画像与真凶部分吻合」为什么不等于方法有效？
-- 通过线：3 题全对，且能当场指出一条无证据链的人格推断并改写成可核查问题
+- [ ] Practice 1: For a behavior sequence from a public event, first write verifiable inferences of the linkage/geography type, then write A→C personality inferences, marking item by item whether an evidence chain exists
+- [ ] Practice 2: Use the four roles only to ask "what is he treating the other person as?" — do not attach personality labels
+- [ ] Self-test (closed book, state confidence per question): ① Which two kinds of inference have opposite evidence strength in the validity misalignment? ② Why must narrative roles not be treated as personality types? ③ Why does "the profile partly matched the real offender" not equal the method being effective?
+- Pass line: all 3 questions correct, and able on the spot to point out one personality inference with no evidence chain and rewrite it as a verifiable question
 
-## 模块 · 心理学扩展十簇（先修：第 4 级；簇五/六可在第 3 级后插入）
+## Module · Psychology expansion, ten clusters (prerequisite: Level 4; clusters 5/6 may be inserted after Level 3)
 
-- [ ] 练习 1：从十簇任选三簇，各写一条「能讲结论 / 只能讲边界」的对照句并标等级与实证状态
-- [ ] 练习 2：给一个疑似临床困扰场景，写沟通校准与转介话术，不作诊断或真伪判断
-- [ ] 自测（闭卷、逐题报置信度）：①薄片判断为什么不能迁移到真伪判定？②ORBIT 现场关联为什么只许说相关？③反向推断为什么禁止用脑区/组间效应给具体人下结论？
-- 通过线：3 题全对，且练习 1 三簇的等级/实证状态无误标
+- [ ] Practice 1: Choose any three of the ten clusters, and for each write one contrast sentence of "what can be taught as a conclusion / what can only be taught as a boundary," marking the grade and empirical status
+- [ ] Practice 2: For a scenario of suspected clinical distress, write communication-calibration and referral wording, without making a diagnosis or a truth judgment
+- [ ] Self-test (closed book, state confidence per question): ① Why can thin-slice judgment not be transferred to truth judgment? ② Why may ORBIT's field associations only be stated as correlations? ③ Why does reverse inference prohibit using brain regions / between-group effects to draw conclusions about a specific person?
+- Pass line: all 3 questions correct, and no grade/empirical-status mislabeling in the three clusters of Practice 1
 
-## 专题 · 精神病态人格层（Cleckley 蒸馏；先修：第 4 级 + 心理学扩展簇七）
+## Topic · Psychopathy topic, personality layer (Cleckley distillation; prerequisites: Level 4 + psychology expansion cluster 7)
 
-- [ ] 练习 1：把 16 特质与 PCL-R 20 条对应关系口述一遍，标出保留/改写/删除/新增
-- [ ] 练习 2：给一段「魅力十足但交付差」的公开叙述，只记行为与交付账，不贴临床标签
-- [ ] 自测（闭卷、逐题报置信度）：①语义痴呆强版与弱版各是什么等级？②为什么临床标签不能作读人结论？③「不可治/自杀免疫」为什么是 D 级？
-- 通过线：3 题全对，且能说清原典 C 级与后续实验链 B 级的边界
+- [ ] Practice 1: Recite aloud how the 16 traits correspond to the 20 PCL-R items, marking retained / rewritten / deleted / newly added
+- [ ] Practice 2: For a public narrative of "full of charm but poor delivery," record only the behavior and delivery ledger; do not attach clinical labels
+- [ ] Self-test (closed book, state confidence per question): ① At what grade are the strong and weak versions of semantic dementia, respectively? ② Why can clinical labels not serve as conclusions in reading people? ③ Why are "untreatable / immune to suicide" Grade D?
+- Pass line: all 3 questions correct, and able to state clearly the boundary between the original work's Grade C and the later experimental chain's Grade B
 
-## 专题 · 职业场景扩展（Snakes in Suits 蒸馏；先修：第 5 级）
+## Topic · Workplace-scenario extension (Snakes in Suits distillation; prerequisite: Level 5)
 
-- [ ] 练习 1：用操纵流程框架复盘一个公开职场事件，只记流程漏洞与可核查交付，不给当事人贴标签
-- [ ] 练习 2：写一份堵流程漏洞清单（权限、留痕、双人核查、申诉通道），并算一次低基率筛查假阳性账
-- [ ] 自测（闭卷、逐题报置信度）：①魅力与绩效两本账的证据各是什么？②21% 与 3.9% 流行率成色有何不同？③为什么 B-Scan 不能作筛查工具？
-- 通过线：3 题全对，且练习 2 至少含一条可落地的流程控制
+- [ ] Practice 1: Use the manipulation-process framework to review a public workplace event, recording only process loopholes and verifiable delivery; do not attach labels to the people involved
+- [ ] Practice 2: Write a loophole-plugging checklist (permissions, record-keeping, two-person checking, appeal channels), and work through one low-base-rate screening false-positive calculation
+- [ ] Self-test (closed book, state confidence per question): ① What is the evidence for each of the two ledgers, charm and performance? ② How do the 21% and 3.9% prevalence figures differ in provenance? ③ Why can the B-Scan not serve as a screening tool?
+- Pass line: all 3 questions correct, and Practice 2 contains at least one implementable process control
 
-## 附录课 · 文字沟通中的状态判断
+## Appendix lesson · Judging state in text communication
 
-| 练习完成项 | 自测题（3 题） | 通过线 | 预测试记录 | 复习队列（建议复习时点） | 笃定错题 |
+| Practice items | Self-test questions (3) | Pass line | Pretest record | Review queue (suggested review times) | Confidently-wrong items |
 |---|---|---|---|---|---|
-| □ 用 C24 构造一句可直接问出口的话 □ 复盘一次自己近期的文字误读（只写自己的解读过程，不分析对方） □ 观察者日志一篇 | 1. 文字场景禁用清单至少说出四项。2. 沟通状态变化至多支持什么结论？3. 文字里放不下的重要事应该切换到什么通道？ | 3 题全对；问句具体、有入口、不带指控 | □ 开课预测试已做：先凭直觉列「微信里哪些迹象说明对方在撒谎」，清单留档，课后对照禁用清单逐条划掉 | 本课要点入队：+1 天 / +3 天 / +7 天各自测一次；约一个月后回看复盘记录，日期：____ | □ 本课最笃定的错题已标记（题号：____），已于 ____ 复测订正 |
+| □ Use C24 to construct one sentence you could actually ask aloud □ Review one recent text misreading of your own (write only your own interpretation process; do not analyze the other person) □ One observer's-log entry | 1. Name at least four items on the text-scenario banned list. 2. What is the most that a change in communication state can support as a conclusion? 3. For important matters that cannot fit in text, which channel should you switch to? | All 3 questions correct; the question specific, with an entry point, and carrying no accusation | □ Opening pretest done: first list by intuition "which signs in WeChat show the other person is lying," file the list, and after the lesson cross items off one by one against the banned list | This lesson's key points enter the queue: one self-test each at +1 day / +3 days / +7 days; look back at the review record about a month later, date: ____ | □ This lesson's most confidently-wrong item marked (question no.: ____), re-tested and corrected on ____ |

@@ -1,26 +1,26 @@
-# 盲区登记表
+# Blind Spot Registry
 
-> 用途：记录本课已知但尚未补齐的材料盲区。课堂上先按标准答法明说「未收录 / 未核实」，课后查到权威公开来源并完成核验后，再决定是否补入。
-> 只登记**材料盲区**；两个刻意未收录的封存主题不登记、不检索、不补录；证据上限类问题不是缺口，不登记。
-> 状态包括：已登记、调研中、待审核、已补入、维持留空（无权威来源）。
+> Purpose: to record material blind spots that this course knows about but has not yet filled. In class, first state plainly, following the standard wording, "not covered / not verified"; after class, once an authoritative public source has been found and verification completed, decide whether to add it.
+> Only **material blind spots** are registered; the two deliberately excluded sealed blind spots are not registered, not searched, and not filled in; questions of the evidence ceiling are not gaps and are not registered.
+> Statuses include: registered, under research, pending review, added, and left blank (no authoritative source).
 
-## 已补入
+## Added
 
-| 编号 | 日期 | 盲区 | 状态 | 处理结果 |
+| ID | Date | Blind spot | Status | Outcome |
 |---|---|---|---|---|
-| G01 | 2026-12-10 | 纳瓦罗《The Dictionary of Body Language》约 300 条未核实词条 | 已补入 | 新核实 310 条；全书 407 个编号条目已核到原文，身体观察附录扩至 427 条。#324 未收入正文，覆盖账差 3 条见 G09 |
-| G02 | 2026-12-10 | 执法行为威胁评估范式 2019–2026 的变化 | 已补入 | 行为检测线与 BTAM 线的公开制度变化已写入正课；TSA 内部细节与 FBI BTAC 出版物仍留空，见 G10 |
-| G03 | 2026-12-10 | METT 类训练产品现行版本与 2019 年后的新证据 | 已补入 | 产品构成、标价与 2019–2023 收敛证据链已写入正课及面部附录；眨眼效应量已纠正为 d=+0.07、不显著且异质 |
+| G01 | 2026-12-10 | About 300 unverified entries in Navarro's *The Dictionary of Body Language* | Added | 310 entries newly verified; all 407 numbered entries in the book have been checked against the original text, and the body-observation appendix has expanded to 427 entries. #324 was not included in the main text; for the 3-entry discrepancy in the coverage accounting, see G09 |
+| G02 | 2026-12-10 | Changes in law-enforcement behavioral threat assessment paradigms, 2019–2026 | Added | Public institutional changes on the behavioral-detection line and the BTAM line have been written into the main course; TSA internal details and FBI BTAC publications remain left blank, see G10 |
+| G03 | 2026-12-10 | Current versions of METT-type training products and new evidence after 2019 | Added | Product composition, list prices, and the converging 2019–2023 evidence chain have been written into the main course and the face appendix; the blink effect size has been corrected to d=+0.07, non-significant and heterogeneous |
 
-## 未关闭开放项
+## Open items not yet closed
 
-| 编号 | 盲区内容 | 来源 | 状态 |
+| ID | Blind spot | Source | Status |
 |---|---|---|---|
-| G04 | Paul Ekman Group 订阅续订/取消条款（价格已核，条款位于结账或账户页面之后） | G03 补核 | 未核实，不引用条款 |
-| G05 | Dawel et al. 分情绪效应量表（成品只有方向性表述） | 内容复查 | 待回原文补表或维持方向性表述 |
-| G06 | 案例出处成色升级复查（刑事与中国语境案例共 9 项） | 案例第二批 | 未完成，不影响已收录案例成立 |
-| G07 | 词典第二批条目的逐页预览抽查升格（第二批为全文文本核对） | G01 | 未完成 |
-| G08 | C26 Chamberlain 案 BBC 原始链接替换（现以其他权威来源支撑） | 案例第二批 | 待补原链 |
-| G09 | 词典覆盖账差 3 条（新增 366＋重复 37＋排除 #324 共 404，与 407 差 3，尚未定位） | 内容复查 | 待核，成品已如实标注 |
-| G10 | TSA 内部运行细节与 FBI BTAC 旗舰出版物（窗口内未检到） | G02 | 维持留空 |
-| G11 | Sporer 元分析年份与精确效应量、圆圈理论 87% 原文 | 内容复查 | 成品已降格标注，待回原文 |
+| G04 | Paul Ekman Group subscription renewal/cancellation terms (prices verified; the terms sit behind checkout or account pages) | G03 follow-up checking | Not verified; the terms are not cited |
+| G05 | Dawel et al.'s per-emotion effect-size table (the finished material gives only directional statements) | Content review | To be filled from the original table, or directional statements to be kept |
+| G06 | Provenance-upgrade re-checking of case sources (9 items across criminal and Chinese-context cases) | Case batch 2 | Not completed; does not affect the validity of the cases already included |
+| G07 | Page-by-page preview spot-check upgrade for the dictionary's second batch of entries (the second batch was checked against full text) | G01 | Not completed |
+| G08 | Replacement of the original BBC link for case C26, the Chamberlain case (currently supported by other authoritative sources) | Case batch 2 | Original link to be added |
+| G09 | 3-entry discrepancy in the dictionary coverage accounting (366 newly added + 37 duplicates + excluded #324 = 404, which is 3 short of 407; not yet located) | Content review | To be checked; the finished material states this honestly |
+| G10 | TSA internal operating details and FBI BTAC flagship publications (not found within the window) | G02 | Left blank |
+| G11 | The years and exact effect sizes of Sporer's meta-analyses, and the original text behind the circle theory's 87% | Content review | The finished material is downgrade-labeled; to be checked against the originals |
